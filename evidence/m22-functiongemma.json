@@ -1,0 +1,312 @@
+{
+  "verdict": "CORRECT",
+  "milestone_status": "INCOMPLETE; blocked before baseline/pilot",
+  "source_start": "d2a24154c84c70a34e1402fe52551a87a91056bc",
+  "model": {
+    "repo": "google/functiongemma-270m-it",
+    "revision": "39eccb091651513a5dfb56892d3714c1b5b8276c",
+    "weight_sha256": "af4f8a7c4c5eb82291759fd828720c7bcfcb92a5274556d13dde3caccf5f427b",
+    "precision": "BF16",
+    "base_parameters": 268098176
+  },
+  "dataset": {
+    "repo": "WillHeld/top_v2",
+    "revision": "5e382a8497d4dd28842cc0bfa85387f965ac9d8d",
+    "files": {
+      "eval-00000-of-00001-3ffa52405fac46ab.parquet": {
+        "bytes": 927128,
+        "sha256": "f1a0976738a57aa0b4ee96378bdb43b4b2c365ebe82eda8faf12eb35812669be",
+        "rows_from_metadata": 17160
+      },
+      "test-00000-of-00001-deac2888ce8ad39d.parquet": {
+        "bytes": 2015857,
+        "sha256": "fd2437fc706f350d3e40404fa4422592ba27450dc819b955c159e7481c09140f",
+        "rows_from_metadata": 38785
+      },
+      "train-00000-of-00001-4f5cf905029cbf9d.parquet": {
+        "bytes": 6729460,
+        "sha256": "0a40d06e7ba33cba78cdf7c69022ebcf43639d7d33e6e34f1bb9614ad2e9cf68",
+        "rows_from_metadata": 124597
+      }
+    },
+    "reminder_train_records": 17840,
+    "reminder_intents": {
+      "CREATE_REMINDER": 10353,
+      "DELETE_REMINDER": 2958,
+      "GET_REMINDER": 2531,
+      "GET_REMINDER_AMOUNT": 78,
+      "GET_REMINDER_DATE_TIME": 328,
+      "GET_REMINDER_LOCATION": 85,
+      "HELP_REMINDER": 39,
+      "UPDATE_REMINDER": 238,
+      "UPDATE_REMINDER_DATE_TIME": 1082,
+      "UPDATE_REMINDER_TODO": 148
+    },
+    "prepared_training_examples": 0,
+    "frozen_selection_examples": 0,
+    "frozen_comparison_examples": 0,
+    "eval_test_labels_inspected": false,
+    "terms_status": "Unresolved: mirror card does not declare license; original applicable terms not verified. Do not redistribute.",
+    "archive_status": "Not found in targeted locations; equivalent conversion authorized but not implemented."
+  },
+  "smoke": {
+    "maximum_authorized_updates": 5,
+    "executed_updates": 5,
+    "valid_lora_updates": [
+      1,
+      2
+    ],
+    "invalid_scope_updates": [
+      3,
+      4,
+      5
+    ],
+    "authored_fixtures_consumed": 5,
+    "source_dataset_examples_consumed": 0,
+    "initial_load_failure_updates": 0,
+    "configuration": {
+      "method": "BF16 base LoRA",
+      "layers": "last 6 of 18",
+      "modules_per_layer": 7,
+      "rank": 8,
+      "scale": 8,
+      "dropout": 0,
+      "trainable_tensors": 84,
+      "trainable_parameters": 632832,
+      "optimizer": "MLX Adam",
+      "learning_rate": 5e-05,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "epsilon": 1e-08,
+      "bias_correction": true,
+      "gradient_clip_l2": 1,
+      "batch_size": 1,
+      "seed": 42,
+      "supervision": "completion-only, no truncation on five fixtures"
+    },
+    "updates": [
+      {
+        "stage": "update",
+        "step": 1,
+        "loss": 0.5089808106422424,
+        "gradient_norm": 29.116714477539062,
+        "seconds": 3.9824057500009076,
+        "supervised_tokens": 22,
+        "peak_mlx_bytes": 1463228314
+      },
+      {
+        "stage": "update",
+        "step": 2,
+        "loss": 0.2573571503162384,
+        "gradient_norm": 44.87962341308594,
+        "seconds": 0.3026477090024855,
+        "supervised_tokens": 17,
+        "peak_mlx_bytes": 1510661646
+      },
+      {
+        "stage": "update",
+        "step": 3,
+        "loss": 8.875131607055664e-05,
+        "gradient_norm": 0.3848627209663391,
+        "seconds": 4.250443291995907,
+        "supervised_tokens": 16,
+        "peak_mlx_bytes": 6221882374
+      },
+      {
+        "stage": "update",
+        "step": 4,
+        "loss": 4.118184566497803,
+        "gradient_norm": 526.25146484375,
+        "seconds": 5.858019665996835,
+        "supervised_tokens": 23,
+        "peak_mlx_bytes": 6527221774
+      },
+      {
+        "stage": "update",
+        "step": 5,
+        "loss": 4.885648727416992,
+        "gradient_norm": 492.54827880859375,
+        "seconds": 4.030634833005024,
+        "supervised_tokens": 16,
+        "peak_mlx_bytes": 6527221774
+      }
+    ],
+    "watchdog": {
+      "calendar_elapsed_seconds": 28.03752303123474,
+      "elapsed_seconds": 28.03755441699468,
+      "error": null,
+      "exit_code": 1,
+      "peak_process_tree_rss_bytes": 2981183488,
+      "rss_note": "RSS is approximate and excludes some MLX/GPU allocations",
+      "stop_reason": null
+    },
+    "peak_mlx_bytes": 6527221774,
+    "pressure_levels_sampled": [
+      1,
+      2
+    ],
+    "swap_initial_bytes": 1065678274,
+    "swap_peak_bytes": 4156156805,
+    "swap_peak_growth_bytes": 3090478531,
+    "failure": "Fresh MLX adapter load leaves base trainable unless explicitly frozen; boundary assertion was missing after step2 restore",
+    "checkpoint_inventory": {
+      "1": {
+        "saved_tensors": 84,
+        "LoRA_tensors": 84,
+        "unexpected_base_tensors": 0,
+        "adapter_sha256": "511bebf0af397bdc3e643209269d004e2a404b181e6160edb1aad39a77bdd0a4"
+      },
+      "2": {
+        "saved_tensors": 84,
+        "LoRA_tensors": 84,
+        "unexpected_base_tensors": 0,
+        "adapter_sha256": "d0e48c2901c6791a0ca7042fe536e94e6d22d37862b827eb40f0ddf6982c4961"
+      },
+      "3": {
+        "saved_tensors": 320,
+        "LoRA_tensors": 84,
+        "unexpected_base_tensors": 236,
+        "adapter_sha256": "e21611dd3b3e00d213448d163cf449b252c6573bf93ea1d4ac86782b1290880c"
+      },
+      "4": {
+        "saved_tensors": 320,
+        "LoRA_tensors": 84,
+        "unexpected_base_tensors": 236,
+        "adapter_sha256": "775afe9e604a14053cd7de98bbba57bc034fa1d6fb6a86953c562b004c5ccf59"
+      },
+      "5": {
+        "saved_tensors": 320,
+        "LoRA_tensors": 84,
+        "unexpected_base_tensors": 236,
+        "adapter_sha256": "e1c5c3c638da773fdbed86dd9756efcffcec687399207229105a61b77124f2c3"
+      }
+    },
+    "last_valid_checkpoint": "runs/functiongemma-m22/smoke/step-02",
+    "source_capture_limitation": "Failed executed script was edited to correct reload guard; no immutable exact pre-correction source snapshot was saved. Original events/checkpoints/console/watchdog preserved. Current source is corrected, not a verbatim record of failed execution."
+  },
+  "independent_step2_verification": {
+    "status": "verified_step2_load_only_not_smoke_continuation",
+    "optimizer_updates_executed": 0,
+    "generated_predictions": 0,
+    "model_revision": "39eccb091651513a5dfb56892d3714c1b5b8276c",
+    "model_sha256": "af4f8a7c4c5eb82291759fd828720c7bcfcb92a5274556d13dde3caccf5f427b",
+    "adapter_sha256": "d0e48c2901c6791a0ca7042fe536e94e6d22d37862b827eb40f0ddf6982c4961",
+    "checkpoint_file_sha256": {
+      "adapter_config.json": "cf59efe069a49ee92b45b4aa3b5c9732279124e95b3dfaa44aa620eaeba7e7c6",
+      "adapters.safetensors": "d0e48c2901c6791a0ca7042fe536e94e6d22d37862b827eb40f0ddf6982c4961",
+      "optimizer.safetensors": "3c4bef14c333b8b5432ddea2f23581e233b44ac51396e5c2792a012901a1a80a",
+      "rng.safetensors": "feddace183ae7f45bf5439ceb3948d6b0fa608418996c8de7a5d450a33106750",
+      "state.json": "011fd1bf1536a5ec055e61957e182b74eff465416cffd8f6f8712e452c921cb2"
+    },
+    "source_sha256": {
+      "verify_functiongemma_m22_step2.py": "706200df59daf7261de61f4aa562d4418540272e75dc740e754565f9c7ee8bcf",
+      "smoke_functiongemma_m22.py": "5c94076af02b3842691de312595cf005fd04070ff953e63a017511ee7c8ce17e"
+    },
+    "base_tensors": 236,
+    "base_dtype": "BF16",
+    "base_parameters": 268098176,
+    "trainable_tensors_before_corrected_freeze": 320,
+    "trainable_tensors": 84,
+    "trainable_parameters": 632832,
+    "adapter_tensors_equal": true,
+    "all_in_memory_base_tensors_equal_original": true,
+    "base_weight_file_unchanged": true,
+    "nonzero_lora_b_tensors": 42,
+    "Adam_tensors_restored": 170,
+    "Adam_step": 2,
+    "Adam_values_equal": true,
+    "RNG_restored": true,
+    "mask_checks": [
+      {
+        "prompt": 267,
+        "full": 289,
+        "supervised": 22
+      },
+      {
+        "prompt": 264,
+        "full": 281,
+        "supervised": 17
+      },
+      {
+        "prompt": 266,
+        "full": 282,
+        "supervised": 16
+      },
+      {
+        "prompt": 267,
+        "full": 290,
+        "supervised": 23
+      },
+      {
+        "prompt": 264,
+        "full": 280,
+        "supervised": 16
+      }
+    ],
+    "probe_logit_max_abs_delta_vs_base": 1.5,
+    "all_logits_and_optimizer_finite": true,
+    "seconds": 4.608374625000579,
+    "peak_mlx_bytes": 1366399206,
+    "limitation": "No corrected optimizer continuation executed; five authorized smoke updates already consumed. Pilot blocked."
+  },
+  "independent_step2_watchdog": {
+    "calendar_elapsed_seconds": 9.230136156082153,
+    "elapsed_seconds": 9.230140040999686,
+    "error": null,
+    "exit_code": 0,
+    "peak_process_tree_rss_bytes": 1102888960,
+    "rss_note": "RSS is approximate and excludes some MLX/GPU allocations",
+    "stop_reason": null
+  },
+  "baseline": {
+    "status": "not executed",
+    "comparison_examples": 0
+  },
+  "pilot": {
+    "status": "not started",
+    "examples_consumed": 0,
+    "optimizer_updates": 0,
+    "selected_checkpoint": null
+  },
+  "paired_evaluation": {
+    "status": "not executed",
+    "metrics": null,
+    "corrections": null,
+    "regressions": null,
+    "confidence_interval": null
+  },
+  "interactive_demo": {
+    "status": "not implemented/executed"
+  },
+  "unresolved": [
+    "Smoke five-update maximum exhausted before a corrected LoRA-only optimizer continuation was demonstrated",
+    "TOPv2 applicable original usage terms not verified",
+    "Adviser ZIP absent from targeted locations; candidate converter/pool not reproduced"
+  ],
+  "exact_next_action": "Owner may authorize ONE additional optimizer update using a NEW separate engineering fixture after valid step2 reload, verifying exactly84 LoRA trainables and frozen base. Do not replay fixtures1-5, use checkpoints3-5, initialize pilot from smoke, or rerun smoke. Resolve dataset terms and prepare/freeze partitions before baseline/pilot. No second pilot authorized.",
+  "local_evidence_sha256": {
+    "runs/functiongemma-m22/plan.json": "67712a47102f65502b2dc7193b0c104228e6339fb5a725fa50448da00597927e",
+    "runs/functiongemma-m22/dataset-acquisition.json": "dffaac8c2aaee70cef75bc2623d4890eb4c280287479d22510901497d9b338a7",
+    "runs/functiongemma-m22/smoke-launch-plan.json": "73731b775c5844f13955cd60e1fee8f4df3c9c88b72e0db4e26299992be20fe6",
+    "runs/functiongemma-m22/smoke-launch.json": "2935b22ffc5ccc9398781aed04a0bce4f655c1955f615c748085727ce4b9e153",
+    "runs/functiongemma-m22/smoke-launch-attempt2.json": "4e96250cf3650a18f0af1197b9135a3acd15b1a0a46e09a27224a61640d561d5",
+    "runs/functiongemma-m22/smoke-attempt1-failure.json": "aac5a059f687ba5c9d7c6b871097cd21d6ea7cb253ec0e3737ae87a6d5bd5bab",
+    "runs/functiongemma-m22/smoke-console.log": "85012ff298816afd929fe6daedeaba994c1544a387eafb4bfeb77ce40a6f9b54",
+    "runs/functiongemma-m22/smoke-console-attempt2.log": "fda0552d26ac076b15535730a4b753b788782581a1591d8ec443097225120551",
+    "runs/functiongemma-m22/smoke-watchdog.jsonl": "3e6b8337c834d82d7eb2da433f97d2837639127a00f28860accf80797cc22e91",
+    "runs/functiongemma-m22/smoke-watchdog-attempt2.jsonl": "adf864e32345857d5369e409a129c7f6b300660508d2d078e1c6455de06b54bc",
+    "runs/functiongemma-m22/smoke-watchdog-attempt2.jsonl.summary.json": "99e0306397fb8ba1b495ae20d4552d46d173e6a51543af33b1858774041c6ac4",
+    "runs/functiongemma-m22/smoke-failure-assessment.json": "599d853b12e92a30ef1fc5e2a98fcf4e65c9d93001460bb44359f1d8c427e91c",
+    "runs/functiongemma-m22/smoke/events.jsonl": "8c1e85165106da7280f595e5afed5812c2c1becdb40bc2d92366bc38e583dfa4",
+    "runs/functiongemma-m22/smoke/plan.json": "1ef8605b501721e43fdefb8602ce297648a3b160c055967318c7b2b46efe72e0",
+    "runs/functiongemma-m22/smoke/step2-reload.json": "1410f46bd81f458d596b900dbe0625f1aeb15b3ac70eba3f454f006cda965606",
+    "runs/functiongemma-m22/step2-verification-plan.json": "cbba1d211ec730d466fce653870a534f8eae9c42abd3db209faec2de5f107072",
+    "runs/functiongemma-m22/step2-verification-launch.json": "d2c7490c738567cc968fd53cdbfb48e176d0a87fca5165c63382e8a126798a74",
+    "runs/functiongemma-m22/step2-verification-console.log": "304270fc9b227323bf38149965ea50e4827aa2962be76d5b778e5135b6417406",
+    "runs/functiongemma-m22/step2-verification-watchdog.jsonl": "02faaab95a9cce6a76fb5ffdc4a4180c4c82b528000902492798999389f3f2cf",
+    "runs/functiongemma-m22/step2-verification-watchdog.jsonl.summary.json": "e9475f65bf1fb1d9bf06ac6e0fb9e3fdb9d192d596f05c83fca4b118c5604ceb",
+    "runs/functiongemma-m22/step2-independent-verification.json": "f157b90e5285510a70d3317a7865397592f01fc6a28de71eb4f97903c3d6003a"
+  }
+}

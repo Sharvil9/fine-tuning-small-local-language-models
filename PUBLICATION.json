@@ -1,5 +1,5 @@
 {
-  "canonical_commit": "d2a24154c84c70a34e1402fe52551a87a91056bc",
+  "canonical_commit": "1c6ca9f15686f095e0945eb6c4589ec5281dfa6f",
   "publication_history": "independent reviewed snapshot, never canonical refs",
   "files": [
     {
@@ -16,14 +16,14 @@
     },
     {
       "path": "AGENTS.md",
-      "canonical_sha256": "5c437f85543875722d5b229b4de24c2fc179c2d190774e728b1ffc39eb1afc09",
-      "public_sha256": "7e14e2986513ca7ff41956d270350e2de7b601abb2a4287d7d3f0df9534776e9",
+      "canonical_sha256": "5ef993829a08d21746f1d2004c06703beb0fb744a0934754424e0e249edf5a9f",
+      "public_sha256": "00b5d8f29919fbb83c81e352516645fbe5dbc3d5e8d3e40f3cd0eda9865ad290",
       "changed_for_publication": true
     },
     {
       "path": "HANDOFF.md",
-      "canonical_sha256": "dcea94458e2a2bb9ed8c05c1cf09a7e6760bfae302f140343cc44c56a9dd0a3a",
-      "public_sha256": "dcea94458e2a2bb9ed8c05c1cf09a7e6760bfae302f140343cc44c56a9dd0a3a",
+      "canonical_sha256": "81cb0efb475be41a04a65f6a3be518f927e81106a8aff7dcde768e970bd27631",
+      "public_sha256": "81cb0efb475be41a04a65f6a3be518f927e81106a8aff7dcde768e970bd27631",
       "changed_for_publication": false
     },
     {
@@ -34,20 +34,20 @@
     },
     {
       "path": "PLAN.md",
-      "canonical_sha256": "fcca0f34c9fbbd4665c8b5dab91b13dbe21eb36d9d40e2f274524c1175a75a32",
-      "public_sha256": "fcca0f34c9fbbd4665c8b5dab91b13dbe21eb36d9d40e2f274524c1175a75a32",
+      "canonical_sha256": "549e18d48bb55f1665b35e1a86f33f4838e4f7201c64fd5ce48dfae47831f7cc",
+      "public_sha256": "549e18d48bb55f1665b35e1a86f33f4838e4f7201c64fd5ce48dfae47831f7cc",
       "changed_for_publication": false
     },
     {
       "path": "README.md",
-      "canonical_sha256": "3fea955806f4b5878d6aba98886b1cefbd8d297ff12b04358aed95a0fc93c2af",
-      "public_sha256": "5ad27873ec3eebd2362d192685ff17a3711289fc1755590dbb5b869bd65d2ff6",
+      "canonical_sha256": "ae0f55bb3ca8fd4f3b61df66a4bcb21924a8fff1acd351783ddd1c7c01310244",
+      "public_sha256": "efc9dbdf4b40cf6f03151ccf0a52485cbfc0ce9898bb30cc9c9a7a7af3b638ce",
       "changed_for_publication": true
     },
     {
       "path": "SPEC.md",
-      "canonical_sha256": "b4744c0b18a14ed0efdd0508b2ed95dbda5cbb263e347c809f3a8287cffe5e40",
-      "public_sha256": "b4744c0b18a14ed0efdd0508b2ed95dbda5cbb263e347c809f3a8287cffe5e40",
+      "canonical_sha256": "31ddf8f96940ede6cb79dfc0a6ed7267b0650e8729e2209420fefe0421341bed",
+      "public_sha256": "31ddf8f96940ede6cb79dfc0a6ed7267b0650e8729e2209420fefe0421341bed",
       "changed_for_publication": false
     },
     {
@@ -477,6 +477,18 @@
       "changed_for_publication": false
     },
     {
+      "path": "evidence/m22-functiongemma.json",
+      "canonical_sha256": "8225006f9eed209c1cb5cef97b09af604875646919bec567c4c1331d6148cab6",
+      "public_sha256": "8225006f9eed209c1cb5cef97b09af604875646919bec567c4c1331d6148cab6",
+      "changed_for_publication": false
+    },
+    {
+      "path": "evidence/m22-functiongemma.md",
+      "canonical_sha256": "55970dc09d416be789a7cf165a2dabb610df9c2edeaedda7c9da198863204c4d",
+      "public_sha256": "55970dc09d416be789a7cf165a2dabb610df9c2edeaedda7c9da198863204c4d",
+      "changed_for_publication": false
+    },
+    {
       "path": "evidence/main-experiment-review-20261110.md",
       "canonical_sha256": "e8fbd2037a5f6ceb80b3858c585b62273df4edf70b56fa07974979d9c49ab255",
       "public_sha256": "e8fbd2037a5f6ceb80b3858c585b62273df4edf70b56fa07974979d9c49ab255",
@@ -766,8 +778,8 @@
     },
     {
       "path": "scripts/prepare_public_snapshot.py",
-      "canonical_sha256": "939c491c677a58ce1dba277ce8b9c8017d9e555a0950668dac0d9e2ba88fe695",
-      "public_sha256": "939c491c677a58ce1dba277ce8b9c8017d9e555a0950668dac0d9e2ba88fe695",
+      "canonical_sha256": "8b345c22087cc37423548cd2184bcb2e5f6516a33ad64102299ec3c5d0765500",
+      "public_sha256": "8b345c22087cc37423548cd2184bcb2e5f6516a33ad64102299ec3c5d0765500",
       "changed_for_publication": false
     },
     {
@@ -885,6 +897,12 @@
       "changed_for_publication": false
     },
     {
+      "path": "scripts/smoke_functiongemma_m22.py",
+      "canonical_sha256": "5c94076af02b3842691de312595cf005fd04070ff953e63a017511ee7c8ce17e",
+      "public_sha256": "5c94076af02b3842691de312595cf005fd04070ff953e63a017511ee7c8ce17e",
+      "changed_for_publication": false
+    },
+    {
       "path": "scripts/supervise_model_run.py",
       "canonical_sha256": "c11096050db1f2fb2d552a15c0d4277b2657049fe69e44878718a3a44a44496e",
       "public_sha256": "c11096050db1f2fb2d552a15c0d4277b2657049fe69e44878718a3a44a44496e",
@@ -912,6 +930,12 @@
       "path": "scripts/verify_foundation.py",
       "canonical_sha256": "95e4920a93baa0084aaa553263204f6da38c521a4f139ac1eee65521fcfab7a2",
       "public_sha256": "95e4920a93baa0084aaa553263204f6da38c521a4f139ac1eee65521fcfab7a2",
+      "changed_for_publication": false
+    },
+    {
+      "path": "scripts/verify_functiongemma_m22_step2.py",
+      "canonical_sha256": "706200df59daf7261de61f4aa562d4418540272e75dc740e754565f9c7ee8bcf",
+      "public_sha256": "706200df59daf7261de61f4aa562d4418540272e75dc740e754565f9c7ee8bcf",
       "changed_for_publication": false
     },
     {

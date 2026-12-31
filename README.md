@@ -4,10 +4,19 @@ This independent public history begins with a reviewed snapshot of an existing
 locally developed project. Original private Git history is not included.
 Original code is MIT; third-party material keeps its own terms. See
 [publication notes](PUBLICATION-NOTES.md) and [notices](THIRD_PARTY_NOTICES.md).
-FunctionGemma-first future direction is authorized; specialization is not yet
-implemented or trained.
+FunctionGemma reminder specialization is an incomplete experiment: the M22
+compatibility smoke failed after two valid LoRA updates. No pilot or paired
+quality result is available. See evidence/m22-functiongemma.md.
 
 # Fine-Tuning Small Local Language Models
+
+**Experimental M22 status:** FunctionGemma reminder specialization is blocked
+before its pilot. Two genuine BF16 LoRA updates produced an intact, independently
+reloaded adapter with changed logits; three subsequent smoke updates violated
+the intended frozen-base boundary. The five-update limit is exhausted. There
+are no FunctionGemma paired accuracy results or reminder demo yet. See the
+[M22 execution record](evidence/m22-functiongemma.md). The historical M13 release
+and demonstration below remain unchanged.
 
 Project 01 specializes a local **Gemma 3 4B Instruct** model for English intent
 classification and verbatim slot extraction. It demonstrates genuine 4-bit

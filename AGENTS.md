@@ -22,8 +22,12 @@ reusable MLOps platform.
 M21 is complete: independent public snapshot plus FunctionGemma270M-first
 feasibility investigation. Preserve canonical Git and historical MASSIVE runtime;
 public updates use the isolated exporter/repository, never canonical private refs.
-No M22, native model training, new workflow implementation or heldout evaluation
-is authorized. Read M21 evidence and current handoff before any continuation.
+M22 owner authorization supersedes the previous investigation-only boundary:
+native reminder draft/find/removal-preview, maximumfive compatibility updates,
+then one conditional BF16-LoRA pilot. Current smoke FAILED; allfive updates
+consumed. No more model updates/pilot before the explicit continuation gate in
+HANDOFF and evidence/m22-functiongemma.md. Do not replay fixtures, use invalid
+checkpoints3–5 or initialize pilot from smoke. Historical holdouts remain closed.
 
 The active task is English MASSIVE 1.1 intent classification and verbatim slot
 extraction using Gemma 3 4B IT and its pinned 4-bit MLX text conversion,

@@ -1,5 +1,14 @@
 # Project 01 plan
 
+**Current milestone (M22) — blocked compatibility smoke.** Owner approved native
+FunctionGemma reminder specialization. Exactly five smoke updates executed:
+1–2 valid BF16 LoRA; 3–5 invalid because reload left base trainable. No pilot
+started. Reload freeze/assertion corrected; independent step2 load/logit/Adam/RNG
+verification passed with ZERO updates. Five-update budget exhausted; corrected
+optimizer continuation requires one explicitly authorized new-fixture update.
+TOPv2 terms/conversion/partitions remain unresolved. No baseline/evaluation/demo,
+no promotion. Read [M22 execution record](evidence/m22-functiongemma.md) and HANDOFF.
+
 **Current milestone (M21) — publication verified; feasibility investigation complete.**
 Public independent source history is on Sharvil9/fine-tuning-small-local-language-models,
 main, historical snapshot/tag preserved. MIT original code, explicit third-party

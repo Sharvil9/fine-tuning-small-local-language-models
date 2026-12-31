@@ -1,5 +1,46 @@
 # Project 01 handoff
 
+## M22 blocked — smoke budget exhausted; independent step-two load verified
+
+Read evidence/m22-functiongemma.md/json first. Five engineering-fixture updates
+consumed; steps 1–2 valid BF16 LoRA, steps 3–5 invalid because fresh adapter load
+left base trainable. All original logs/checkpoints preserved. Never run smoke
+again, replay any fixture 1–5 or use checkpoints 3–5. Do not initialize pilot
+from smoke. No baseline, pilot, selection, comparison or reminder demo started.
+
+Independent ZERO-update process verified step two: 84 tensors/632,832 LoRA params,
+170 Adam states at step 2 and RNG equal; all 236 base tensors equal original;
+file SHA unchanged; finite logits changed (max delta 1.5). Raw load exposed 320
+trainables; corrected freeze guard restores exactly 84. Guard has NOT been
+optimizer-tested. Valid adapter SHA-256:
+d0e48c2901c6791a0ca7042fe536e94e6d22d37862b827eb40f0ddf6982c4961.
+
+Original groups 66648/67014 exited; independent verification group 67484 exited
+0 without watchdog stop. No model process found before independent verification.
+All plans/PIDs/commands and outcomes: runs/functiongemma-m22. Inspect live state
+after interruption. Smoke elapsed 28.038 s/peak MLX 6.079 GiB, transient warning
+pressure/global swap growth; valid step-two peak 1.407 GiB. Original failed
+executed source was not immutably saved before correction; current source is
+corrected. No successful smoke result exists.
+
+Pinned raw TOPv2 acquired, 17,840 reminder training rows; prepared/frozen
+partitions: 0. Archive absent from targeted locations; equivalent converter not
+implemented. Usage terms unresolved. Eval/test labels uninspected; historical
+heldouts closed.
+
+**Exact next action:** owner may authorize ONE additional update on a NEW authored
+fixture after valid step-two adapter/Adam/RNG reload, with exact 84 trainables and
+base integrity before/after. Five-update cap explicitly exhausted; no automatic
+sixth update or pilot. If continuation passes, resolve TOPv2 terms, prepare/freeze
+data, then existing baseline/one-pilot authorization applies. Never rerun the
+completed zero-update verification, prior smoke or any historical evaluation.
+No second pilot.
+
+Source/evidence finalization: reviewed canonical commit, existing privacy exporter
+into separate public checkout, reviewed incremental commit/push preserving M21 tag.
+No data/logs/model/adapter/optimizer distribution. Final commit/hash/publication
+state and exact next action: runs/functiongemma-m22/completion.json.
+
 ## M21 complete — public snapshot and FunctionGemma investigation
 
 M21-A public repository https://github.com/Sharvil9/fine-tuning-small-local-language-models
