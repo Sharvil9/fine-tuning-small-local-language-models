@@ -19,6 +19,12 @@ reusable MLOps platform.
 
 ## Current technical boundary
 
+M21 is complete: independent public snapshot plus FunctionGemma270M-first
+feasibility investigation. Preserve canonical Git and historical MASSIVE runtime;
+public updates use the isolated exporter/repository, never canonical private refs.
+No M22, native model training, new workflow implementation or heldout evaluation
+is authorized. Read M21 evidence and current handoff before any continuation.
+
 The active task is English MASSIVE 1.1 intent classification and verbatim slot
 extraction using Gemma 3 4B IT and its pinned 4-bit MLX text conversion,
 `mlx-community/gemma-3-text-4b-it-4bit`, revision

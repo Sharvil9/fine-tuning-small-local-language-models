@@ -1,5 +1,12 @@
 # Project 01 specification
 
+M21 establishes independent public source publication and a FunctionGemma270M-first
+future direction integrating Group A. The proposed service-request workflow and
+native tool-call contract are investigation outputs, not an approved application.
+BF16 artifact/tokenizer and static backend support were inspected; genuine
+FunctionGemma model adaptation remains unverified and requires separate M22
+authorization. Historical M13/M14 inference below remains frozen and usable.
+
 **Current release task (M19).** Project 01 is a local English MASSIVE
 intent classifier and slot extractor using Gemma 3 4B and the fixed M13
 step-1,440 QLoRA adapter. Its prompt, JSON contract and exact slot multiset

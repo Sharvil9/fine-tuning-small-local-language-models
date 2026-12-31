@@ -237,8 +237,11 @@ Git objects and model artifacts. Model/data conditions remain separate; see
 in M21 evidence. Deployment and trained-artifact distribution are not authorized.
 
 The next approved direction is FunctionGemma270M with the five Group A
-capabilities. Feasibility investigation follows verified source publication;
-no FunctionGemma specialization is implemented or trained yet.
+capabilities. Feasibility investigation followed verified source publication; metadata and
+native tokenizer checks passed, but actual FunctionGemma loading/training remains
+unverified. See [M21 publication](evidence/m21-a-publication.md) and
+[FunctionGemma investigation](evidence/m21-b-functiongemma.md). No new
+specialization or practical workflow is implemented.
 
 Earlier [Spider Text-to-SQL work](evidence/independent-engineering-review-20261110.md)
 is preserved as an unsuccessful specialization: execution accuracy changed

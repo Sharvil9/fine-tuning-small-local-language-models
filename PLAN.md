@@ -1,12 +1,17 @@
 # Project 01 plan
 
-**Current milestone (M21-A) — blocked before GitHub publication.** Group A and
-FunctionGemma270M are approved future direction; no practical workflow is approved,
-and M20 remains deferred. The required first publication step is pending explicit
-visibility and historical-personal-metadata decisions; source-code licensing is
-also unchosen. See [preflight](evidence/m21-a-publication-preflight.md) and HANDOFF.
-No publication, history rewrite, new model work or M21-B investigation occurred.
-Finish and verify publication before any FunctionGemma feasibility work.
+**Current milestone (M21) — publication verified; feasibility investigation complete.**
+Public independent source history is on Sharvil9/fine-tuning-small-local-language-models,
+main, historical snapshot/tag preserved. MIT original code, explicit third-party
+notices, privacy-safe exporter/hash mapping; original canonical ten commits and
+local artifacts preserved. M21-B identifies existing upstream BF16 FunctionGemma
+and verifies native tokenizer/mask metadata, but actual MLX loading/training is
+not verified. Recommend BF16 LoRA and a separately authorized five-update smoke.
+Three workflows compared; service-request draft/search/proposed-update intake is
+recommended for owner review, not approved or implemented. Curated domain data
+and human/family-separated evaluation proposed;80/90/95% remain targets. Stop
+before M22. [Publication](evidence/m21-a-publication.md),
+[FunctionGemma investigation](evidence/m21-b-functiongemma.md), HANDOFF.
 
 **Previous milestone (M19) — complete local portfolio candidate.** The README,
 architecture, two-minute demo, interview notes, release identity and publication

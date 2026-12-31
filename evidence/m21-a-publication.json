@@ -1,0 +1,40 @@
+{
+  "canonical_source_commit": "2d653c5e254816be1344b8d52e1e6be16286febf",
+  "public_snapshot_commit": "8ab223461dbbae7d67b499bcde6f4f23cfcc9ac0",
+  "tag": "massive-snapshot-v0.1.0",
+  "branch": "main",
+  "repository_url": "https://github.com/Sharvil9/fine-tuning-small-local-language-models",
+  "visibility": "public",
+  "files": 193,
+  "private_git_objects_copied": false,
+  "scan": "bounded selected193-file scan; no known owner paths, personal emails, credential patterns or prohibited artifacts",
+  "recovery": "Inspect actual remote refs before retry. Never recreate repository/history or force push; preserve initial commit/tag.",
+  "verified": true,
+  "remote_tree_matches_all193_blobs": true,
+  "anonymous_HTTP200_byte_matches": {
+    "README.md": "8b75b1730788f8f1f76336a0eaffdc3b94830bb15fd504b63f1de5226c1499e2",
+    "LICENSE": "a2ace5c57561c8e50f667d7808ef4ec7eae2dd833ae1eb41b5d57c83b053b5b4",
+    "src/project01/intent_slots.py": "5a6cd30e3aeeb4b291a91c30d3dc31cd7e16268a70bbc9f9aedbec507e422ec6"
+  },
+  "public_root_commit_has_no_parents": true,
+  "public_noreply_metadata_verified": true,
+  "tag_peeled_matches_snapshot": true,
+  "canonical_original10_commits_preserved": true,
+  "canonical_public_remote_absent": true,
+  "checks": "GitHub API metadata/commit/tree; git ls-remote; anonymous raw HTTP; bounded local reachable-public-tree scan",
+  "minimal_regression": {
+    "exit_code": 0,
+    "seconds": 9.069426959002158,
+    "adapter_tensors_verified": 112,
+    "finish_reason": "stop",
+    "public_runtime_sha256": "5a6cd30e3aeeb4b291a91c30d3dc31cd7e16268a70bbc9f9aedbec507e422ec6"
+  },
+  "privacy_note": "Bounded reviewed snapshot; canonical originals remain local; no absolute home paths or private email values included.",
+  "MIT_scope": "original owner-authored code, third-party material separately attributed",
+  "public_fixture_checks": {
+    "passed": 26,
+    "skipped": 1,
+    "seconds": 6.94,
+    "skip": "External historical M14 source artifacts are intentionally not included in the public checkout."
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "artifact": {
+    "repo": "google/functiongemma-270m-it",
+    "cache_revision": "39eccb091651513a5dfb56892d3714c1b5b8276c",
+    "local_location": "HF cache models--google--functiongemma-270m-it/snapshots/39eccb091651513a5dfb56892d3714c1b5b8276c",
+    "files": {
+      "model.safetensors": {
+        "bytes": 536223056,
+        "sha256": "af4f8a7c4c5eb82291759fd828720c7bcfcb92a5274556d13dde3caccf5f427b"
+      },
+      "added_tokens.json": {
+        "bytes": 63,
+        "sha256": "52233b287bd11f2f03d19fb9823e15698d9d55a811e2cce8f02bae2551d97153"
+      },
+      "tokenizer_config.json": {
+        "bytes": 1155716,
+        "sha256": "105f9a5740d9be1c455c4979f50ac0d60d9df8b2056498d8ab9a8cdfbdebb4a8"
+      },
+      "special_tokens_map.json": {
+        "bytes": 706,
+        "sha256": "d39df6f8ddb132a622394f05a603b166ba5f22d485483e30d06c1821ef4ac9b4"
+      },
+      "config.json": {
+        "bytes": 1323,
+        "sha256": "a27aebbe2b4dd4be03e8907349eff4354f90ce265c980509218686be93a9abb6"
+      },
+      "tokenizer.json": {
+        "bytes": 33384901,
+        "sha256": "cab06510581429a52484f103c9df074578506a025c40db1197d3625041566ca7"
+      },
+      "generation_config.json": {
+        "bytes": 176,
+        "sha256": "f3f694d69c044000d84e777938fe314137af2ae06014c552332d1c82f5e1b13d"
+      },
+      "tokenizer.model": {
+        "bytes": 4689144,
+        "sha256": "aa009fcbc3589a9904d30d04834094fea4653c2ac6d2de2cd1262d4f7a50ceb3"
+      },
+      "README.md": {
+        "bytes": 21177,
+        "sha256": "83d5bc5eab2536cd4064fc502cc40e987388cc0ed7136067a423bafab1ece81d"
+      },
+      "tiny_garden.litertlm": {
+        "bytes": 288440320,
+        "sha256": "c0b243c22553d4cb8451eade37710199b33b9002c58752efc0094e0fed5ad1c2"
+      },
+      "chat_template.jinja": {
+        "bytes": 13792,
+        "sha256": "db61fb01017bd82401d3ffca4f8e066cd56ff6d38d2a30c4058770c0bf7ab49b"
+      },
+      ".gitattributes": {
+        "bytes": 1627,
+        "sha256": "8f5aea86bada97d79a423382081aa690ce44242f67b5e0c7cc0a4d9127898e2c"
+      }
+    },
+    "safetensor_count": 236,
+    "stored_parameter_count": 268098176,
+    "dtypes": [
+      "BF16"
+    ],
+    "control_tokens": {
+      "<start_function_declaration>": 46,
+      "<end_function_declaration>": 47,
+      "<start_function_call>": 48,
+      "<end_function_call>": 49,
+      "<start_function_response>": 50,
+      "<end_function_response>": 51,
+      "<escape>": 52,
+      "<end_of_turn>": 106
+    },
+    "tokenizer_only_check": {
+      "prompt_tokens": 93,
+      "full_tokens": 113,
+      "supervised_tokens": 20,
+      "prefix_equal": true,
+      "rendered_native_target_tail": "ape>OBJECT<escape>}}<end_function_declaration><end_of_turn>\n<start_of_turn>user\nShow status of R-42<end_of_turn>\n<start_of_turn>model\n<start_function_call>call:lookup_status{request_id:<escape>R-42<escape>}<end_function_call><start_function_response>"
+    },
+    "weights_loaded_for_inference": false,
+    "forward_backward_or_optimizer_executed": false,
+    "native_generation_defaults": "do_sample true top_k64/top_p.95; future evaluation must explicitly freeze deterministic settings",
+    "tiny_garden_asset": "Separate288440320-byte LiteRT-LM asset; not the BF16 base and not used for MLX adaptation"
+  },
+  "static_compatibility": {
+    "versions": {
+      "mlx": "0.32.2",
+      "mlx-lm": "0.32.2",
+      "transformers": "5.22.1"
+    },
+    "installed_files_sha256": {
+      "models/gemma3_text.py": "884bb398288beda5e90caf3de60a15f5d17b8e383d28c85cca07de1e0aeafa38",
+      "utils.py": "2803ff8d2298b0854797d78b16387c394801d16c57bfb30cf42ac4efbdee2873",
+      "tuner/utils.py": "f59f3c027176a3975fe60e7fbd9f3f38723c27c3f888cf9e591c103f93f68588",
+      "tuner/lora.py": "4d3a8edab111d4ddba33398ba8700203db7b61621c39e9c348fdd50e57278b45",
+      "tuner/trainer.py": "0b6027fdb11803e951ceee52c83a81f82daa922ea8c6b7ca6888953461064e8e",
+      "tuner/datasets.py": "dcd675376d68d1813261c8389236b586b16b9a58a5ea80be8eb535bb9d0e9689"
+    },
+    "tensor_file_layout_complete": true,
+    "architecture": "gemma3_text;18layers hidden640 intermediate2048 heads4 KVheads1 head_dim256 vocab262144 sliding512 pattern6",
+    "static_compatibility": "Loader accepts model*.safetensors; config dispatch exists; sanitize ties output to embedding when lm_head absent; LoRA supports nn.Linear and QuantizedLinear; default_loss masks prompt via offsets; ChatDataset passes tools through native template. Actual FunctionGemma loading/gradients/reload NOT executed.",
+    "checkpoint_caveat": "Stock adapter saves omit full optimizer/order/budget recovery; use existing task-bounded atomic full-state protocol for future authorized smoke/training.",
+    "proposal": "Existing BF16 base + LoRA first. Last6layers seven projections rank8scale8 yields632832 trainable params; provisional until workflow/compatibility approval. No automatic4bit conversion."
+  },
+  "public_dataset_metadata": {
+    "mobile_metadata": {
+      "sha": "e920309bc2acbc2e99a5e3201cf37df2b9fd9151",
+      "license": "cc-by-4.0",
+      "files": [
+        ".gitattributes",
+        "README.md",
+        "dataset.jsonl"
+      ]
+    },
+    "xlam_metadata": {
+      "sha": "26d14ebfe18b1f7b524bd39b404b50af5dc97866",
+      "license": "cc-by-4.0",
+      "files": [
+        ".gitattributes",
+        "README.md",
+        "figures/dataset_pie_chart.png",
+        "figures/function-call-overview.png",
+        "figures/overview.jpg",
+        "xlam_function_calling_60k.json"
+      ]
+    }
+  },
+  "small_example_inspection": {
+    "mobile_rows": 2,
+    "mobile_total": 9654,
+    "xlam_row_access": "HTTP401, not bypassed; public card example inspected instead"
+  },
+  "verdict": "PROCEED to owner workflow review and separately authorized bounded compatibility smoke; not full training",
+  "model_forward_or_gradients_performed": false,
+  "tokenizer_only": true,
+  "new_model_or_full_dataset_download": false,
+  "sources": [
+    {
+      "title": "FunctionGemma model card",
+      "url": "https://huggingface.co/google/functiongemma-270m-it"
+    },
+    {
+      "title": "Native format and limitations",
+      "url": "https://gemma.ai/models/functiongemma/formatting/"
+    },
+    {
+      "title": "Google specialization recipe",
+      "url": "https://gemma.ai/models/functiongemma/fine-tuning/"
+    },
+    {
+      "title": "Mobile Actions",
+      "url": "https://huggingface.co/datasets/google/mobile-actions"
+    },
+    {
+      "title": "APIGen60k",
+      "url": "https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k"
+    },
+    {
+      "title": "BFCLV3 evaluation principles",
+      "url": "https://gorilla.cs.berkeley.edu/blogs/13_bfcl_v3_multi_turn.html"
+    }
+  ]
+}

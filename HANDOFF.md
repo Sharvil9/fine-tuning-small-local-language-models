@@ -1,5 +1,69 @@
 # Project 01 handoff
 
+## M21 complete — public snapshot and FunctionGemma investigation
+
+M21-A public repository https://github.com/Sharvil9/fine-tuning-small-local-language-models
+was verified before M21-B. Independent initial root `8ab223461dbbae7d67b499bcde6f4f23cfcc9ac0`,
+tag `massive-snapshot-v0.1.0`; canonical original ten commits remain untouched.
+Canonical has no public remote. Public checkout is `runs/m21-publication/public/`.
+Exporter `scripts/prepare_public_snapshot.py` plus PUBLICATION.json records
+canonical/public SHA mappings and publication-safe copies. MIT applies only to
+original code; THIRD_PARTY_NOTICES retains model/data conditions. No artifacts
+or private Git history were distributed. Same-disk backup limits remain.
+
+M21-B found existing HF `google/functiongemma-270m-it`, cached revision
+39eccb091651513a5dfb56892d3714c1b5b8276c. BF16 safetensors536223056bytes,
+236 tensors /268098176 stored parameters; full local layout and hashes checked.
+WeightSHA af4f8a7c4c5eb82291759fd828720c7bcfcb92a5274556d13dde3caccf5f427b.
+Separate tiny_garden.litertlm is not the BF16 training base. Native tokenizer
+fixture93prompt/113full/20supervised tokens preserved exact prefix. Project
+MLX/MLX-LM0.32.2 supports matching architecture/LoRA by code inspection, but
+FunctionGemma actual loading, gradients, update and reload were NOT executed.
+Recommend BF16 LoRA first; no extra download, conversion or framework change.
+
+Read `evidence/m21-a-publication.md`/json and `m21-b-functiongemma.md`/json.
+Reports distinguish observations, estimates, proposed contracts and unverified
+model behavior. Recommend local service-request draft/search/proposed-update
+workflow for owner review; NOT approved or implemented. Three candidates and
+Mobile Actions/xLAM/BFCL methods investigated. Two Mobile Actions rows only;
+xLAM row401 not bypassed. No full corpus or independent final cases created.
+Owner80/90/95% targets remain objectives, not achieved or guaranteed. M20 stays
+deferred. M13 and its original prompt/scorer remain the historical release.
+
+One M21-A-required PUBLIC-copy M13 CLI regression passed112 tensors in9.069s;
+never repeat it. No FunctionGemma inference/gradient, training, dependency
+installation, benchmark, new application, external actions or M22 ran.
+No model processes were launched in M21-B; existing idle Lab was not changed.
+
+**Exact next action:** owner reviews workflow demand/scope, proposed contract,
+thresholds and separately authorizes M22 bounded compatibility smoke. Proposal:
+max5updates/10min, native technical fixtures, BF16 LoRA, per-step full atomic
+checkpoint, stop/reload after2 then consume3–5 once; changed adapter/logit and
+finite/resource proof. Do not launch automatically. Do not reopen heldouts.
+
+Finalization: canonical report/docs commit, export into existing public checkout,
+review incremental diff/allowlist/privacy, commit/push normally, preserve original
+tag, verify remote tree/ref/anonymous files. Final canonical/public identities
+and recovery are saved in `runs/m21-publication/completion.json` after commits.
+After interruption inspect actual Git/remote/files first; never recreate public
+history or force-push. The original snapshot and later docs are separate commits.
+
+## M21-A verified — proceed to M21-B
+
+Public https://github.com/Sharvil9/fine-tuning-small-local-language-models
+main initial snapshot `8ab223461dbbae7d67b499bcde6f4f23cfcc9ac0`, tag
+`massive-snapshot-v0.1.0`. Independent root history; canonical original ten
+commits preserved, no public remote on canonical repo. Public tree193files
+verified against remote API and anonymous README/LICENSE/runtime access. MIT
+original code; notices retain third-party terms. Personal emails/host paths
+sanitzed with canonical/public hash mapping. One necessary public CLI check
+passed112 tensors; never repeat. Run root `runs/m21-publication`, verification
+JSON and exporter document recovery. Next: M21-B read-only FunctionGemma cache,
+installed backend and official dataset/workflow investigation. No download,
+conversion, gradient, inference benchmark, dependencies or application code.
+After report: canonical commit, exporter to existing public repo, reviewed
+incremental commit/non-force push, preserve original snapshot tag, verify update.
+
 ## M21 continuation active — approved isolated public snapshot
 
 Owner approved public visibility, independent privacy-reviewed snapshot, MIT for
