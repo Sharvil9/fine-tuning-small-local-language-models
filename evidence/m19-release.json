@@ -1,0 +1,183 @@
+{
+  "milestone": "M19 local professional portfolio candidate",
+  "verdict": "PROCEED for local demonstration and owner review; public publication unapproved",
+  "starting_source_commit": "836f865a2a6afd90002e253f2f593eed37d199c4",
+  "isolated_source_tree": "914873944060fe5373a7525390a69f6f56961e68",
+  "release_commit_record": "runs/m19-portfolio-release/completion.json",
+  "selected_adapter": {
+    "milestone": "M13",
+    "step": 1440,
+    "path": "runs/massive-nlu-m13-20261117/training/checkpoints/step-01440",
+    "tensors": 112,
+    "trainable_parameters": 3506176,
+    "incorporated_unique_training_records": 2400
+  },
+  "adapter_sha256": "dc585c7c960a1f3257836ca1c481290ba99024ee3141a68113e80809f2853b90",
+  "no_model_or_runtime_change": true,
+  "installation": {
+    "argv": [
+      "rtk",
+      "proxy",
+      "uv",
+      "sync",
+      "--locked",
+      "--extra",
+      "dev",
+      "--offline"
+    ],
+    "pid": 53593,
+    "exit_code": 0,
+    "elapsed_seconds": 0.7953136670003005,
+    "utc": "2026-12-30T17:28:09.294890+00:00"
+  },
+  "new_development_predictions": 4,
+  "cli": {
+    "exit_code": 0,
+    "process_seconds": 10.83255999999892,
+    "generation_seconds": 2.974607374999323,
+    "peak_mlx_bytes": 3560431572,
+    "adapter_tensors_verified": 112,
+    "output": "{\"intent\":\"iot_hue_lightoff\",\"slots\":[{\"name\":\"house_place\",\"value\":\"study\"}]}"
+  },
+  "resident_api": {
+    "request": {
+      "text": "turn off the bedroom lights"
+    },
+    "status": 200,
+    "raw_response": "{\"intent\":\"iot_hue_lightoff\",\"slots\":[{\"name\":\"house_place\",\"value\":\"bedroom\"}]}",
+    "parsed": {
+      "intent": "iot_hue_lightoff",
+      "slots": [
+        {
+          "name": "house_place",
+          "value": "bedroom"
+        }
+      ]
+    },
+    "health": {
+      "status": "ready",
+      "model": "mlx-community/gemma-3-text-4b-it-4bit",
+      "revision": "4f665a4c50ecfe4ecdc34056ab52fe3e3c4abf9e",
+      "adapter_sha256": "dc585c7c960a1f3257836ca1c481290ba99024ee3141a68113e80809f2853b90",
+      "adapter_tensors_verified": 112,
+      "prompt_version": "massive-en-us-json-v1",
+      "generation": {
+        "seed": 42,
+        "temperature": 0.0,
+        "max_tokens": 192,
+        "retries": 0,
+        "add_generation_prompt": true,
+        "truncation": false,
+        "prefill_step_size": 2048,
+        "max_kv_size": null,
+        "kv_bits": null,
+        "kv_group_size": 64,
+        "quantized_kv_start": 5000
+      }
+    },
+    "readiness_seconds": 5.893032583000604,
+    "request_seconds": 2.0211617499990098,
+    "api_pid_group": 53752,
+    "source_root": "runs/m19-portfolio-release/source",
+    "benchmark": false,
+    "source_root_format": "Workspace-relative compact path; original absolute path retained in the hashed ignored API response record."
+  },
+  "browser": {
+    "utc": "2026-12-30T17:32:39.789839+00:00",
+    "new_predictions": 2,
+    "base_worker_pid": 53901,
+    "adapted_worker_pid": 53930,
+    "exact_prompt_digest_equal": "8a817b0ab711d8a82f373881f888bc0c118c0be1b61218a9cc2b38631d8f16f0",
+    "base_adapter_tensors": 0,
+    "adapted_adapter_tensors": 112,
+    "completed_pair_seconds_ui_rounded": 17.1,
+    "base_generation_seconds_ui_rounded": 2.85,
+    "adapted_generation_seconds_ui_rounded": 2.31,
+    "strict_and_diagnostic_both_verified": true,
+    "reference_explicitly_user_provided": true,
+    "raw_and_identity_details_preserved": true,
+    "M17_recorded_source_ids": [
+      "massive:en-US:12791",
+      "massive:en-US:7617"
+    ],
+    "benchmark_regeneration": false,
+    "artifacts": [
+      "browser-pair.json",
+      "browser-live-ax.txt",
+      "browser-identities-ax.txt",
+      "browser-strict-ax.txt",
+      "browser-recorded-ax.txt",
+      "browser-live.jpg"
+    ],
+    "remaining_action": "Stop isolated idle Lab and restore original app. Never repeat completed pair."
+  },
+  "tests": {
+    "passed": 26,
+    "skipped": 1,
+    "skip_reason": "External M14 source artifacts intentionally absent in isolated copy; historical consistency test explicitly skipped.",
+    "renderer": true,
+    "javascript_syntax": true,
+    "lock_check": true,
+    "wheel": {
+      "wheel": "runs/m19-portfolio-release/wheel/project01_local_nlu-0.1.0-py3-none-any.whl",
+      "wheel_sha256": "1276676dd816b8e146d18a05cc26e66ffa80ad5a2f35c9614c7d755e66a32bca",
+      "all_six_Lab_assets_byte_equal": true,
+      "all_four_entrypoints_packaged": true,
+      "protected_runtime_lock_snapshots_match_original_and_isolated_source": {
+        "src/project01/intent_slots.py": "fde5a1ba8b93ada045e81d494b3aee8e9740c3e9f646a96bed21aac01a60e2f1",
+        "src/project01/nlu_server.py": "c4fc87b5defa382aebb8b03954c6413a6d5de8068b6f3a28ebd1de99d8cbe4f0",
+        "src/project01/adaptation_lab.py": "fe5bb8c55390cfb4c19155cd0b6086e8dc17ed72c9861abe3ab0f469ccff74b7",
+        "src/project01/lab/index.html": "3219a0a8ab0d9d0538f8944ea23ecf7b046ef26714b856fd226cbc8f3a47a3f7",
+        "src/project01/lab/lab.css": "55cb49f9903a800960dbb7524ba34060e597e5f7bd65d0a5e56b979fb47b6357",
+        "src/project01/lab/lab.js": "588399932a613a80a764c5345a5343c57d8be3fc7ec604e153a55c4267179fdc",
+        "src/project01/lab/m14.json": "4fb1cd44f20f4689ef400e314932fcad863e7a9bdd005c050c3788d6471e9570",
+        "src/project01/lab/m17.json": "c95868f34c66b2bf6401e147cf8f9404fe43bd3b139147e5b387e6e5ed52911a",
+        "src/project01/lab/m18.json": "47933ecfaa86a1f3ea9f2b57386b63406ba46736c2a9503c7459e29d11178058",
+        "uv.lock": "1e3f3a592d2184a53fc89c5d594f32c1c3a3f974c9269eb57689f6ded458f39b"
+      },
+      "model_weights_duplicated": false,
+      "installed_wheel_inference_tested": false,
+      "note": "Inference tested through fresh editable source install. Wheel check verifies packaging only; absolute-path model provenance remains."
+    }
+  },
+  "tracked_review": {
+    "at_scan_files": 184,
+    "credential_matches": [],
+    "files_over_10MiB": [],
+    "unexpected_weight_or_env_files": [],
+    "absolute_user_path_file_count": 27,
+    "source_license_present": false,
+    "limited_scan_not_secret_absence_guarantee": true
+  },
+  "not_verified": [
+    "arbitrary-machine model relocation",
+    "clean-room historical training replay",
+    "off-device recovery",
+    "production semantic reliability",
+    "public distribution readiness"
+  ],
+  "publication_requirements": "docs/release.md#publication-checklist",
+  "evidence_sha256": {
+    "source-copy.json": "bf40663ce43bd21bee1fa2840a18e0f827b2f632ec04360e729816e6cd193f5b",
+    "setup-result.json": "2ff977bc669edfb2ce19af6233f561816b615ab6034f6e035a4ca354eec4c6f7",
+    "setup.log": "faf22f9ea998e7b02bfa72a99bf7c9b1b60f820c965f94de514fa5b54b6abf0d",
+    "isolated-environment.json": "1f2bc735c3326db890fee0719a7b0cf2410fc213f50bb60867a322f1d4f394a6",
+    "cli-result.json": "a8a54a97806d1dd9a955db4e9d12c2aca7babc69df3e3f39779191cc465ed22c",
+    "cli-prediction.json": "94019a8744af6dac7ffbae4ae95a851f7eb60845846912d8063be3cedc1eb8da",
+    "api-response.json": "3731909c05e8c49ee90d8631d6853523815e7342d6ae887c0970bfec495bcc8e",
+    "api-cleanup.json": "a9885a35099bc96d0f2de2a4d171a379051cdc92d4c2f8893780722f7609e702",
+    "cli-api-watchdog.jsonl": "5a2a1db3b9b9b48d6412e5611a608e07d655aa034af70b350378cfaabcf66654",
+    "browser-pair.json": "710b23c7e29f76a8dca444fefca16819dd414e8d48ca6a07fbc0c53cd882dd7c",
+    "browser-verification.json": "fc60ba323d93d1419a897eed74ddd6971f7f192ea90a2ced2e2b4ca23e4a434f",
+    "browser-live.jpg": "f903e1bc82028bf026d3bd9120d83db9dfa3e475dc8f353042fac5f3f72ded27",
+    "release-checks.json": "e5d87f4b85c57d41129315ec34738a69c8d968f1587984a1cdfa21e754a02c5b",
+    "release-tests.xml": "423553d9414ffeea20322b4e9bc3bcb880b91cc911dade544416581aa2044a5a",
+    "packaging-preservation.json": "b372c41d317e7b279c3cab8380edf77ccebe7e087f9d299ecabe7146692396e1",
+    "tracked-file-review.json": "c062b9cbc351787c24751634ea19bce3f4f73d1f21a1672c39e9aa1a9106393b",
+    "official-source-review.json": "a794e48170c2931d5250dace59fdbc8c0b4d32a0d82b864e6edaca2d0eca212f"
+  },
+  "new_training": false,
+  "official_test_regenerated": false,
+  "tag_created": false,
+  "pushed_or_distributed": false
+}

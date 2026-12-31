@@ -1,0 +1,385 @@
+{
+  "arguments": {
+    "limit": 32,
+    "max_result_bytes": 1048576,
+    "max_rows": 1000,
+    "max_seconds": 3.0,
+    "max_vm_steps": 1000000,
+    "output": "${PROJECT_ROOT}/evidence/gold-validation-20261105.json",
+    "prepared_dir": "${PROJECT_ROOT}/data/processed/spider-v1",
+    "seed": 42,
+    "source_dir": "${PROJECT_ROOT}/data/raw/official_20261104/spider_data",
+    "total_seconds": 110.0
+  },
+  "counts": {
+    "other_execution_error": 1,
+    "success": 31
+  },
+  "elapsed_seconds": 3.9356,
+  "empty_successes": 3,
+  "inputs": {
+    "database_sha256": {
+      "database/activity_1/activity_1.sqlite": "9e32fff45bbcf0d0f4304bf646d52c651063f3c128d974d72cb751d5cf105c83",
+      "database/aircraft/aircraft.sqlite": "2b92973e99d8348a324e318fd4d62645ebe428e7346b51277e78385d1ad3b1ef",
+      "database/apartment_rentals/apartment_rentals.sqlite": "42121c39f5132a9df8eea63ff01d4cdb446144e020079c073a58a949f9d40e34",
+      "database/architecture/architecture.sqlite": "ea405f3511d01a3f7d688fbec2b214b7fb82ed9f5795f424a0e1a655f704d406",
+      "database/bike_1/bike_1.sqlite": "f5ae0e24e3a9d860a38ec6256828e3b9e37691c80931ef554adc202f8eb2950c",
+      "database/college_2/college_2.sqlite": "cb729920ad0b7f06d38a12f6f678307964acc7d3417af83d98c519c65c90d386",
+      "database/cre_Docs_and_Epenses/cre_Docs_and_Epenses.sqlite": "87b83375d433672b428afaffa8f586fd73456b5e49f2609c1feae42d90cd4c79",
+      "database/customers_and_addresses/customers_and_addresses.sqlite": "7d8ceb2520e7b2db55eca8c2a1e9a52a5f1d9e27d7f0dd11bcd367274e6fee96",
+      "database/debate/debate.sqlite": "6e9d72cbaf8e3e695a2e8865e6a35ee8c73042ddd651c30b1816d72fadfccaa7",
+      "database/document_management/document_management.sqlite": "6f1909fa7b9c40160a1c0bcf147fdd73310e3518c739622c507e439f43f7cc31",
+      "database/game_injury/game_injury.sqlite": "5c4ab959ae9249dbdd075b639b740e5fa3397f25645904d80479b886d34238be",
+      "database/hospital_1/hospital_1.sqlite": "9814885b9c315749a4b57d4532e489260640eb79daf3f06b8de465aa27416dd1",
+      "database/insurance_policies/insurance_policies.sqlite": "78d46ef4ac473552b94ae9b380aec85c33bf98a8512e24612cdc05c60405d2e4",
+      "database/local_govt_in_alabama/local_govt_in_alabama.sqlite": "f019a15a37c83e9bf3d6fb3831f242714a5629b5e83886201dbf65fb1a6d35fa",
+      "database/local_govt_mdm/local_govt_mdm.sqlite": "d0ebfc3700908467260642cd68906225899d55f4932a2fa65f84001f871f396c",
+      "database/music_2/music_2.sqlite": "1d2ab9310c84c5acb0c2b30f0ba52898d73a86a89c721131032260c827bdf8b9",
+      "database/product_catalog/product_catalog.sqlite": "818f8d5d6eca960ad28bc088d87085a1cf4fed4aa0c59fdb016784b5d23bd70a",
+      "database/products_gen_characteristics/products_gen_characteristics.sqlite": "5b964952f7d61b20885b5a90e0cde1e5d2bceb19ee57bdb21fc8f2fdd2ade331",
+      "database/student_1/student_1.sqlite": "671cc99b3e2cbc52547377eecdcbb365347aa4a3ff706243d48520bcd24658df",
+      "database/tracking_software_problems/tracking_software_problems.sqlite": "a394607a1a212b5e6e6a356171fdb7969300b3f08a5b5b563c69fcafedc9b0de",
+      "database/wedding/wedding.sqlite": "d73acad10719e5616f4ded960b5341a0e34e7c5780f5182bb996b5887c5a6f6e"
+    },
+    "manifest_sha256": "cc30964112dfecfee60e73e787cda88cdbf99489b5df9e9e8363dd481245b3d1",
+    "source_sha256": {
+      "tables.json": "61bb20aa401f03164e2d7f3b16509b7b5f79cc9c943ca7bd159046df1159e2ed",
+      "train_spider.json": "c43d0d72e59e1a9e1a60837da9bf70d5a6277226bdb7f634d544f380646f527a"
+    },
+    "validation_sha256": "f2ace331118701047021a22f290ee3f5d58db2b1e0cdf06c91dd619059f3f201"
+  },
+  "interpretation": "Reference SQL execution audit only; no model or quality metric.",
+  "kind": "internal_validation_gold_sql_audit",
+  "recorded_at_utc": "2026-11-05T09:01:02.651703+00:00",
+  "results": [
+    {
+      "elapsed_seconds": 0.116166,
+      "empty": false,
+      "source_id": "train_spider.json:4827",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.117209,
+      "empty": false,
+      "source_id": "train_spider.json:5563",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.116808,
+      "empty": false,
+      "source_id": "train_spider.json:2651",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.118889,
+      "empty": true,
+      "source_id": "train_spider.json:4063",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.112383,
+      "empty": false,
+      "source_id": "train_spider.json:318",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.118231,
+      "empty": false,
+      "source_id": "train_spider.json:2143",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.119719,
+      "empty": false,
+      "source_id": "train_spider.json:195",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.117361,
+      "empty": false,
+      "source_id": "train_spider.json:5392",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.11624,
+      "empty": false,
+      "source_id": "train_spider.json:4506",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.11322,
+      "empty": false,
+      "source_id": "train_spider.json:1212",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.114828,
+      "empty": false,
+      "source_id": "train_spider.json:6077",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.117133,
+      "empty": false,
+      "source_id": "train_spider.json:1493",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.116417,
+      "empty": false,
+      "source_id": "train_spider.json:6420",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.128045,
+      "empty": false,
+      "source_id": "train_spider.json:1636",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.136128,
+      "empty": false,
+      "source_id": "train_spider.json:6955",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.118308,
+      "empty": false,
+      "source_id": "train_spider.json:3924",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.117267,
+      "empty": false,
+      "source_id": "train_spider.json:3858",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.130919,
+      "empty": false,
+      "source_id": "train_spider.json:1465",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.178934,
+      "empty": true,
+      "source_id": "train_spider.json:5253",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.143603,
+      "empty": false,
+      "source_id": "train_spider.json:1280",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.120702,
+      "empty": false,
+      "source_id": "train_spider.json:6783",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.116154,
+      "empty": true,
+      "source_id": "train_spider.json:4831",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.117812,
+      "empty": false,
+      "source_id": "train_spider.json:5535",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.117709,
+      "empty": false,
+      "source_id": "train_spider.json:2649",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.114659,
+      "empty": false,
+      "source_id": "train_spider.json:4037",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.113943,
+      "empty": false,
+      "source_id": "train_spider.json:335",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.114348,
+      "empty": false,
+      "source_id": "train_spider.json:2146",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.117192,
+      "empty": false,
+      "source_id": "train_spider.json:129",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.115615,
+      "empty": false,
+      "source_id": "train_spider.json:5370",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.131225,
+      "source_id": "train_spider.json:4513",
+      "status": "other_execution_error"
+    },
+    {
+      "elapsed_seconds": 0.118615,
+      "empty": false,
+      "source_id": "train_spider.json:1223",
+      "status": "success"
+    },
+    {
+      "elapsed_seconds": 0.113179,
+      "empty": false,
+      "source_id": "train_spider.json:6137",
+      "status": "success"
+    }
+  ],
+  "runtime": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.7",
+    "sqlglot": "28.10.1",
+    "sqlite": "3.53.1"
+  },
+  "selected": [
+    {
+      "db_id": "aircraft",
+      "source_id": "train_spider.json:4827"
+    },
+    {
+      "db_id": "products_gen_characteristics",
+      "source_id": "train_spider.json:5563"
+    },
+    {
+      "db_id": "local_govt_mdm",
+      "source_id": "train_spider.json:2651"
+    },
+    {
+      "db_id": "student_1",
+      "source_id": "train_spider.json:4063"
+    },
+    {
+      "db_id": "product_catalog",
+      "source_id": "train_spider.json:318"
+    },
+    {
+      "db_id": "local_govt_in_alabama",
+      "source_id": "train_spider.json:2143"
+    },
+    {
+      "db_id": "bike_1",
+      "source_id": "train_spider.json:195"
+    },
+    {
+      "db_id": "tracking_software_problems",
+      "source_id": "train_spider.json:5392"
+    },
+    {
+      "db_id": "document_management",
+      "source_id": "train_spider.json:4506"
+    },
+    {
+      "db_id": "apartment_rentals",
+      "source_id": "train_spider.json:1212"
+    },
+    {
+      "db_id": "customers_and_addresses",
+      "source_id": "train_spider.json:6077"
+    },
+    {
+      "db_id": "debate",
+      "source_id": "train_spider.json:1493"
+    },
+    {
+      "db_id": "cre_Docs_and_Epenses",
+      "source_id": "train_spider.json:6420"
+    },
+    {
+      "db_id": "wedding",
+      "source_id": "train_spider.json:1636"
+    },
+    {
+      "db_id": "architecture",
+      "source_id": "train_spider.json:6955"
+    },
+    {
+      "db_id": "hospital_1",
+      "source_id": "train_spider.json:3924"
+    },
+    {
+      "db_id": "insurance_policies",
+      "source_id": "train_spider.json:3858"
+    },
+    {
+      "db_id": "college_2",
+      "source_id": "train_spider.json:1465"
+    },
+    {
+      "db_id": "music_2",
+      "source_id": "train_spider.json:5253"
+    },
+    {
+      "db_id": "game_injury",
+      "source_id": "train_spider.json:1280"
+    },
+    {
+      "db_id": "activity_1",
+      "source_id": "train_spider.json:6783"
+    },
+    {
+      "db_id": "aircraft",
+      "source_id": "train_spider.json:4831"
+    },
+    {
+      "db_id": "products_gen_characteristics",
+      "source_id": "train_spider.json:5535"
+    },
+    {
+      "db_id": "local_govt_mdm",
+      "source_id": "train_spider.json:2649"
+    },
+    {
+      "db_id": "student_1",
+      "source_id": "train_spider.json:4037"
+    },
+    {
+      "db_id": "product_catalog",
+      "source_id": "train_spider.json:335"
+    },
+    {
+      "db_id": "local_govt_in_alabama",
+      "source_id": "train_spider.json:2146"
+    },
+    {
+      "db_id": "bike_1",
+      "source_id": "train_spider.json:129"
+    },
+    {
+      "db_id": "tracking_software_problems",
+      "source_id": "train_spider.json:5370"
+    },
+    {
+      "db_id": "document_management",
+      "source_id": "train_spider.json:4513"
+    },
+    {
+      "db_id": "apartment_rentals",
+      "source_id": "train_spider.json:1223"
+    },
+    {
+      "db_id": "customers_and_addresses",
+      "source_id": "train_spider.json:6137"
+    }
+  ],
+  "selection": "seeded SHA-256 database round-robin; no holdout access",
+  "status": "incomplete"
+}

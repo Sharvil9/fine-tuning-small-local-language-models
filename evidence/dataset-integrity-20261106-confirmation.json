@@ -1,0 +1,206 @@
+{
+  "argv": [
+    "scripts/audit_dataset_integrity.py",
+    "--output",
+    "evidence/dataset-integrity-20261106-confirmation.json"
+  ],
+  "counts": {
+    "database_id_overlap": 0,
+    "excluded_training_records": 10,
+    "query_text_exact_pairs": 9,
+    "query_text_nonidentical_pairs": 1,
+    "retained_train": 5695,
+    "retained_valid": 1295,
+    "source_training_records": 7000,
+    "train_database_ids": 119,
+    "valid_database_ids": 21
+  },
+  "excluded_records": [
+    {
+      "database_id": "college_2",
+      "normalized_question_match": true,
+      "original_record_matches_manifest": true,
+      "query_text_exact_match": true,
+      "question_exact_match": true,
+      "reason": "duplicate",
+      "removed_query_sha256": "19a053e66b7e175a68c4011485a432f6b44ad53fd64bab7dac46f5dc920233e8",
+      "removed_source_id": "train_spider.json:1420",
+      "retained_partition": "valid",
+      "retained_query_sha256": "19a053e66b7e175a68c4011485a432f6b44ad53fd64bab7dac46f5dc920233e8",
+      "retained_source_id": "train_spider.json:1348",
+      "schema_qualified_target_ast_match": true,
+      "target_ast_match": true
+    },
+    {
+      "database_id": "epinions_1",
+      "normalized_question_match": true,
+      "original_record_matches_manifest": true,
+      "query_text_exact_match": true,
+      "question_exact_match": true,
+      "reason": "duplicate",
+      "removed_query_sha256": "396c590af64f80ca863e1cda4b25cd0f76f0d5939dc4cdddb5a1fc9517bfa634",
+      "removed_source_id": "train_spider.json:1716",
+      "retained_partition": "train",
+      "retained_query_sha256": "396c590af64f80ca863e1cda4b25cd0f76f0d5939dc4cdddb5a1fc9517bfa634",
+      "retained_source_id": "train_spider.json:1698",
+      "schema_qualified_target_ast_match": true,
+      "target_ast_match": true
+    },
+    {
+      "database_id": "formula_1",
+      "normalized_question_match": true,
+      "original_record_matches_manifest": true,
+      "query_text_exact_match": true,
+      "question_exact_match": true,
+      "reason": "duplicate",
+      "removed_query_sha256": "56bd7d30512c54f8186d6355e80529d6a23b8daf17f7672a73655575acd259ec",
+      "removed_source_id": "train_spider.json:2212",
+      "retained_partition": "train",
+      "retained_query_sha256": "56bd7d30512c54f8186d6355e80529d6a23b8daf17f7672a73655575acd259ec",
+      "retained_source_id": "train_spider.json:2211",
+      "schema_qualified_target_ast_match": true,
+      "target_ast_match": true
+    },
+    {
+      "database_id": "csu_1",
+      "normalized_question_match": true,
+      "original_record_matches_manifest": true,
+      "query_text_exact_match": true,
+      "question_exact_match": true,
+      "reason": "duplicate",
+      "removed_query_sha256": "2bc229635be13d55d8e1a5cb28a1ea435e657aaeedaa535fb8d52fbe892fc3fc",
+      "removed_source_id": "train_spider.json:2342",
+      "retained_partition": "train",
+      "retained_query_sha256": "2bc229635be13d55d8e1a5cb28a1ea435e657aaeedaa535fb8d52fbe892fc3fc",
+      "retained_source_id": "train_spider.json:2340",
+      "schema_qualified_target_ast_match": true,
+      "target_ast_match": true
+    },
+    {
+      "database_id": "movie_1",
+      "normalized_question_match": true,
+      "original_record_matches_manifest": true,
+      "query_text_exact_match": true,
+      "question_exact_match": true,
+      "reason": "duplicate",
+      "removed_query_sha256": "08e5076d48a2ae909feba1a2f561072016c6f7126648171eacd23a67254a2fe8",
+      "removed_source_id": "train_spider.json:2439",
+      "retained_partition": "train",
+      "retained_query_sha256": "08e5076d48a2ae909feba1a2f561072016c6f7126648171eacd23a67254a2fe8",
+      "retained_source_id": "train_spider.json:2438",
+      "schema_qualified_target_ast_match": true,
+      "target_ast_match": true
+    },
+    {
+      "database_id": "hr_1",
+      "normalized_question_match": true,
+      "original_record_matches_manifest": true,
+      "query_text_exact_match": true,
+      "question_exact_match": false,
+      "reason": "duplicate",
+      "removed_query_sha256": "3cd8a8a97a9aa90c301f95d343491e3bfd8e0f6f83ed775e15ac98400a50e063",
+      "removed_source_id": "train_spider.json:3483",
+      "retained_partition": "train",
+      "retained_query_sha256": "3cd8a8a97a9aa90c301f95d343491e3bfd8e0f6f83ed775e15ac98400a50e063",
+      "retained_source_id": "train_spider.json:3413",
+      "schema_qualified_target_ast_match": true,
+      "target_ast_match": true
+    },
+    {
+      "database_id": "hr_1",
+      "normalized_question_match": true,
+      "original_record_matches_manifest": true,
+      "query_text_exact_match": true,
+      "question_exact_match": true,
+      "reason": "duplicate",
+      "removed_query_sha256": "3cd8a8a97a9aa90c301f95d343491e3bfd8e0f6f83ed775e15ac98400a50e063",
+      "removed_source_id": "train_spider.json:3484",
+      "retained_partition": "train",
+      "retained_query_sha256": "3cd8a8a97a9aa90c301f95d343491e3bfd8e0f6f83ed775e15ac98400a50e063",
+      "retained_source_id": "train_spider.json:3414",
+      "schema_qualified_target_ast_match": true,
+      "target_ast_match": true
+    },
+    {
+      "database_id": "hr_1",
+      "normalized_question_match": true,
+      "original_record_matches_manifest": true,
+      "query_text_exact_match": true,
+      "question_exact_match": true,
+      "reason": "duplicate",
+      "removed_query_sha256": "b33a16127c7ae698f8f188ddb88815221f5bb89871264bd22d9220d9fc995186",
+      "removed_source_id": "train_spider.json:3485",
+      "retained_partition": "train",
+      "retained_query_sha256": "b33a16127c7ae698f8f188ddb88815221f5bb89871264bd22d9220d9fc995186",
+      "retained_source_id": "train_spider.json:3459",
+      "schema_qualified_target_ast_match": true,
+      "target_ast_match": true
+    },
+    {
+      "database_id": "hr_1",
+      "normalized_question_match": true,
+      "original_record_matches_manifest": true,
+      "query_text_exact_match": false,
+      "question_exact_match": true,
+      "reason": "duplicate",
+      "removed_query_sha256": "1577734aec346e97b3892730278728f472df3a7e74833b0d614d1a4cd4c26646",
+      "removed_source_id": "train_spider.json:3525",
+      "retained_partition": "train",
+      "retained_query_sha256": "2795866631a7a0c653eede6c538fdab0b607f017801e8577186a6369de62d53e",
+      "retained_source_id": "train_spider.json:3463",
+      "schema_qualified_target_ast_match": true,
+      "source_database_execution": {
+        "caveat": "equal results on one database do not prove equivalence for every database",
+        "limits": {
+          "max_rows": 1000,
+          "max_seconds": 5.0,
+          "max_vm_steps": 1000000
+        },
+        "read_only_database_sha256_before_and_after": "5e3358561f210b2f75d9ced5eafc13744c773f3f27eb8e0967afddd21fb25350",
+        "rows_each": 11,
+        "same_row_multiset": true
+      },
+      "target_ast_match": false
+    },
+    {
+      "database_id": "network_2",
+      "normalized_question_match": true,
+      "original_record_matches_manifest": true,
+      "query_text_exact_match": true,
+      "question_exact_match": true,
+      "reason": "duplicate",
+      "removed_query_sha256": "7622c5bed1940580a767f4f9a3be5888a58f6263b6d924ec6691af9b5c068ef4",
+      "removed_source_id": "train_spider.json:4399",
+      "retained_partition": "train",
+      "retained_query_sha256": "7622c5bed1940580a767f4f9a3be5888a58f6263b6d924ec6691af9b5c068ef4",
+      "retained_source_id": "train_spider.json:4398",
+      "schema_qualified_target_ast_match": true,
+      "target_ast_match": true
+    }
+  ],
+  "kind": "dataset_integrity_audit",
+  "model_operations": "none",
+  "provenance": {
+    "frozen_holdout_sha256": "8b149c76ac1a23e02e7a9b894f69958075419e0dae0092f02df5dc3cd0e75923",
+    "holdout_access": "raw public-dev and frozen cases streamed for SHA-256 only; records not parsed",
+    "manifest_sha256": "cc30964112dfecfee60e73e787cda88cdbf99489b5df9e9e8363dd481245b3d1",
+    "prior_m01_manifest_hash_matches": true,
+    "source_sha256": {
+      "dev.json": "30d64a3fccde493226df79687aed9e4a1c0129525baf44f29c0573d914d758a4",
+      "tables.json": "61bb20aa401f03164e2d7f3b16509b7b5f79cc9c943ca7bd159046df1159e2ed",
+      "train_spider.json": "c43d0d72e59e1a9e1a60837da9bf70d5a6277226bdb7f634d544f380646f527a"
+    },
+    "split_sha256": {
+      "train": "b8c45efc0d5e1f3e244ec52c672bde0870c64d2863b6e3222d3f4132e339e755",
+      "valid": "f2ace331118701047021a22f290ee3f5d58db2b1e0cdf06c91dd619059f3f201"
+    }
+  },
+  "recorded_at_utc": "2026-11-06T04:25:29.977421+00:00",
+  "runtime": {
+    "python": "3.14.7",
+    "sqlglot": "28.10.1"
+  },
+  "source_id_partition_conservation": true,
+  "sql_literal_case_preserved_probe": true,
+  "train_valid_database_and_schema_disjoint": true
+}

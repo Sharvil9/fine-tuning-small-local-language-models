@@ -1,0 +1,146 @@
+{
+  "registered_utc": "2026-12-29T15:48:24.012930+00:00",
+  "sealed_plan_sha256": "50b4eec790377c087a577c35c4faf5f09f56e44d4b3e4af876b25de838135e07",
+  "preregistration_sha256": "4416ad3d296c572cebaa4bc28781626878aceac4d888cb7557dfd3a62cd796c6",
+  "preregistration": {
+    "allocation_manifest_sha256": "d3dedd3a3c50d57f53254cc77a68419b80c361aecbc097a2152ebc38152add1a",
+    "case_count": 400,
+    "cohort_sha256": "0a2d48933fbd27af3178e02b860f62fafbc14071bfa0622a7e7f69c2fad12ca1",
+    "completion_limit": 192,
+    "conditions": {
+      "A": {
+        "adapter": null,
+        "prompt": "original"
+      },
+      "B": {
+        "adapter": null,
+        "prompt": "enhanced"
+      },
+      "C": {
+        "adapter": {
+          "config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+          "path": "${PROJECT_ROOT}/runs/massive-nlu-m13-20261117/training/checkpoints/step-01440",
+          "weights_sha256": "dc585c7c960a1f3257836ca1c481290ba99024ee3141a68113e80809f2853b90"
+        },
+        "prompt": "original"
+      },
+      "D": {
+        "adapter": {
+          "config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+          "path": "${PROJECT_ROOT}/runs/massive-nlu-m13-20261117/training/checkpoints/step-01440",
+          "weights_sha256": "dc585c7c960a1f3257836ca1c481290ba99024ee3141a68113e80809f2853b90"
+        },
+        "prompt": "enhanced"
+      }
+    },
+    "context_limit": 4096,
+    "denominator": "all frozen cases; invalid, unfinished and failed predictions remain failures",
+    "future_capacity": {
+      "comparison": 478,
+      "selection": 160
+    },
+    "generation": {
+      "add_generation_prompt": true,
+      "kv_bits": null,
+      "kv_group_size": 64,
+      "max_kv_size": null,
+      "max_tokens": 192,
+      "prefill_step_size": 2048,
+      "quantized_kv_start": 5000,
+      "retries": 0,
+      "seed": 42,
+      "temperature": 0.0,
+      "truncation": false
+    },
+    "limitations": "One fixed enhanced formulation and six training demonstrations, not all possible prompting strategies. Internal dataset experiment, not an independent real-world benchmark.",
+    "metrics": "unchanged M14 strict and symmetric single-fence score_predictions; exact slot multiset requires schema-valid output, independent of intent; nonempty-reference joint uses all slot-bearing gold rows",
+    "model": {
+      "model_manifest_sha256": "edbf85f9d739fdb89e878eb9341cdd788d2005e11926d9fdbfc57e6ffc882d84",
+      "repo": "mlx-community/gemma-3-text-4b-it-4bit",
+      "revision": "4f665a4c50ecfe4ecdc34056ab52fe3e3c4abf9e",
+      "weights_sha256": "4992b5af91dcece8eb3911dd02c4196a7bb88c5379918f19a0b1e1be93f64ac6"
+    },
+    "no_post_output_changes": true,
+    "normalization": "unchanged symmetric nlu.score_predictions(diagnostic_fence=True), one complete JSON/untagged fence only; no content repair",
+    "outcome_rule": "Report quality superiority only if all five primary criteria pass. Report operational cost and inconclusive or failed criteria separately.",
+    "primary": "C versus B, normalized joint exact match",
+    "prompt_artifacts_sha256": {
+      "runs/m17-prompt-comparison/comparison/enhanced-messages.jsonl": "8e95fdc67495b2ac5d9ed816074805395e4989fdfe40b229a4458bf486197819",
+      "runs/m17-prompt-comparison/comparison/enhanced-template.json": "9ea4f626ed3af37a7ee1c54ecae1a88b0a376d8d9d047a95e63a25d3e6d26358",
+      "runs/m17-prompt-comparison/comparison/original-messages.jsonl": "729aaad88ac129a2bb3b89b88f92a191d4d7a119528e79c6c327e54c4b64fa48",
+      "runs/m17-prompt-comparison/comparison/original-template.json": "55fd3bd94a8eb9c8fb84792d072c07e809aff7a45b874b08844efc633d75d961"
+    },
+    "purpose": "inference-only controlled test of existing adaptation versus stronger prompting",
+    "registered_utc": "2026-12-29T15:48:24.012930+00:00",
+    "secondary": [
+      "C versus A",
+      "B versus A",
+      "D versus C",
+      "D versus B"
+    ],
+    "selected_candidate": {
+      "candidate_count": 2,
+      "development_candidates": [
+        {
+          "candidate": 1,
+          "intent_accuracy": 0.8333333333333334,
+          "joint_exact": 0.0,
+          "nonempty_joint": 0.0,
+          "result_sha256": "97b646be257d8f269595e1ad785e155fefbc356ec4ce4ecad5277dbcdc670ed0",
+          "slot_f1": 0.46153846153846156
+        },
+        {
+          "candidate": 2,
+          "intent_accuracy": 0.6666666666666666,
+          "joint_exact": 0.25,
+          "nonempty_joint": 0.14285714285714285,
+          "result_sha256": "b4f8474a3aec180a5843042ddaea08378549c7315966a31a3e7edece39c386df",
+          "slot_f1": 0.47058823529411764
+        }
+      ],
+      "development_case_count": 12,
+      "no_comparison_outputs_exist": true,
+      "no_third_candidate_permitted": true,
+      "selected_candidate": 2,
+      "selected_prompt_path": "configs/m17-enhanced-v2.json",
+      "selected_prompt_sha256": "271e62773e142cc46a8b32f01be06ce3d7fbba1ab0b572773e3abe3d9dc42eda",
+      "selection_model": "pretrained B only; adapted D was a compatibility/development diagnostic",
+      "selection_policy": {
+        "development_case_ids": "identical fixed twelve cases for both candidates",
+        "maximum_candidates": 2,
+        "ranking": [
+          "normalized joint exact",
+          "nonempty-reference joint exact",
+          "slot micro-F1",
+          "intent accuracy",
+          "lower mean prompt tokens",
+          "earlier candidate"
+        ],
+        "selected_before_comparison_generation": true
+      }
+    },
+    "success_criteria": {
+      "intent_delta_pp_at_least": -2,
+      "joint_ci95_lower_above": 0,
+      "nonempty_joint_delta_pp_at_least": 5,
+      "normalized_joint_delta_pp_at_least": 5,
+      "slot_micro_f1_delta_pp_at_least": 0
+    },
+    "truncation": false,
+    "uncertainty": "10000 paired case resamples within reference-intent strata, seed 42; equivalence groups are unique singleton sampling units",
+    "pre_generation_amendments": [
+      {
+        "utc": "2026-12-29T15:50:51.853239+00:00",
+        "before_any_comparison_predictions": true,
+        "scope": "compiled-journal/final-summary recovery only; preserve saved invalid outputs and adapter-load/peak evidence without model reload",
+        "no_prompt_cohort_decoding_metric_or_threshold_changes": true,
+        "previous_plan_sha256": "9fab7d45f4699f4a2e08c2e896f545c018cd853ba37bab2f8f6ba17a31268768",
+        "previous_preregistration_sha256": "cb4bb3b65dd61cf08d7fdb5344506b285133027a1efebb1aea8d51d525e75a19",
+        "regression_evidence": "runs/m17-prompt-comparison/recovery-regression-before-fix.log",
+        "new_runner_sha256": "329ae4bcf168abeded499c0d217929db4ab0786c7777ac0cf29594320fceb7a0"
+      }
+    ]
+  },
+  "plan_path": "runs/m17-prompt-comparison/comparison/plan.json",
+  "comparison_has_no_predictions_at_registration": true
+}

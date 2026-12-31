@@ -1,0 +1,9 @@
+{
+  "original_report": "evidence/gold-resource-diagnosis-20261106.json",
+  "original_report_sha256": "49377906a0ad5e7bf7d68a302c45bf0dc4f773e9acadbae5f360c3663e406fce",
+  "source_snapshot": "evidence/gold-resource-diagnosis-20261106-script.txt",
+  "source_at_execution_sha256": "afea463f787a8f4d29063da155c4eed7022abc73d80a5fef26ca045bca08e26e",
+  "current_script": "scripts/diagnose_validation_limits.py",
+  "current_script_sha256": "d37fe7b9279da4d1ae1ae1def98c2e00b75e5baac5a9194b52cc71c3ec528a2f",
+  "change_after_execution": "Wrapped the shell command string and shortened the report scope text for Ruff formatting; query selection, validation, worker caps and execution logic are unchanged. Original evidence was not rewritten."
+}

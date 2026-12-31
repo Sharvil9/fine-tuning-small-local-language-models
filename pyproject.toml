@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "project01-local-nlu"
+version = "0.1.0"
+description = "Local Gemma QLoRA intent classification and slot extraction on English MASSIVE."
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+authors = [{ name = "Project 01" }]
+dependencies = [
+  "mlx==0.32.2; platform_system == 'Darwin' and platform_machine == 'arm64'",
+  "mlx-lm[train]==0.32.2; platform_system == 'Darwin' and platform_machine == 'arm64'",
+  "sqlglot>=27,<29",
+]
+
+[project.optional-dependencies]
+data = ["pyarrow==26.0.1"]
+dev = [
+  "pytest>=8,<9",
+  "ruff>=0.9,<1",
+]
+
+[project.scripts]
+project01 = "project01.intent_slots:main"
+project01-serve = "project01.nlu_server:main"
+project01-sql = "project01.cli:main"
+project01-lab = "project01.adaptation_lab:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/project01"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

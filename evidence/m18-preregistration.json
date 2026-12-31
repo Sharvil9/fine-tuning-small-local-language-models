@@ -1,0 +1,176 @@
+{
+  "plan_sha256": "19bae630aa4bfade241544753ee451c2f349a43e7d01e8ab8aa8e6b41bfcc398",
+  "frozen_manifest_sha256": "af72aa0a3a380c4d67ca0334c76a9c5a9e169d7c026944b55560eef5800d4df2",
+  "registered_utc": "2026-12-30T03:13:53.224467+00:00",
+  "before_any_M18_model_generation_or_training": true,
+  "plan": {
+    "comparison": {
+      "bootstrap": "10000 paired case resamples within reference-intent strata; seed42",
+      "case_count": 478,
+      "cohort": "frozen/comparison.jsonl",
+      "diagnostic": "same original symmetric single complete JSON/untagged fence",
+      "primary": "unchanged strict M14 joint exact match; failures retained",
+      "promotion": {
+        "intent_delta_pp_min": -2,
+        "joint_gain_pp_min": 5,
+        "no_slot_joint_delta_pp_min": -3,
+        "nonempty_joint_gain_pp_min": 7,
+        "paired_ci95_lower_pp_strictly_positive": true,
+        "slot_f1_gain_pp_min": 5,
+        "validator_acceptance_min": 0.97
+      },
+      "reference_predictions": "reference/predictions.jsonl",
+      "scores_sealed_until": "selected-checkpoint.json"
+    },
+    "initial_adapter": {
+      "config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "path": "${PROJECT_ROOT}/runs/massive-nlu-m13-20261117/training/checkpoints/step-01440",
+      "weights_sha256": "dc585c7c960a1f3257836ca1c481290ba99024ee3141a68113e80809f2853b90"
+    },
+    "locked_sha256": {
+      "configs/m18-training-exclusions.json": "18affe0981697ceea8520fc3617fd24747e1037033895ad2e92182d8f30377d0",
+      "data/processed/massive-nlu-v1/labels.json": "fc60f3087c8d386180d31771767c79bc8b59cabe32fe407beef6b71fb2d57925",
+      "docs/m18-nlu.md": "29ba1dcda364398df190d19d65d50fcb2f25939dcd7d375f87dc81273149bdc7",
+      "runs/massive-nlu-m13-20261117/training/checkpoints/step-01440/adapter_config.json": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "runs/massive-nlu-m13-20261117/training/checkpoints/step-01440/adapters.safetensors": "dc585c7c960a1f3257836ca1c481290ba99024ee3141a68113e80809f2853b90",
+      "runs/massive-nlu-m18-20261229/frozen/comparison-prompts.jsonl": "eb49b015bbd3df673a3bd2eb1e9603fb7bee8212dc5e1c40b1750b0aa3dd354f",
+      "runs/massive-nlu-m18-20261229/frozen/comparison.jsonl": "e437cae3bc3eaa866f4f092759806f608ea92989a0aceead05421efd283eece9",
+      "runs/massive-nlu-m18-20261229/frozen/manifest.json": "af72aa0a3a380c4d67ca0334c76a9c5a9e169d7c026944b55560eef5800d4df2",
+      "runs/massive-nlu-m18-20261229/frozen/selection.jsonl": "8c8ec588b9ef41d68e03c62fc6ae44d2a714d748f0af7e6dc54be061843529f5",
+      "runs/massive-nlu-m18-20261229/frozen/train.jsonl": "efbaec64f84f70a1e28d1a50b304174670ec30bba7b3856d7bca7c34b731db01",
+      "runs/massive-nlu-m18-20261229/training-review.json": "bc92f0673d90b89d65619b62a1f479bae40292a9a072b643b0944f9607ec6f2e",
+      "scripts/allocate_prompt_comparison.py": "d5981067ab75b45fa259b1f64546b26bf548a8db1f0db976babe6c9911cfc02b",
+      "scripts/freeze_massive_m13.py": "ea0a80a1b4f765ca2acf64bed1542c213f3943bbf61c26e4903fa9719a94b10e",
+      "scripts/freeze_massive_pilot.py": "91200981526bbf3787efe495dc8552f5edeac92e92ae36601e338ae47f1b3e62",
+      "scripts/prepare_massive_m18.py": "5a13cff75b90b45eb74196888ae7d2f850807591cab0981bd885d61b6573d4e5",
+      "scripts/run_massive_m18.py": "3e8a4f81346ae04d3b922f05da65f4ebb50c6af6616c4d5f52c27e2920f01dc7",
+      "scripts/run_massive_qlora.py": "a0345f102738d172c3ff6f80fdab4f80e1d26c9ea7aaed0bb1b7159419443de3",
+      "scripts/run_prompt_comparison.py": "329ae4bcf168abeded499c0d217929db4ab0786c7777ac0cf29594320fceb7a0",
+      "scripts/score_massive_m13.py": "a0d84a82d722fc2b67c6b4d6004a87bf997f6861f58378a068b0236ff14c7c90",
+      "scripts/supervise_nlu_release.py": "b6bced1e895cfe5794d00548e51f26f95e3f5e9ec1d631c71ad4757b1be658c8",
+      "scripts/train_massive_m18.py": "95140c860a4af1c258be2f4b840fdbc3a93c463941faaad2e23ccbd2527ac80a",
+      "src/project01/intent_slots.py": "fde5a1ba8b93ada045e81d494b3aee8e9740c3e9f646a96bed21aac01a60e2f1",
+      "uv.lock": "1e3f3a592d2184a53fc89c5d594f32c1c3a3f974c9269eb57689f6ded458f39b"
+    },
+    "objective": "One M13-initialized, fresh-Adam, targeted extraction experiment",
+    "recovery": "No replacement. Resume training only at a complete atomic checkpoint whose full adapter/Adam/RNG-policy/order/selection state verifies, and with no later update_started event (even an ambiguous one). Restore exactly; never replay consumed records. Subtract prior elapsed training time from the five-hour cap. Otherwise retain interruption and evaluate only an already selected durable checkpoint. Inference can resume missing atomic predictions only, retaining invalid outputs and every attempt.",
+    "registered_utc": "2026-12-30T03:13:53.224467+00:00",
+    "release": "M13 remains unchanged; no automatic promotion or second run",
+    "runtime_projection": {
+      "M17_C_mean_generation_seconds": 2.351611453222658,
+      "historical_M13_median_optimizer_seconds": 2.3857556670009217,
+      "overhead_allowance_seconds": 900,
+      "projected_seconds": 16479.537210867256,
+      "scope": "Planning estimate, not a guaranteed runtime; update after step-zero timing",
+      "selection_evaluations_max": 13,
+      "validation_forward_proxy_seconds": 2.3857556670009217
+    },
+    "selection": {
+      "case_count": 160,
+      "cohort": "frozen/selection.jsonl",
+      "consecutive_no_improvement": 4,
+      "meaningful_improvement_nonempty_correct": 1,
+      "minimum_updates_before_early_stop": 1200,
+      "new_candidate_guardrails": {
+        "intent_accuracy_delta_pp_min": -2,
+        "no_slot_joint_delta_pp_min": -3,
+        "validator_acceptance_min": 0.97,
+        "validator_count_drop_max": 1
+      },
+      "nonempty_count": 120,
+      "require_nonempty_count_gain_over_start": 1,
+      "rule": "strict nonempty joint count; overall joint count; slot micro-F1; earlier step",
+      "starting_adapter_is_step_zero_fallback": true
+    },
+    "shared": {
+      "context_limit": 1024,
+      "generation": {
+        "add_generation_prompt": true,
+        "kv_bits": null,
+        "kv_group_size": 64,
+        "max_kv_size": null,
+        "max_tokens": 192,
+        "prefill_step_size": 2048,
+        "quantized_kv_start": 5000,
+        "retries": 0,
+        "seed": 42,
+        "temperature": 0.0,
+        "truncation": false
+      },
+      "implementation_sha256": "fde5a1ba8b93ada045e81d494b3aee8e9740c3e9f646a96bed21aac01a60e2f1",
+      "labels_sha256": "fc60f3087c8d386180d31771767c79bc8b59cabe32fe407beef6b71fb2d57925",
+      "memory_limit_bytes": 17179869184,
+      "model": {
+        "model_manifest_sha256": "edbf85f9d739fdb89e878eb9341cdd788d2005e11926d9fdbfc57e6ffc882d84",
+        "repo": "mlx-community/gemma-3-text-4b-it-4bit",
+        "revision": "4f665a4c50ecfe4ecdc34056ab52fe3e3c4abf9e",
+        "weights_sha256": "4992b5af91dcece8eb3911dd02c4196a7bb88c5379918f19a0b1e1be93f64ac6"
+      },
+      "prompt_version": "massive-en-us-json-v1",
+      "versions": {
+        "mlx": "0.32.2",
+        "mlx-lm": "0.32.2",
+        "transformers": "5.22.1"
+      }
+    },
+    "training": {
+      "activation_checkpointing": true,
+      "batch_size": 1,
+      "checkpoint_interval": 200,
+      "completion_masking": true,
+      "fine_tune_type": "lora",
+      "fresh_optimizer": true,
+      "gradient_accumulation_steps": 1,
+      "gradient_clip_norm": 1.0,
+      "learning_rate_schedule": null,
+      "lora_parameters": {
+        "dropout": 0.0,
+        "keys": [
+          "mlp.up_proj",
+          "mlp.down_proj",
+          "mlp.gate_proj",
+          "self_attn.o_proj",
+          "self_attn.v_proj",
+          "self_attn.k_proj",
+          "self_attn.q_proj"
+        ],
+        "rank": 8,
+        "scale": 8.0
+      },
+      "max_seq_length": 704,
+      "mlx_limit_bytes": 17179869184,
+      "num_layers": 8,
+      "optimizer": "Adam",
+      "optimizer_parameters": {
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "bias_correction": false,
+        "eps": 1e-08,
+        "learning_rate": 1e-05
+      },
+      "packing": false,
+      "padding": false,
+      "rng_policy": "seed 42 before each update and each deterministic probe; dropout 0; save observed MLX RNG keys and the unit-reset policy in every checkpoint",
+      "rss_limit_bytes": 17179869184,
+      "seed": 42,
+      "shuffle": false,
+      "steps": 2400,
+      "training_seconds_limit": 18000,
+      "use_dora": false
+    },
+    "verified_base_files_sha256": {
+      "${PROJECT_ROOT}/models/gemma-3-text-4b-it-4bit/.gitattributes": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+      "${PROJECT_ROOT}/models/gemma-3-text-4b-it-4bit/README.md": "4da5f99f92dd6511619d66f799da3f438809ad13b0a8e286e0f1356962872d50",
+      "${PROJECT_ROOT}/models/gemma-3-text-4b-it-4bit/added_tokens.json": "50b2f405ba56a26d4913fd772089992252d7f942123cc0a034d96424221ba946",
+      "${PROJECT_ROOT}/models/gemma-3-text-4b-it-4bit/config.json": "1ec76c3aa6640ad351da97962d9d02672490ad5363aad5b791517d0e605e0058",
+      "${PROJECT_ROOT}/models/gemma-3-text-4b-it-4bit/model.safetensors": "4992b5af91dcece8eb3911dd02c4196a7bb88c5379918f19a0b1e1be93f64ac6",
+      "${PROJECT_ROOT}/models/gemma-3-text-4b-it-4bit/model.safetensors.index.json": "d4d8fb0c387778633df070716187884efce2ace932802e88005d11ad5d3f554a",
+      "${PROJECT_ROOT}/models/gemma-3-text-4b-it-4bit/special_tokens_map.json": "2f7b0adf4fb469770bb1490e3e35df87b1dc578246c5e7e6fc76ecf33213a397",
+      "${PROJECT_ROOT}/models/gemma-3-text-4b-it-4bit/tokenizer.json": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795",
+      "${PROJECT_ROOT}/models/gemma-3-text-4b-it-4bit/tokenizer.model": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c",
+      "${PROJECT_ROOT}/models/gemma-3-text-4b-it-4bit/tokenizer_config.json": "bfe25c2735e395407beb78456ea9a6984a1f00d8c16fa04a8b75f2a614cf53e1"
+    }
+  }
+}

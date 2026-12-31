@@ -1,0 +1,214 @@
+{
+  "command_argv": [
+    "${PROJECT_ROOT}/.venv/bin/python",
+    "scripts/diagnose_validation_limits.py",
+    "--output",
+    "evidence/gold-resource-diagnosis-20261106.json"
+  ],
+  "counts": {
+    "complete": 12,
+    "execution_error": 2
+  },
+  "database_after_sha256": {
+    "bike_1": "f5ae0e24e3a9d860a38ec6256828e3b9e37691c80931ef554adc202f8eb2950c",
+    "college_2": "cb729920ad0b7f06d38a12f6f678307964acc7d3417af83d98c519c65c90d386"
+  },
+  "database_before_sha256": {
+    "bike_1": "f5ae0e24e3a9d860a38ec6256828e3b9e37691c80931ef554adc202f8eb2950c",
+    "college_2": "cb729920ad0b7f06d38a12f6f678307964acc7d3417af83d98c519c65c90d386"
+  },
+  "diagnostic_caps": {
+    "max_result_bytes": 8388608,
+    "max_rows": 10000,
+    "max_seconds": 10.0,
+    "max_vm_steps": 10000000
+  },
+  "elapsed_seconds": 1.065798,
+  "inputs_unchanged": true,
+  "kind": "internal_validation_resource_limit_diagnosis",
+  "original_caps": {
+    "max_result_bytes": 1048576,
+    "max_rows": 1000,
+    "max_seconds": 3.0,
+    "max_vm_steps": 1000000
+  },
+  "recorded_at_utc": "2026-11-06T04:24:06.536219+00:00",
+  "results": [
+    {
+      "db_id": "college_2",
+      "elapsed_seconds": 0.061647,
+      "empty": false,
+      "gold_sql_sha256_utf8": "0729cef6cea4e15ae2b829f1a8e6aa74e8a59b646f5a71a2f39c8578674efc38",
+      "original_status": "truncated",
+      "result_columns": 1,
+      "rows_returned": 1524,
+      "source_id": "train_spider.json:1368",
+      "status": "complete"
+    },
+    {
+      "db_id": "college_2",
+      "elapsed_seconds": 0.060777,
+      "empty": false,
+      "gold_sql_sha256_utf8": "0729cef6cea4e15ae2b829f1a8e6aa74e8a59b646f5a71a2f39c8578674efc38",
+      "original_status": "truncated",
+      "result_columns": 1,
+      "rows_returned": 1524,
+      "source_id": "train_spider.json:1369",
+      "status": "complete"
+    },
+    {
+      "db_id": "college_2",
+      "elapsed_seconds": 0.05906,
+      "empty": false,
+      "gold_sql_sha256_utf8": "9b55631c03ab560cfa02ca186d348b424277b472ef8aad849d246a1ba4cbbb0d",
+      "original_status": "truncated",
+      "result_columns": 2,
+      "rows_returned": 2000,
+      "source_id": "train_spider.json:1384",
+      "status": "complete"
+    },
+    {
+      "db_id": "college_2",
+      "elapsed_seconds": 0.059459,
+      "empty": false,
+      "gold_sql_sha256_utf8": "9b55631c03ab560cfa02ca186d348b424277b472ef8aad849d246a1ba4cbbb0d",
+      "original_status": "truncated",
+      "result_columns": 2,
+      "rows_returned": 2000,
+      "source_id": "train_spider.json:1385",
+      "status": "complete"
+    },
+    {
+      "db_id": "college_2",
+      "elapsed_seconds": 0.059896,
+      "empty": false,
+      "gold_sql_sha256_utf8": "5bcc50a66c8970ffd173c7da0f47d76e3871d3db00fb0cf62fff12f8f8d56139",
+      "original_status": "truncated",
+      "result_columns": 1,
+      "rows_returned": 1278,
+      "source_id": "train_spider.json:1426",
+      "status": "complete"
+    },
+    {
+      "db_id": "college_2",
+      "elapsed_seconds": 0.059175,
+      "empty": false,
+      "gold_sql_sha256_utf8": "5bcc50a66c8970ffd173c7da0f47d76e3871d3db00fb0cf62fff12f8f8d56139",
+      "original_status": "truncated",
+      "result_columns": 1,
+      "rows_returned": 1278,
+      "source_id": "train_spider.json:1427",
+      "status": "complete"
+    },
+    {
+      "db_id": "college_2",
+      "elapsed_seconds": 0.067717,
+      "empty": false,
+      "gold_sql_sha256_utf8": "2a8336dc70ade575bce6d888a376cf98baf9ee8306eb9b77ed748be4b452245e",
+      "original_status": "truncated",
+      "result_columns": 1,
+      "rows_returned": 1207,
+      "source_id": "train_spider.json:1452",
+      "status": "complete"
+    },
+    {
+      "db_id": "college_2",
+      "elapsed_seconds": 0.068326,
+      "empty": false,
+      "gold_sql_sha256_utf8": "2a8336dc70ade575bce6d888a376cf98baf9ee8306eb9b77ed748be4b452245e",
+      "original_status": "truncated",
+      "result_columns": 1,
+      "rows_returned": 1207,
+      "source_id": "train_spider.json:1453",
+      "status": "complete"
+    },
+    {
+      "db_id": "bike_1",
+      "elapsed_seconds": 0.146697,
+      "error": "SQLite rejected read-only query: interrupted",
+      "gold_sql_sha256_utf8": "05fcb7ac9577a31d172a2f3b7631e086f01011608646b8a00454db27bafe0a67",
+      "original_status": "vm_budget",
+      "source_id": "train_spider.json:155",
+      "status": "execution_error"
+    },
+    {
+      "db_id": "bike_1",
+      "elapsed_seconds": 0.150844,
+      "error": "SQLite rejected read-only query: interrupted",
+      "gold_sql_sha256_utf8": "05fcb7ac9577a31d172a2f3b7631e086f01011608646b8a00454db27bafe0a67",
+      "original_status": "vm_budget",
+      "source_id": "train_spider.json:156",
+      "status": "execution_error"
+    },
+    {
+      "db_id": "bike_1",
+      "elapsed_seconds": 0.071597,
+      "empty": false,
+      "gold_sql_sha256_utf8": "39f9339c38b51145c642ac366f6f3d00f5e8b9d9f86276cd2d711f7ac788385c",
+      "original_status": "truncated",
+      "result_columns": 2,
+      "rows_returned": 9959,
+      "source_id": "train_spider.json:161",
+      "status": "complete"
+    },
+    {
+      "db_id": "bike_1",
+      "elapsed_seconds": 0.070694,
+      "empty": false,
+      "gold_sql_sha256_utf8": "39f9339c38b51145c642ac366f6f3d00f5e8b9d9f86276cd2d711f7ac788385c",
+      "original_status": "truncated",
+      "result_columns": 2,
+      "rows_returned": 9959,
+      "source_id": "train_spider.json:162",
+      "status": "complete"
+    },
+    {
+      "db_id": "bike_1",
+      "elapsed_seconds": 0.064204,
+      "empty": false,
+      "gold_sql_sha256_utf8": "a6da5e9c500a131aba545eb5b96339de863eaa1969a8e2ba75dd5e918e937f61",
+      "original_status": "truncated",
+      "result_columns": 1,
+      "rows_returned": 4871,
+      "source_id": "train_spider.json:197",
+      "status": "complete"
+    },
+    {
+      "db_id": "bike_1",
+      "elapsed_seconds": 0.065605,
+      "empty": false,
+      "gold_sql_sha256_utf8": "a6da5e9c500a131aba545eb5b96339de863eaa1969a8e2ba75dd5e918e937f61",
+      "original_status": "truncated",
+      "result_columns": 1,
+      "rows_returned": 4871,
+      "source_id": "train_spider.json:198",
+      "status": "complete"
+    }
+  ],
+  "runtime": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.7",
+    "sqlglot": "28.10.1",
+    "sqlite": "3.53.1"
+  },
+  "scope": "Only the 14 original resource-limited internal-validation cases; not model evaluation.",
+  "shell_command": "rtk proxy .venv/bin/python scripts/diagnose_validation_limits.py --output evidence/gold-resource-diagnosis-20261106.json",
+  "source_after_sha256": {
+    "manifest": "cc30964112dfecfee60e73e787cda88cdbf99489b5df9e9e8363dd481245b3d1",
+    "original_audit": "bd66ad01c90df36c42e94b8b6241646cbc6c403e9ea937c66365ca1c64154006",
+    "source_tables": "61bb20aa401f03164e2d7f3b16509b7b5f79cc9c943ca7bd159046df1159e2ed",
+    "source_train": "c43d0d72e59e1a9e1a60837da9bf70d5a6277226bdb7f634d544f380646f527a",
+    "validation": "f2ace331118701047021a22f290ee3f5d58db2b1e0cdf06c91dd619059f3f201"
+  },
+  "source_before_sha256": {
+    "manifest": "cc30964112dfecfee60e73e787cda88cdbf99489b5df9e9e8363dd481245b3d1",
+    "original_audit": "bd66ad01c90df36c42e94b8b6241646cbc6c403e9ea937c66365ca1c64154006",
+    "source_tables": "61bb20aa401f03164e2d7f3b16509b7b5f79cc9c943ca7bd159046df1159e2ed",
+    "source_train": "c43d0d72e59e1a9e1a60837da9bf70d5a6277226bdb7f634d544f380646f527a",
+    "validation": "f2ace331118701047021a22f290ee3f5d58db2b1e0cdf06c91dd619059f3f201"
+  },
+  "syntax_cases_not_reexecuted": [
+    "train_spider.json:4513",
+    "train_spider.json:4514"
+  ]
+}

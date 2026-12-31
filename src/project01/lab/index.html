@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Adaptation Lab · Project 01</title>
+  <link rel="stylesheet" href="/lab.css"><script src="/lab.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <header><a class="wordmark" href="/">P01<span>/</span> ADAPTATION LAB</a>
+    <span class="local"><i></i> LOCAL INFERENCE</span></header>
+  <nav aria-label="Views">
+    <button class="active" data-view="live" aria-selected="true">Live comparison</button>
+    <button data-view="benchmark" aria-selected="false">Recorded benchmark</button>
+    <button data-view="about" aria-selected="false">How it works</button>
+  </nav>
+  <main>
+    <section id="live" class="view">
+      <div class="intro"><p class="eyebrow">GEMMA 3 4B / ENGLISH INTENT &amp; SLOT EXTRACTION</p>
+        <h1>Observe the adaptation.</h1>
+        <p>Give two local model variants the same command. Inspect their predictions, evidence and differences.</p>
+      </div>
+      <form id="compare-form">
+        <label for="command" class="label">YOUR COMMAND</label>
+        <textarea id="command" rows="2" maxlength="4096" required placeholder="Set an alarm for seven tomorrow morning" spellcheck="false"></textarea>
+        <div class="input-footer">
+          <label class="demo-label" for="examples">Try a development example
+            <select id="examples"><option value="">Choose an example…</option></select>
+          </label>
+          <button id="compare" class="primary" type="submit">Compare models <span>↗</span></button>
+        </div>
+        <details id="reference-details"><summary>Optional expected interpretation</summary>
+          <p>This is your reference, not independently verified truth. Use recognized labels and verbatim values. Repeated slots are allowed.</p>
+          <label for="reference">Expected intent and slots · JSON</label>
+          <textarea id="reference" rows="3" spellcheck="false" placeholder='{"intent":"iot_hue_lightoff","slots":[{"name":"house_place","value":"kitchen"}]}'></textarea>
+        </details>
+      </form>
+      <div class="interpretation-bar">
+        <div class="switch" aria-label="Output interpretation">
+          <button data-mode="diagnostic" aria-pressed="true" class="active">Single-fence diagnostic</button>
+          <button data-mode="strict" aria-pressed="false">Strict raw JSON</button>
+        </div>
+        <span id="semantic-status">Unscored · no reference</span>
+      </div>
+      <p class="mode-note" id="mode-note">A single complete JSON fence may be removed for this view. Raw-format status stays visible. No content repair.</p>
+      <div id="error" class="error" role="alert" hidden></div>
+      <div class="run-status" id="run-status" role="status" aria-live="polite">Ready · models run one at a time in fresh processes.</div>
+      <div class="comparison">
+        <article class="prediction"><div class="panel-header"><span class="side">01</span>
+          <label for="left-model">Left model</label><select id="left-model"></select></div>
+          <div id="left-result" class="result"><p class="empty">Enter a command to inspect a real prediction.</p></div>
+        </article>
+        <article class="prediction"><div class="panel-header"><span class="side">02</span>
+          <label for="right-model">Right model</label><select id="right-model"></select></div>
+          <div id="right-result" class="result"><p class="empty">The second model starts after the first exits.</p></div>
+        </article>
+      </div>
+      <section id="differences" class="differences" aria-label="Prediction differences">
+        <h2>Prediction differences</h2><p class="muted">Differences are unscored until you supply a reference. More fields do not imply a better interpretation.</p>
+      </section>
+      <p class="privacy">Your commands stay in this local process and browser memory. The latest comparison is replaced by the next; no prompt history is written. No predicted actions are executed.</p>
+    </section>
+    <section id="benchmark" class="view" hidden>
+      <div class="intro"><p class="eyebrow">PRESERVED EVALUATIONS / REGISTERED EXPERIMENTS</p>
+        <h1>Recorded comparisons.</h1><p>Saved metrics and predictions with their original cohorts and scoring rules. This view never runs inference.</p></div>
+      <div id="benchmark-content"></div>
+    </section>
+    <section id="about" class="view prose" hidden>
+      <div class="intro"><p class="eyebrow">THE MODEL &amp; THE EXPERIMENT</p><h1>A small, inspectable adaptation.</h1></div>
+      <h2>3,506,176 learned parameters</h2>
+      <p>Gemma 3 4B Instruct stays frozen in its pinned 4-bit MLX conversion. Rank-8, scale-8 LoRA adapters modify seven projections in each of the last eight transformer layers: q, k, v, o, gate, up and down. That is 56 modules and 112 trainable tensors, with dropout 0.</p>
+      <h2>What was trained</h2>
+      <p>M12 completed 960 updates. M13 started from that adapter and recorded 1,621 additional updates before its watchdog stopped the run. Step 1,440 was the best saved checkpoint under the registered development-quality selection rule. The subsequent 181 updates have no saved model state. The selected adapter incorporates 2,400 unique training examples.</p>
+      <p>Completion masking applies loss to the supervised answer tokens. Prompt and command tokens supply context without contributing directly to the loss. Training teaches the label conventions and extraction behavior as well as the JSON format.</p>
+      <h2>How this comparison runs</h2>
+      <p>Each condition loads in a fresh process that exits before the next begins. Pretrained Gemma is checked for zero adapter tensors; each adapted model verifies all 112 saved tensors. The same command, token sequence, pinned base, prompt and greedy generation settings are required for both sides.</p>
+      <p>Generation uses seed 42, temperature 0, a 192-token output cap and no retries. The 1,024-token context guard rejects overlong inputs without truncation. Verification, loading, generation and whole-condition timings are reported separately. Loading on every comparison adds overhead in exchange for a clear isolation boundary.</p>
+      <h2>Format, validation and meaning</h2>
+      <p>JSON validity checks parsing under the registered completion rule. Full validation also checks the required structure, recognized labels, verbatim grounding and occurrence counts. Neither establishes semantic correctness: a date can be copied correctly and still mislabeled as a time.</p>
+      <p>The single-fence diagnostic removes only one complete JSON or untagged fence. Strict scoring and raw text stay available. Optional user references use the original intent and exact slot-multiset evaluator. They are manually supplied expectations, not independent benchmark annotations.</p>
+      <h2>Bounded capability</h2>
+      <p>This is English NLU over 60 intent and 55 slot labels. It is not a general assistant. MASSIVE has no dedicated timer intent or unsupported-input class. Missing fields, incorrect types, boundaries and intent confusions remain. The model only proposes structured interpretations; it never executes them.</p>
+    </section>
+  </main>
+  <footer><span>PROJECT 01 · GEMMA QLoRA</span><span>Real predictions. Explicit limitations.</span></footer>
+</div>
+</body></html>

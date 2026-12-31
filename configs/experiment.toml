@@ -1,0 +1,63 @@
+# Proposed experiment, not a training or model execution record.
+status = "awaiting_owner_gemma_acceptance_and_authentication"
+seed = 42
+
+[model]
+upstream = "google/gemma-3-4b-it"
+upstream_revision = "093f9f388b31de276ce2de164bdc2081324b9767"
+mlx_repo = "mlx-community/gemma-3-text-4b-it-4bit"
+mlx_revision = "4f665a4c50ecfe4ecdc34056ab52fe3e3c4abf9e"
+# Expected Hub metadata only. No local file exists to verify against this yet.
+expected_weights_bytes = 2560876251
+expected_weights_sha256 = "4992b5af91dcece8eb3911dd02c4196a7bb88c5379918f19a0b1e1be93f64ac6"
+
+[data]
+name = "Spider 1.0"
+source_page = "https://yale-lily.github.io/spider"
+license = "CC-BY-SA-4.0"
+training_source = "train_spider.json"
+exclude = "train_others.json"
+validation_database_fraction = 0.15
+final_holdout_source = "dev.json"
+schema_serializer = "schema-only-v1"
+
+[decoding]
+temperature = 0.0
+max_tokens = 256
+retries = 0
+
+[evaluation]
+metric = "single_database_execution_accuracy"
+gold_value_substitution = false
+preserve_distinct = true
+max_rows = 10000
+max_vm_steps = 50000000
+max_seconds = 15.0
+max_result_bytes = 8388608
+bootstrap_samples = 10000
+bootstrap_seed = 42
+bootstrap_unit = "database"
+
+[smoke_proposal]
+# Values must pass token-length audit and baseline gates before execution.
+iters = 10
+batch_size = 1
+num_layers = 8
+max_seq_length = 1024
+learning_rate = 0.0001
+rank = 8
+scale = 16.0
+mask_prompt = true
+grad_checkpoint = true
+maximum_wall_seconds = 600
+maximum_mlx_peak_bytes = 17179869184
+
+[acceptance]
+# Register before looking at paired final holdout predictions.
+minimum_execution_accuracy_gain_percentage_points = 5.0
+paired_bootstrap_confidence = 0.95
+require_gain_confidence_interval_above_zero = true
+minimum_validator_pass_rate = 0.95
+require_nonzero_adapter_parameter_delta = true
+require_unchanged_base_weights = true
+require_fresh_process_adapter_reload = true

@@ -1,0 +1,225 @@
+{
+  "version": "massive-en-us-defined-sixshot-v1",
+  "candidate": 1,
+  "source": "AmazonScience/massive English training; CC BY 4.0",
+  "training_sha256": "15d584d612cdde3e52319260031801edc36b4932acfb24d6cb4113e7dab09785",
+  "instructions": "Classify the English command and extract its annotated information. Return exactly one JSON object with exactly intent and slots. Each slot has exactly name and value. Use only the defined labels; copy values verbatim from the command, preserving case and punctuation. Include every separate labeled occurrence, including repeated names. Do not invent fields or normalize values. Use an empty array when no information should be extracted. Distinguish reading/querying from creating/removing. Reminders use calendar_set. Date, time, timeofday and general_frequency are distinct: calendar day, clock/temporal amount, day part and recurrence. Do not label tomorrow as time, a clock hour as timeofday, or morning as date. Extract the activity/event subject when present. No new timer/duration/unsupported label exists; choose among the existing ontology. Output JSON only, with no Markdown fence or commentary. Examples illustrate source annotation conventions; do not copy values from other commands.",
+  "intents": {
+    "alarm_query": "Ask about existing alarms.",
+    "alarm_remove": "Cancel, stop or remove an alarm.",
+    "alarm_set": "Create or change a wake-up alarm.",
+    "audio_volume_down": "Decrease audio volume.",
+    "audio_volume_mute": "Silence or mute audio.",
+    "audio_volume_other": "Set or change volume without an up/down/mute intent.",
+    "audio_volume_up": "Increase audio volume.",
+    "calendar_query": "Read or ask about scheduled events and reminders.",
+    "calendar_remove": "Cancel or delete an event or reminder.",
+    "calendar_set": "Create or modify an event, appointment or reminder.",
+    "cooking_query": "Ask what food or meal to cook.",
+    "cooking_recipe": "Request a recipe, cooking instructions or cooking duration.",
+    "datetime_convert": "Convert or compare times or time zones.",
+    "datetime_query": "Ask the date or current time, including in a named place.",
+    "email_addcontact": "Add or update a contact.",
+    "email_query": "Read, find or ask about email messages.",
+    "email_querycontact": "Find a person or their contact details; includes contact-call requests in this ontology.",
+    "email_sendemail": "Compose, send or control sending a message/email.",
+    "general_greet": "Greeting, farewell or social how-are-you exchange.",
+    "general_joke": "Request a joke or humor.",
+    "general_quirky": "General conversation or miscellaneous assistant interaction.",
+    "iot_cleaning": "Operate a cleaning device.",
+    "iot_coffee": "Prepare coffee using a device.",
+    "iot_hue_lightchange": "Change light color, warmth or lighting scene.",
+    "iot_hue_lightdim": "Dim lights.",
+    "iot_hue_lightoff": "Switch lights off.",
+    "iot_hue_lighton": "Switch lights on.",
+    "iot_hue_lightup": "Brighten lights.",
+    "iot_wemo_off": "Switch a smart plug/socket or connected appliance off.",
+    "iot_wemo_on": "Switch a smart plug/socket or connected appliance on.",
+    "lists_createoradd": "Create a list or add an item.",
+    "lists_query": "Read or ask about a list.",
+    "lists_remove": "Remove list items or delete a list.",
+    "music_dislikeness": "Express dislike of music.",
+    "music_likeness": "Express a music preference or liking.",
+    "music_query": "Ask about music or identify the current track/artist.",
+    "music_settings": "Change music playback mode or settings.",
+    "news_query": "Ask for news or current reports on a topic.",
+    "play_audiobook": "Play or control audiobook playback.",
+    "play_game": "Start or interact with a game.",
+    "play_music": "Request music playback, tracks, artists or genres.",
+    "play_podcasts": "Play or control podcasts/episodes.",
+    "play_radio": "Play a radio station.",
+    "qa_currency": "Ask about currency conversion or exchange rates.",
+    "qa_definition": "Ask the meaning or definition of a term.",
+    "qa_factoid": "Ask a factual knowledge question.",
+    "qa_maths": "Ask for a mathematical calculation.",
+    "qa_stock": "Ask about stocks or financial market prices.",
+    "recommendation_events": "Find or recommend activities/events to attend.",
+    "recommendation_locations": "Recommend a place, business or venue.",
+    "recommendation_movies": "Recommend or discuss movies to watch.",
+    "social_post": "Post or send content on social media.",
+    "social_query": "Read or ask about social-media updates.",
+    "takeaway_order": "Place a food/takeaway/delivery order.",
+    "takeaway_query": "Ask about food delivery options, menus or orders.",
+    "transport_query": "Ask for routes, directions or transit information.",
+    "transport_taxi": "Request or schedule a taxi/ride.",
+    "transport_ticket": "Find or book transportation tickets.",
+    "transport_traffic": "Ask about traffic conditions.",
+    "weather_query": "Ask about weather or forecasts."
+  },
+  "slots": {
+    "alarm_type": "Kind or purpose of an alarm, such as wake up.",
+    "app_name": "Named application or service.",
+    "artist_name": "Music artist, performer or band.",
+    "audiobook_author": "Author of an audiobook.",
+    "audiobook_name": "Audiobook/book title.",
+    "business_name": "Named business, establishment or organization.",
+    "business_type": "Category of business or venue.",
+    "change_amount": "Amount or target level of a requested change.",
+    "coffee_type": "Type of coffee.",
+    "color_type": "Lighting color, warmth or scene description.",
+    "cooking_type": "Cooking method or process.",
+    "currency_name": "Currency name or designation.",
+    "date": "Calendar day, date, month or relative calendar period; tomorrow is a date.",
+    "definition_word": "Term whose meaning is requested.",
+    "device_type": "Device/appliance type or description.",
+    "drink_type": "Beverage type.",
+    "email_address": "Email address, including spoken address text.",
+    "email_folder": "Mailbox/folder name.",
+    "event_name": "Event, activity or reminder subject, such as meeting or call.",
+    "food_type": "Food, dish or cuisine.",
+    "game_name": "Named game.",
+    "game_type": "Category/type of game.",
+    "general_frequency": "Recurrence or frequency, such as daily or every weekday.",
+    "house_place": "Household room or area.",
+    "ingredient": "Recipe ingredient.",
+    "joke_type": "Requested joke style or category.",
+    "list_name": "List title or type.",
+    "meal_type": "Meal such as breakfast, lunch or dinner.",
+    "media_type": "Media kind, such as music, song or radio.",
+    "movie_name": "Movie title.",
+    "movie_type": "Movie genre/type.",
+    "music_album": "Music album title.",
+    "music_descriptor": "Music qualifier such as mood, popularity or descriptive style; distinct from genre.",
+    "music_genre": "Musical genre.",
+    "news_topic": "Topic of requested news.",
+    "order_type": "Ordering mode, such as delivery or takeaway.",
+    "person": "Personal name.",
+    "personal_info": "Requested personal/contact-information field or detail.",
+    "place_name": "Geographic place, destination or location; household rooms use house_place.",
+    "player_setting": "Playback mode/control such as shuffle or repeat.",
+    "playlist_name": "Playlist name or designation.",
+    "podcast_descriptor": "Podcast/episode qualifier, position or description.",
+    "podcast_name": "Podcast title.",
+    "radio_name": "Radio station name or frequency.",
+    "relation": "Relationship or role, such as mom or friend.",
+    "song_name": "Song/track title or reference.",
+    "sport_type": "Sport or sporting activity.",
+    "time": "Clock time or temporal amount when annotated as time; not a calendar day or day part.",
+    "time_zone": "Time-zone designation.",
+    "timeofday": "Part of day such as morning, afternoon, evening or noon; not the hour number.",
+    "transport_agency": "Transport operator/provider.",
+    "transport_descriptor": "Travel qualifier such as return or class.",
+    "transport_name": "Named transport service, line or vehicle.",
+    "transport_type": "Mode such as train, bus or car.",
+    "weather_descriptor": "Weather condition or descriptive attribute."
+  },
+  "demonstrations": [
+    {
+      "source_id": "massive:en-US:4293",
+      "utterance": "what are the upcoming reminders",
+      "intent": "calendar_query",
+      "slots": []
+    },
+    {
+      "source_id": "massive:en-US:96",
+      "utterance": "is it raining",
+      "intent": "weather_query",
+      "slots": [
+        {
+          "name": "weather_descriptor",
+          "value": "raining"
+        }
+      ]
+    },
+    {
+      "source_id": "massive:en-US:721",
+      "utterance": "create an alarm at four o'clock tomorrow morning",
+      "intent": "alarm_set",
+      "slots": [
+        {
+          "name": "time",
+          "value": "four"
+        },
+        {
+          "name": "date",
+          "value": "tomorrow"
+        },
+        {
+          "name": "timeofday",
+          "value": "morning"
+        }
+      ]
+    },
+    {
+      "source_id": "massive:en-US:6742",
+      "utterance": "set regular bi-weekly meeting on fridays three p. m.",
+      "intent": "calendar_set",
+      "slots": [
+        {
+          "name": "general_frequency",
+          "value": "bi-weekly"
+        },
+        {
+          "name": "event_name",
+          "value": "meeting"
+        },
+        {
+          "name": "date",
+          "value": "fridays"
+        },
+        {
+          "name": "time",
+          "value": "three p. m."
+        }
+      ]
+    },
+    {
+      "source_id": "massive:en-US:308",
+      "utterance": "order a takeaway sandwich and soup from the italian's",
+      "intent": "takeaway_order",
+      "slots": [
+        {
+          "name": "order_type",
+          "value": "takeaway"
+        },
+        {
+          "name": "food_type",
+          "value": "sandwich"
+        },
+        {
+          "name": "food_type",
+          "value": "soup"
+        },
+        {
+          "name": "business_name",
+          "value": "italian's"
+        }
+      ]
+    },
+    {
+      "source_id": "massive:en-US:6098",
+      "utterance": "hey olly play me a popular hip hop song",
+      "intent": "play_music",
+      "slots": [
+        {
+          "name": "music_descriptor",
+          "value": "popular"
+        },
+        {
+          "name": "music_genre",
+          "value": "hip hop"
+        }
+      ]
+    }
+  ]
+}

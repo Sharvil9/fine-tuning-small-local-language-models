@@ -1,0 +1,8 @@
+{
+  "observed_on": "2026-11-04",
+  "command": ".venv/bin/project01 prepare-data --source data/raw/official_20261104/spider_data --output data/processed/spider-v1 --seed 42 --validation-fraction 0.15",
+  "exit_code": 2,
+  "stdout": {"valid": false, "error": "train_spider.json:3525: conflicting targets for normalized question"},
+  "archive_sha256": "00636695dabed6b5f4b8328a16b13e069a2f16591d5efcce57660669c85b121b",
+  "interpretation": "Audit found duplicate question inputs with target SQL differing by unambiguous column qualification. The preparer initially compared SQL text too strictly. Schema-aware equivalence must be established before deduplication; preserve original source bytes. No prepared output was created."
+}

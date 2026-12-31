@@ -1,0 +1,95 @@
+{
+  "activation_checkpointing": true,
+  "batch_size": 1,
+  "limitations": [
+    "one update per sample; no claim of multi-step stability",
+    "MLX allocation and sampled process RSS measure different quantities",
+    "limit is a soft MLX threshold and process RSS watchdog, not total GPU or system memory cap"
+  ],
+  "lora": {
+    "dropout": 0.0,
+    "num_layers": 8,
+    "rank": 8,
+    "scale": 8.0
+  },
+  "optimizer": {
+    "global_gradient_clip_norm": 1.0,
+    "learning_rate": 1e-05,
+    "name": "Adam"
+  },
+  "results": {
+    "2048": {
+      "command": "rtk proxy .venv/bin/python scripts/supervise_model_run.py --log evidence/long-sequence-2048-watchdog-20261107.jsonl --seconds 600 --rss-gib 16 rtk proxy .venv/bin/python scripts/run_long_sequence_probe.py --max-seq-length 2048 --run-dir runs/long-sequence-2048-20261107",
+      "result": "runs/long-sequence-2048-20261107/result.json",
+      "result_sha256": "a66eecaa96b1512127af7c5177c6b4e53630a8c3d97dacd2594d24751b34ec7d",
+      "sample": {
+        "database_id": "cre_Drama_Workshop_Groups",
+        "prompt_tokens": 1741,
+        "selection": "longest complete train example at or below limit",
+        "source_id": "train_spider.json:5171",
+        "supervised_tokens": 117,
+        "total_tokens": 1858,
+        "untruncated": true
+      },
+      "supervisor": {
+        "elapsed_seconds": 12.123463790998358,
+        "exit_code": 0,
+        "peak_process_tree_rss_bytes": 2941845504,
+        "rss_note": "RSS is approximate and is not total MLX or GPU allocation",
+        "stop_reason": null
+      },
+      "training": {
+        "all_gradients_finite": true,
+        "changed_tensors": 56,
+        "forward_backward_update_seconds": 7.071218875000341,
+        "gradient_clip_formula": "min(1/(norm+1e-6), 1)",
+        "gradient_norm_before_clip": 9.23019790649414,
+        "loss_before": 0.6600828170776367,
+        "maximum_parameter_delta": 3.1622628739569336e-05,
+        "peak_mlx_bytes": 7356651505,
+        "trainable_tensors": 112
+      },
+      "watchdog": "evidence/long-sequence-2048-watchdog-20261107.jsonl",
+      "watchdog_sha256": "bb0b4e2063fd25953de20526f19645f93c13f5115039d4821b42d82454a1f4e2"
+    },
+    "3072": {
+      "command": "rtk proxy .venv/bin/python scripts/supervise_model_run.py --log evidence/long-sequence-3072-watchdog-20261107.jsonl --seconds 600 --rss-gib 16 rtk proxy .venv/bin/python scripts/run_long_sequence_probe.py --max-seq-length 3072 --run-dir runs/long-sequence-3072-20261107",
+      "result": "runs/long-sequence-3072-20261107/result.json",
+      "result_sha256": "2a11b31b81050420b7c708c7f8cd06c3e959d85868885c4079bc6f092ddd10b2",
+      "sample": {
+        "database_id": "baseball_1",
+        "prompt_tokens": 2733,
+        "selection": "longest complete train example at or below limit",
+        "source_id": "train_spider.json:3698",
+        "supervised_tokens": 166,
+        "total_tokens": 2899,
+        "untruncated": true
+      },
+      "supervisor": {
+        "elapsed_seconds": 15.18739741600075,
+        "exit_code": 0,
+        "peak_process_tree_rss_bytes": 3781738496,
+        "rss_note": "RSS is approximate and is not total MLX or GPU allocation",
+        "stop_reason": null
+      },
+      "training": {
+        "all_gradients_finite": true,
+        "changed_tensors": 56,
+        "forward_backward_update_seconds": 9.375366832999134,
+        "gradient_clip_formula": "min(1/(norm+1e-6), 1)",
+        "gradient_norm_before_clip": 6.170384407043457,
+        "loss_before": 0.5999239087104797,
+        "maximum_parameter_delta": 3.1622719689039513e-05,
+        "peak_mlx_bytes": 10085376328,
+        "trainable_tensors": 112
+      },
+      "watchdog": "evidence/long-sequence-3072-watchdog-20261107.jsonl",
+      "watchdog_sha256": "ceaa7177cdc37132c30c2fdb62afd1a2bf68ab60c88950cb007c2d5e44688da2"
+    }
+  },
+  "script": "scripts/run_long_sequence_probe.py",
+  "script_sha256": "59795d15d445b5918804d5a34b3d136b751ca08e15176eb75fbbeda620f4a573",
+  "selection": "longest intact training record at or below sequence limit, source-ID tie-break",
+  "sequence_policy_candidate": 3072,
+  "status": "passed"
+}

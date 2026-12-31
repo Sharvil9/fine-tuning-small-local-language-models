@@ -1,0 +1,6 @@
+{"elapsed_seconds": 0.022511708000820363, "process_rss_bytes": 8650752, "system_free_percent": 70}
+{"elapsed_seconds": 3.0736052909996943, "process_rss_bytes": 502611968, "system_free_percent": 70}
+{"elapsed_seconds": 6.106801624999207, "process_rss_bytes": 3781738496, "system_free_percent": 63}
+{"elapsed_seconds": 9.144207958001061, "process_rss_bytes": 1118928896, "system_free_percent": 48}
+{"elapsed_seconds": 12.18219583300015, "process_rss_bytes": 933298176, "system_free_percent": 42}
+{"final": {"exit_code": 0, "stop_reason": null, "peak_process_tree_rss_bytes": 3781738496, "elapsed_seconds": 15.18739741600075, "rss_note": "RSS is approximate and is not total MLX or GPU allocation"}}

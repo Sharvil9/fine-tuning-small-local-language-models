@@ -1,0 +1,21 @@
+{
+  "diagnoses": "evidence/gold-validation-20261105.json",
+  "observed_on": "2026-11-05",
+  "scope": "One internal validation source label; no final holdout, model inference, or training",
+  "source_id": "train_spider.json:4513",
+  "database_id": "document_management",
+  "source_sql_sha256_utf8": "9148b44cb702265fb814cde71ce4ecaccdad2e01df8c9c1585c765b14e815d72",
+  "source_train_sha256": "c43d0d72e59e1a9e1a60837da9bf70d5a6277226bdb7f634d544f380646f527a",
+  "sqlite_version": "3.53.1",
+  "error": "ORDER BY clause should come after INTERSECT not before",
+  "independent_reproduction": "sqlite3 connection to the source database in mode=ro, compiling EXPLAIN plus the unchanged source query; exit code 1 with the recorded sqlite3.OperationalError",
+  "reproduction_command": "rtk proxy .venv/bin/python -c 'import json,sqlite3; from pathlib import Path; r=next(r for r in map(json.loads,Path(\"data/processed/spider-v1/training/valid.jsonl\").open()) if r[\"source_id\"]==\"train_spider.json:4513\"); p=Path(\"data/raw/official_20261104/spider_data/database\")/r[\"db_id\"]/(r[\"db_id\"]+\".sqlite\"); c=sqlite3.connect(p.resolve().as_uri()+\"?mode=ro\",uri=True); c.execute(\"EXPLAIN \"+r[\"query\"])'",
+  "fixture_diagnostic": {
+    "database": "disposable SQLite in-memory fixture",
+    "original_compound_error": "ORDER BY clause should come after INTERSECT not before",
+    "candidate": "Wrap each separately ordered and limited SELECT as a subquery before applying INTERSECT.",
+    "comparison": "The wrapped query returned the same set as independently executing both branches and intersecting their results: [A, B, C].",
+    "scope_limit": "This illustrates one plausible interpretation, not proven equivalence to the invalid original SQL or the annotator's intent. GROUP BY may select arbitrary non-aggregated values, and ties can further make results unstable."
+  },
+  "disposition": "Reference SQL and raw/prepared data were not altered. Do not automatically repair labels or count this case as a correct evaluation result. Choose and document an evaluation policy before scoring predictions."
+}

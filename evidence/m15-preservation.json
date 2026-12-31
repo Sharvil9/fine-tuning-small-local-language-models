@@ -1,0 +1,173 @@
+{
+  "initial_commit": "a6dd74b5c16c76ebcee2fd615923389987350379",
+  "source_archive": ".preservation/m15-20261229T100530Z/source-through-m14.tar.gz",
+  "source_archive_sha256": "285a9b4c8540861e3e6d376c15fe67a4213bb23e352d34e6ac2c742e43474fcf",
+  "source_file_count": 138,
+  "copied_artifact_files": 12333,
+  "copied_artifact_bytes": 2551175265,
+  "groups": {
+    "artifacts/README.md": {
+      "files": 1,
+      "bytes": 673
+    },
+    "runs/base-cohort-210-20261109": {
+      "files": 7,
+      "bytes": 1246110
+    },
+    "runs/base-pilot-20261106": {
+      "files": 6,
+      "bytes": 135842
+    },
+    "runs/long-sequence-2048-20261107": {
+      "files": 2,
+      "bytes": 3013
+    },
+    "runs/long-sequence-3072-20261107": {
+      "files": 2,
+      "bytes": 2989
+    },
+    "runs/main-training-20261109": {
+      "files": 77,
+      "bytes": 758953715
+    },
+    "runs/main-training-resume-20261110": {
+      "files": 92,
+      "bytes": 927752329
+    },
+    "runs/massive-nlu-final-20261119": {
+      "files": 11934,
+      "bytes": 169904023
+    },
+    "runs/massive-nlu-m13-20261117": {
+      "files": 70,
+      "bytes": 267745304
+    },
+    "runs/massive-nlu-pilot-20261111": {
+      "files": 83,
+      "bytes": 385438034
+    },
+    "runs/multistep-pilot-20261107": {
+      "files": 6,
+      "bytes": 14068242
+    },
+    "runs/paired-cohort-210-20261110": {
+      "files": 6,
+      "bytes": 886298
+    },
+    "runs/prompt-ablation-297-20261110": {
+      "files": 40,
+      "bytes": 8879171
+    },
+    "runs/qlora-smoke-20261106": {
+      "files": 7,
+      "bytes": 16159522
+    }
+  },
+  "selected_artifacts": [
+    {
+      "path": "runs/massive-nlu-m13-20261117/training/checkpoints/step-01440/adapters.safetensors",
+      "size": 14038406,
+      "sha256": "dc585c7c960a1f3257836ca1c481290ba99024ee3141a68113e80809f2853b90"
+    },
+    {
+      "path": "runs/massive-nlu-m13-20261117/training/checkpoints/step-01440/adapter_config.json",
+      "size": 321,
+      "sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133"
+    },
+    {
+      "path": "runs/massive-nlu-final-20261119/manifest.json",
+      "size": 6024,
+      "sha256": "7b11c19bbaf6a369f34740dd3a34243d25903db510bebfc38d2b59e8a0bae029"
+    },
+    {
+      "path": "runs/massive-nlu-final-20261119/result.json",
+      "size": 8994251,
+      "sha256": "88e0b4ef161cfe28acef734e600f48ae97687ea89113eb3af6bec9de5162b96a"
+    },
+    {
+      "path": "runs/massive-nlu-final-20261119/adapted/attempts/c4cca4ae8f884415ae54f50d57ed0dd4/predictions.jsonl",
+      "size": 13693562,
+      "sha256": "b13c0a1ccb3929205c8b7fd2cc1037d27132f67db21ce3d2b6d08713ce0056fc"
+    },
+    {
+      "path": "runs/massive-nlu-final-20261119/adapted/predictions.jsonl",
+      "size": 13693562,
+      "sha256": "b13c0a1ccb3929205c8b7fd2cc1037d27132f67db21ce3d2b6d08713ce0056fc"
+    },
+    {
+      "path": "runs/massive-nlu-final-20261119/base/attempts/88e8bceb845c42e882ce9adb3252a7ad/predictions.jsonl",
+      "size": 13816849,
+      "sha256": "20bf229c46566913018750990b6c46f093f390162b2ebac743ab51526b819cab"
+    },
+    {
+      "path": "runs/massive-nlu-final-20261119/base/predictions.jsonl",
+      "size": 13816849,
+      "sha256": "20bf229c46566913018750990b6c46f093f390162b2ebac743ab51526b819cab"
+    }
+  ],
+  "base_model_files": [
+    {
+      "path": "models/gemma-3-text-4b-it-4bit/.gitattributes",
+      "size": 1570,
+      "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+      "status": "original retained; verified by both smoke loaders; no second copy"
+    },
+    {
+      "path": "models/gemma-3-text-4b-it-4bit/README.md",
+      "size": 1230,
+      "sha256": "4da5f99f92dd6511619d66f799da3f438809ad13b0a8e286e0f1356962872d50",
+      "status": "original retained; verified by both smoke loaders; no second copy"
+    },
+    {
+      "path": "models/gemma-3-text-4b-it-4bit/added_tokens.json",
+      "size": 35,
+      "sha256": "50b2f405ba56a26d4913fd772089992252d7f942123cc0a034d96424221ba946",
+      "status": "original retained; verified by both smoke loaders; no second copy"
+    },
+    {
+      "path": "models/gemma-3-text-4b-it-4bit/config.json",
+      "size": 928,
+      "sha256": "1ec76c3aa6640ad351da97962d9d02672490ad5363aad5b791517d0e605e0058",
+      "status": "original retained; verified by both smoke loaders; no second copy"
+    },
+    {
+      "path": "models/gemma-3-text-4b-it-4bit/model.safetensors",
+      "size": 2560876251,
+      "sha256": "4992b5af91dcece8eb3911dd02c4196a7bb88c5379918f19a0b1e1be93f64ac6",
+      "status": "original retained; verified by both smoke loaders; no second copy"
+    },
+    {
+      "path": "models/gemma-3-text-4b-it-4bit/model.safetensors.index.json",
+      "size": 79914,
+      "sha256": "d4d8fb0c387778633df070716187884efce2ace932802e88005d11ad5d3f554a",
+      "status": "original retained; verified by both smoke loaders; no second copy"
+    },
+    {
+      "path": "models/gemma-3-text-4b-it-4bit/special_tokens_map.json",
+      "size": 662,
+      "sha256": "2f7b0adf4fb469770bb1490e3e35df87b1dc578246c5e7e6fc76ecf33213a397",
+      "status": "original retained; verified by both smoke loaders; no second copy"
+    },
+    {
+      "path": "models/gemma-3-text-4b-it-4bit/tokenizer.json",
+      "size": 33384568,
+      "sha256": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795",
+      "status": "original retained; verified by both smoke loaders; no second copy"
+    },
+    {
+      "path": "models/gemma-3-text-4b-it-4bit/tokenizer.model",
+      "size": 4689074,
+      "sha256": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c",
+      "status": "original retained; verified by both smoke loaders; no second copy"
+    },
+    {
+      "path": "models/gemma-3-text-4b-it-4bit/tokenizer_config.json",
+      "size": 1156999,
+      "sha256": "bfe25c2735e395407beb78456ea9a6984a1f00d8c16fa04a8b75f2a614cf53e1",
+      "status": "original retained; verified by both smoke loaders; no second copy"
+    }
+  ],
+  "full_local_inventory": ".preservation/m15-20261229T100530Z/inventory.json",
+  "full_local_inventory_sha256": "baf6ffb774573a6cf0ac6bc3def81085e04f1551741ebce476eaf7a1d68257b1",
+  "limitations": "Source archive and all regular run/artifact files copied and hash-verified on the same disk. Base model, raw/prepared datasets and virtual environment were not independently copied. Same-disk copies do not protect against device failure."
+}

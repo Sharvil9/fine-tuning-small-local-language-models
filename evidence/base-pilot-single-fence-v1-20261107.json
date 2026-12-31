@@ -1,0 +1,220 @@
+{
+  "accuracy": 0.6190476190476191,
+  "case_count": 21,
+  "cases": [
+    {
+      "correct": false,
+      "db_id": "activity_1",
+      "empty_match": false,
+      "error": "SQLite rejected read-only query: no such column: T2.Fname",
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:6783",
+      "status": "execution_error",
+      "validator_pass": true
+    },
+    {
+      "correct": true,
+      "db_id": "aircraft",
+      "empty_match": false,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:4827",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": true,
+      "db_id": "apartment_rentals",
+      "empty_match": false,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:1212",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": false,
+      "db_id": "architecture",
+      "empty_match": false,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:6955",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": false,
+      "db_id": "bike_1",
+      "empty_match": false,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:195",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": true,
+      "db_id": "college_2",
+      "empty_match": false,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:1465",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": true,
+      "db_id": "cre_Docs_and_Epenses",
+      "empty_match": false,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:6420",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": true,
+      "db_id": "customers_and_addresses",
+      "empty_match": false,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:6077",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": true,
+      "db_id": "debate",
+      "empty_match": false,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:1493",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": true,
+      "db_id": "document_management",
+      "empty_match": false,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:4506",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": false,
+      "db_id": "game_injury",
+      "empty_match": false,
+      "error": "SQLite rejected read-only query: no such column: T1.Season",
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:1280",
+      "status": "execution_error",
+      "validator_pass": true
+    },
+    {
+      "correct": true,
+      "db_id": "hospital_1",
+      "empty_match": false,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:3924",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": false,
+      "db_id": "insurance_policies",
+      "empty_match": false,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:3858",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": false,
+      "db_id": "local_govt_in_alabama",
+      "empty_match": false,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:2143",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": false,
+      "db_id": "local_govt_mdm",
+      "empty_match": false,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:2651",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": true,
+      "db_id": "music_2",
+      "empty_match": true,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:5253",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": true,
+      "db_id": "product_catalog",
+      "empty_match": false,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:318",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": true,
+      "db_id": "products_gen_characteristics",
+      "empty_match": false,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:5563",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": true,
+      "db_id": "student_1",
+      "empty_match": true,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:4063",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": true,
+      "db_id": "tracking_software_problems",
+      "empty_match": false,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:5392",
+      "status": "scored",
+      "validator_pass": true
+    },
+    {
+      "correct": false,
+      "db_id": "wedding",
+      "empty_match": false,
+      "raw_format_accepted": false,
+      "source_id": "train_spider.json:1636",
+      "status": "scored",
+      "validator_pass": true
+    }
+  ],
+  "cohort_sha256": "84ba4aabeb42157e7b51bf417f5e0e7bc28a308cc3695d5b02cbeef655bd6ff5",
+  "correct": 13,
+  "database_hashes_unchanged": true,
+  "empty_matches": 2,
+  "gold_value_substitution": false,
+  "limitations": [
+    "21-case observed pilot; not the full 210-case cohort",
+    "single-database execution may reward coincidental or empty matches",
+    "not official Spider test-suite accuracy"
+  ],
+  "normalized_validator_pass": 21,
+  "normalizer_sha256": "400e500aefbab5568f586109594f8e40a34dd1ccfcabc656ca28c1eb9ffc48af",
+  "original_summary_sha256": "38814ad07f0633d4df0d74a8192f201aec0ffdb7635829f717226774f37d079b",
+  "policy": "single-fence-v1",
+  "policy_sha256": "270bcc846af94fa1c58f3da26d8710c88541cceedd5153550a194f5032446b2a",
+  "prediction_sha256": "9ce16889a4564d4a368d174d93a397163a89c2e9428f87a096212eeea06fc15e",
+  "previously_observed_base_cases": 21,
+  "raw_format_accepted": 0,
+  "recorded_at_utc": "2026-11-07T16:17:35.711266+00:00",
+  "status_counts": {
+    "execution_error": 2,
+    "scored": 19
+  }
+}

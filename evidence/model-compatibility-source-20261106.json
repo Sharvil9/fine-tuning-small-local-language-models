@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-06",
+  "scope": "Public Hub metadata and installed source inspection only; no model or tokenizer files acquired, loaded, or executed.",
+  "checkpoint": "mlx-community/gemma-3-text-4b-it-4bit",
+  "revision": "4f665a4c50ecfe4ecdc34056ab52fe3e3c4abf9e",
+  "metadata_command": "rtk proxy hf models info mlx-community/gemma-3-text-4b-it-4bit --revision 4f665a4c50ecfe4ecdc34056ab52fe3e3c4abf9e --expand config --format json",
+  "metadata_output_selected_fields": {
+    "model_type": "gemma3",
+    "architectures": ["Gemma3ForConditionalGeneration"],
+    "quantization_bits": 4
+  },
+  "revision_command": "rtk proxy hf models info mlx-community/gemma-3-text-4b-it-4bit --revision 4f665a4c50ecfe4ecdc34056ab52fe3e3c4abf9e --expand sha --format json",
+  "revision_output": "4f665a4c50ecfe4ecdc34056ab52fe3e3c4abf9e",
+  "probe_command": "rtk proxy .venv/bin/python - <<'PY'\nfrom importlib.metadata import version\nfrom mlx_lm.utils import _get_classes\nfrom mlx_lm.tuner.utils import linear_to_lora_layers, load_adapters\nmodel_class,args_class = _get_classes({'model_type':'gemma3','architectures':['Gemma3ForConditionalGeneration']})\nprint('mlx-lm',version('mlx-lm'))\nprint('dispatch',model_class.__module__,model_class.__name__,args_class.__name__)\nprint('adapter_helpers',linear_to_lora_layers.__name__,load_adapters.__name__)\nprint('weights_loaded',False,'forward_backward_optimizer_run',False)\nPY",
+  "probe_output": "mlx-lm 0.32.2\ndispatch mlx_lm.models.gemma3 Model ModelArgs\nadapter_helpers linear_to_lora_layers load_adapters\nweights_loaded False forward_backward_optimizer_run False\n",
+  "mlx_lm_version": "0.32.2",
+  "installed_source_sha256": {
+    "mlx_lm/models/gemma3.py": "69d321648629b0f22e8cd9f3c3b597af6f34b5405c761ce089e825deebb2939a",
+    "mlx_lm/tuner/utils.py": "f59f3c027176a3975fe60e7fbd9f3f38723c27c3f888cf9e591c103f93f68588",
+    "mlx_lm/tuner/trainer.py": "0b6027fdb11803e951ceee52c83a81f82daa922ea8c6b7ca6888953461064e8e",
+    "mlx_lm/lora.py": "e366eec6ae2f8a72446f1af65faf189a92a01ca509fb0cafb3fa54b89b4291f7"
+  },
+  "observed": ["Gemma 3 dispatch resolves to MLX-LM text wrapper", "LoRA conversion and adapter-load helpers import", "source supports quantized-linear adapter conversion and optimizer updates"],
+  "unverified": ["exact checkpoint load", "forward pass", "backward pass", "optimizer update", "adapter tensor change", "adapter save and fresh-process reload", "model memory and baseline inference"]
+}

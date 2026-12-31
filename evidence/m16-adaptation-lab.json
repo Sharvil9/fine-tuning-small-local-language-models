@@ -1,0 +1,416 @@
+{
+  "status": "M16 demonstrated; ready for local engineering review",
+  "development_pairs": 10,
+  "primary_coverage_pairs": 8,
+  "fresh_condition_processes": 20,
+  "unique_worker_pids": [
+    9103,
+    9135,
+    9147,
+    9152,
+    9157,
+    9160,
+    9180,
+    9186,
+    9191,
+    9204,
+    9209,
+    9214,
+    9216,
+    9221,
+    9227,
+    9253,
+    9258,
+    9260,
+    9297,
+    9299
+  ],
+  "paired_prompt_and_shared_config_equal": true,
+  "serial_intervals_verified": true,
+  "base_zero_adapter_tensors_verified": true,
+  "adapted_112_tensors_verified": true,
+  "statistics_scope": "20 conditions in ten unscored development demonstrations; excludes browser pair and /predict compatibility request",
+  "timing_by_variant": {
+    "base": {
+      "conditions": 9,
+      "generation_median_seconds": 2.7428045829992698,
+      "load_median_seconds": 3.5166717080001035,
+      "verification_median_seconds": 1.8893120419998013,
+      "condition_median_seconds": 8.555678916999568,
+      "peak_mlx_bytes": 3227105040,
+      "finish_reasons": [
+        "stop"
+      ]
+    },
+    "m12": {
+      "conditions": 1,
+      "generation_median_seconds": 2.24051395800052,
+      "load_median_seconds": 3.7091392500005895,
+      "verification_median_seconds": 1.8770277909998185,
+      "condition_median_seconds": 8.139960167000027,
+      "peak_mlx_bytes": 3560431572,
+      "finish_reasons": [
+        "stop"
+      ]
+    },
+    "m13": {
+      "conditions": 10,
+      "generation_median_seconds": 2.4632655830005206,
+      "load_median_seconds": 3.650436249499762,
+      "verification_median_seconds": 1.8842981249999866,
+      "condition_median_seconds": 8.323295292000239,
+      "peak_mlx_bytes": 3573670132,
+      "finish_reasons": [
+        "stop"
+      ]
+    }
+  },
+  "pair_elapsed_range_seconds": [
+    16.353369209000448,
+    18.258262625000498
+  ],
+  "browser_comparison": {
+    "input": "turn off the hallway lights",
+    "reference": "developer-entered expected intent/slot JSON through user-reference mechanism; not independent benchmark truth",
+    "base_raw": "Fenced iot_hue_lightoff with device_type lights and place_name hallway",
+    "adapted_raw": "Bare iot_hue_lightoff with house_place hallway",
+    "elapsed_seconds": 17.12,
+    "base_generation_seconds": 3.14,
+    "adapted_generation_seconds": 2.32,
+    "raw_evidence": "runs/m16-adaptation-lab/browser-live.txt"
+  },
+  "targeted_python_tests_passed": 25,
+  "frontend_rendering_checks_passed": true,
+  "old_nlu_routes_tests_passed": 12,
+  "protected_sha256": {
+    "src/project01/intent_slots.py": "fde5a1ba8b93ada045e81d494b3aee8e9740c3e9f646a96bed21aac01a60e2f1",
+    "src/project01/nlu_server.py": "c4fc87b5defa382aebb8b03954c6413a6d5de8068b6f3a28ebd1de99d8cbe4f0",
+    "scripts/run_massive_final.py": "73bd9c2d9748684bfe99e91c784a1918f3611f9fa9798600806c0429da3f5af0",
+    "scripts/prepare_massive_nlu.py": "18a601e52ea0e36330e7a574308a044ace72c599d3dffa60bd25b8c16873da99",
+    "scripts/run_massive_qlora.py": "a0345f102738d172c3ff6f80fdab4f80e1d26c9ea7aaed0bb1b7159419443de3",
+    "runs/massive-nlu-m13-20261117/training/checkpoints/step-01440/adapters.safetensors": "dc585c7c960a1f3257836ca1c481290ba99024ee3141a68113e80809f2853b90",
+    "runs/massive-nlu-m13-20261117/training/checkpoints/step-01440/adapter_config.json": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133"
+  },
+  "evidence_files": [
+    {
+      "path": "runs/m16-adaptation-lab/benchmark.jpg",
+      "bytes": 38499,
+      "sha256": "932e0db8d18f6532cc1fccd7fc5652de7512be5518dbbeb7ea61b9ff6cc8135a"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/browser-console.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/browser-final.txt",
+      "bytes": 2998,
+      "sha256": "7b4dc67750144c25efd77d72000f85560ee847e0a9dbf0df35de5e8e5a8b15db"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/browser-identities.txt",
+      "bytes": 7582,
+      "sha256": "ee1834ba53b6fcb3fecef338d4a68ea07f1d67160bc92e6ce62700aa8b187813"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/browser-live.txt",
+      "bytes": 6580,
+      "sha256": "8493bb085cff21a7a0a336cf822a77d9e20eb9bf40ea2c0c0fc228c8096ccc9b"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/browser-reference-error.txt",
+      "bytes": 3444,
+      "sha256": "6b4a32b8dc00228bb6d9856396a073d39b8953d4e510d536970f12606b9869ba"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/browser-stale-clearing.txt",
+      "bytes": 3029,
+      "sha256": "00cda1262c26ed78a2f56e03f0e2c1199dc6e2aef053b69aedab64a6f2aeb5c2"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/browser-strict.txt",
+      "bytes": 5207,
+      "sha256": "009c5d36c694fd9014cedf32628c938ef5c50ad5228ad8259277189e0d581570"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/check-0.log",
+      "bytes": 80,
+      "sha256": "12784721e0280443291002b595b03384e8588476665647b621a862f07297e08f"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/check-1.log",
+      "bytes": 120,
+      "sha256": "b81ae87e57fcacbd60015cdd98f333f64dab5fc724e8fea79823e36594c092d5"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/check-2.log",
+      "bytes": 19,
+      "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/check-3.log",
+      "bytes": 52,
+      "sha256": "873ebd35b8795b40b3300c7a9f1d70a5661c0665bb998224abe93116167b946e"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/check-4.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/checks.json",
+      "bytes": 1193,
+      "sha256": "5be5f03da2cf1877518d5e760612f826f6efe8f30e0faacd18a0d1c3f3ad11cf"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-launch.json",
+      "bytes": 441,
+      "sha256": "b881fa8e85731e90020dc9b1937fc43b53383a392a9628812ac561518750329b"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-01-pending.json",
+      "bytes": 114,
+      "sha256": "aa9b0ffa78b7131aa1f1dac259194ac91a845a43988012e27e871cc40959df22"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-01.json",
+      "bytes": 26839,
+      "sha256": "3df02db471b86d586ee47bc6ea816a97f833f6ecc8e7369a87986c8456afb1ad"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-02-pending.json",
+      "bytes": 130,
+      "sha256": "b7d3ee275bea8427a89f04003cd27f31bdcdb9e3619bc6605aa3eb76097d90eb"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-02.json",
+      "bytes": 27867,
+      "sha256": "790fefd91151bbf36c89cad246258da1f7ffc62575c05e544f42be0433e0dad4"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-03-pending.json",
+      "bytes": 142,
+      "sha256": "eb32d6646b59ef0a14a383b5318f600093cfd20b4aff5bc3f8a54364da561af6"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-03.json",
+      "bytes": 28607,
+      "sha256": "d33856ac3d52de41f2969b421b3f37cbf898371334cb834229ce869fe26ef0e5"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-04-pending.json",
+      "bytes": 141,
+      "sha256": "83c47b627e72751ebea0b49c8b87da4a94fe065b7c1ff68c356a22f27a7859c3"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-04.json",
+      "bytes": 28659,
+      "sha256": "283231ff28869c329c00b6c4bac4c295d35a09efd260586cf1ad011589a86e6f"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-05-pending.json",
+      "bytes": 154,
+      "sha256": "8c1953c687fa6ee27b7a94ee4a009cc9308876c7d0752117cdeae11e5ee367c7"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-05.json",
+      "bytes": 29580,
+      "sha256": "c99c6e40b26af619964b28864ddebe6b136cbcc6d3d1a19ea969f2789a73be4f"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-06-pending.json",
+      "bytes": 132,
+      "sha256": "34617a1c0743ba90979b3b9e754688e9aae97b8e9a005be718ec791d092eda42"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-06.json",
+      "bytes": 27756,
+      "sha256": "8f90100753da90911e537ac3158f149eb9c0e128bfa4c3c2d40be5d08c86946d"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-07-pending.json",
+      "bytes": 142,
+      "sha256": "45607efd54d736c60ea3dc270cdb98bb5e39c9bdf756c8ffb50cf4be267cfdaf"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-07.json",
+      "bytes": 28473,
+      "sha256": "18b3b737e8f0b6aa1b729c6a24e692160a821760de641fcae94f7ef8f0f9f1ad"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-08-pending.json",
+      "bytes": 161,
+      "sha256": "cfa9c4bac4d72831918e8100141a77f5ae2b4df5d2470ef8354195472f6d41a6"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-08.json",
+      "bytes": 28294,
+      "sha256": "d4230026d8b654dccdf0cc1338fa31b6efb2c2f016f5cecc15528baf9c978033"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-09-pending.json",
+      "bytes": 129,
+      "sha256": "02a983ac07941e61d6177ea105c06459fc9b4af75380056b5004c12371735c27"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-09.json",
+      "bytes": 28260,
+      "sha256": "5073e970c860bb1309d7aeaaf140b56ab7d0a2184d82b750ea1147dbdfe07cb9"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-10-pending.json",
+      "bytes": 130,
+      "sha256": "1c76558fdd9a336a31a93aa8e0261073be190bde40a1642e6aab1829a3911cbb"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-pairs/pair-10.json",
+      "bytes": 27865,
+      "sha256": "f9d6212a61f2e632104655f6104f9ecd531dd7bfa79a25857f140e93c5fea956"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development-summary.json",
+      "bytes": 10742,
+      "sha256": "1d8a26cabd6fb665f6ec121f6a51977c769bac0d7f37695d62dce4cf5eac2db5"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/development.log",
+      "bytes": 515,
+      "sha256": "b7c17bc5a87017da2225ac0b326b008694b7ba27ada4a54e2ee4a78468c68abf"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/final-check-0.log",
+      "bytes": 80,
+      "sha256": "c6ce8518a2cc113cc5560b3731e234ed6d559e746221ae903ce01599dfe7e797"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/final-check-1.log",
+      "bytes": 120,
+      "sha256": "b81ae87e57fcacbd60015cdd98f333f64dab5fc724e8fea79823e36594c092d5"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/final-check-2.log",
+      "bytes": 19,
+      "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/final-check-3.log",
+      "bytes": 29,
+      "sha256": "7e65cd936ce961072b1429c32e27690523dfdfbf511bd585510628b90d4f75f9"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/final-check-4.log",
+      "bytes": 193,
+      "sha256": "9b39f78c0f059d18c738f8fd78878434f2951469467a39f1e0362d5ebfcfc55b"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/final-checks.json",
+      "bytes": 1157,
+      "sha256": "ee6aed6c881c507397f64684fe256b5005d54aa877afe6d55ea935e85ea8d6ea"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/final-followup-0.log",
+      "bytes": 80,
+      "sha256": "423b1d0e014eb1eab96f4420f7b344c2615be505dd574b756ac884826ca74f2d"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/final-followup-1.log",
+      "bytes": 19,
+      "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/final-followup.json",
+      "bytes": 530,
+      "sha256": "b70068612d6f3abb5e4b13ec2d77025c113508d32c8576f856f8232ad3e258b1"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/live-comparison.jpg",
+      "bytes": 138728,
+      "sha256": "aed7474d87b3c5f988594575e816042f1fa53ae63319d4c6153c0c99779db9e4"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/plan.json",
+      "bytes": 1719,
+      "sha256": "dbfdf5d4780edade79107aec476cce9bb867267dc24b7283f20b93cbf681c172"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/predict-compatibility.json",
+      "bytes": 561,
+      "sha256": "6952178792efb784dd14c4c0f1d8ce1d2204ff56df5a5a3cd8e0ab2377d81e99"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/server-current.log",
+      "bytes": 38,
+      "sha256": "67f84df0b8e2d46dac1a2c29920abe332cd54497512675a0466054c61034a01b"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/server-launch.json",
+      "bytes": 370,
+      "sha256": "661e680ce2d3290749de3f6b5ab7e5456688a371d69651937b2a318134b66fb9"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/server-relaunch.json",
+      "bytes": 468,
+      "sha256": "008e8e616e2ab4c8452e1725f74e338fd549ecca1728fd7cde9ac964cce50f0e"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/server.log",
+      "bytes": 38,
+      "sha256": "67f84df0b8e2d46dac1a2c29920abe332cd54497512675a0466054c61034a01b"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/wheel-verification.json",
+      "bytes": 685,
+      "sha256": "a25e01b874ee55f57e4ab78441d4a479c541fe92149a8f2b409f32b03c8afc12"
+    },
+    {
+      "path": "runs/m16-adaptation-lab/working-environment-after.json",
+      "bytes": 1415,
+      "sha256": "f07870854210f2174caa61bf23d3d2ed68fbf17e2fc662c2eb680e992337d3ec"
+    }
+  ],
+  "inference_setup_command": [
+    "rtk",
+    "proxy",
+    "env",
+    "UV_PROJECT_ENVIRONMENT=.m15-validation/venv",
+    "uv",
+    "sync",
+    "--locked",
+    "--extra",
+    "dev",
+    "--extra",
+    "data",
+    "--offline"
+  ],
+  "server": {
+    "pid": 9434,
+    "command": [
+      "rtk",
+      "proxy",
+      "env",
+      "PYTHONDONTWRITEBYTECODE=1",
+      ".m15-validation/venv/bin/project01-lab",
+      "--port",
+      "8766"
+    ],
+    "previous_pid": 9055,
+    "reason": "Load final scoped generation-error handling after successful real comparisons; no model or frozen-runtime change.",
+    "recovery": "Check this PID and /health. Leave ready for owner after M16. SIGTERM this process group stops server and active workers."
+  },
+  "health": {
+    "status": "ready",
+    "strategy": "fresh serial subprocesses",
+    "busy": false,
+    "model": "mlx-community/gemma-3-text-4b-it-4bit",
+    "revision": "4f665a4c50ecfe4ecdc34056ab52fe3e3c4abf9e"
+  },
+  "limitations": [
+    "development examples are not an independent benchmark",
+    "cold process loading overhead on every condition",
+    "90-second per-condition deadline; no arbitrary model paths",
+    "existing absolute-path provenance binding and external-asset recovery limits",
+    "M14 remains exposed/closed; no new training or official-test generation"
+  ],
+  "working_venv_inventory_unchanged": true,
+  "browser_console_errors_and_warnings": []
+}

@@ -1,0 +1,6 @@
+update 1900/5695 validation=0.335882 best=1100 peak=10127788564
+update 2000/5695 validation=0.331775 best=1100 peak=10127788564
+update 2100/5695 validation=0.333258 best=1100 peak=10127788564
+update 2200/5695 validation=0.344375 best=1100 peak=10127788564
+[rtk] ${PROJECT_ROOT}/.venv/bin/python: process terminated by signal 9
+{"exit_code": 137, "stop_reason": null, "peak_process_tree_rss_bytes": 2553577472, "elapsed_seconds": 993.4718977500015, "rss_note": "RSS is approximate and is not total MLX or GPU allocation"}

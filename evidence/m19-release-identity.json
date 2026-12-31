@@ -1,0 +1,146 @@
+{
+  "purpose": "M19 local portfolio candidate identity; M13 only, no promotion of M18",
+  "source_before_M19": "836f865a2a6afd90002e253f2f593eed37d199c4",
+  "release_commit_record": "runs/m19-portfolio-release/completion.json (written after local commit)",
+  "base": {
+    "repo": "mlx-community/gemma-3-text-4b-it-4bit",
+    "revision": "4f665a4c50ecfe4ecdc34056ab52fe3e3c4abf9e",
+    "files": {
+      ".gitattributes": {
+        "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+        "size": 1570
+      },
+      "README.md": {
+        "sha256": "4da5f99f92dd6511619d66f799da3f438809ad13b0a8e286e0f1356962872d50",
+        "size": 1230
+      },
+      "added_tokens.json": {
+        "sha256": "50b2f405ba56a26d4913fd772089992252d7f942123cc0a034d96424221ba946",
+        "size": 35
+      },
+      "config.json": {
+        "sha256": "1ec76c3aa6640ad351da97962d9d02672490ad5363aad5b791517d0e605e0058",
+        "size": 928
+      },
+      "model.safetensors": {
+        "sha256": "4992b5af91dcece8eb3911dd02c4196a7bb88c5379918f19a0b1e1be93f64ac6",
+        "size": 2560876251
+      },
+      "model.safetensors.index.json": {
+        "sha256": "d4d8fb0c387778633df070716187884efce2ace932802e88005d11ad5d3f554a",
+        "size": 79914
+      },
+      "special_tokens_map.json": {
+        "sha256": "2f7b0adf4fb469770bb1490e3e35df87b1dc578246c5e7e6fc76ecf33213a397",
+        "size": 662
+      },
+      "tokenizer.json": {
+        "sha256": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795",
+        "size": 33384568
+      },
+      "tokenizer.model": {
+        "sha256": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c",
+        "size": 4689074
+      },
+      "tokenizer_config.json": {
+        "sha256": "bfe25c2735e395407beb78456ea9a6984a1f00d8c16fa04a8b75f2a614cf53e1",
+        "size": 1156999
+      }
+    }
+  },
+  "adapter": {
+    "milestone": "M13",
+    "step": 1440,
+    "path": "runs/massive-nlu-m13-20261117/training/checkpoints/step-01440",
+    "tensors": 112,
+    "trainable_parameters": 3506176,
+    "incorporated_unique_training_records": 2400
+  },
+  "tokenizer": {
+    "tokenizer_json_sha256": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795",
+    "tokenizer_config_sha256": "bfe25c2735e395407beb78456ea9a6984a1f00d8c16fa04a8b75f2a614cf53e1",
+    "chat_template_utf8_sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4"
+  },
+  "prompt_version": "massive-en-us-json-v1",
+  "generation": {
+    "add_generation_prompt": true,
+    "kv_bits": null,
+    "kv_group_size": 64,
+    "max_kv_size": null,
+    "max_tokens": 192,
+    "prefill_step_size": 2048,
+    "quantized_kv_start": 5000,
+    "retries": 0,
+    "seed": 42,
+    "temperature": 0.0,
+    "truncation": false
+  },
+  "hashes_sha256": {
+    "uv.lock": "1e3f3a592d2184a53fc89c5d594f32c1c3a3f974c9269eb57689f6ded458f39b",
+    "pyproject.toml": "15967b816ec8902e5975b17b5258691dfad9f80039fb9b6c67826914bc2dfdbc",
+    "src/project01/intent_slots.py": "fde5a1ba8b93ada045e81d494b3aee8e9740c3e9f646a96bed21aac01a60e2f1",
+    "src/project01/nlu_server.py": "c4fc87b5defa382aebb8b03954c6413a6d5de8068b6f3a28ebd1de99d8cbe4f0",
+    "src/project01/adaptation_lab.py": "fe5bb8c55390cfb4c19155cd0b6086e8dc17ed72c9861abe3ab0f469ccff74b7",
+    "evidence/gemma-model-provenance-20261106.json": "edbf85f9d739fdb89e878eb9341cdd788d2005e11926d9fdbfc57e6ffc882d84",
+    "data/processed/massive-nlu-v1/labels.json": "fc60f3087c8d386180d31771767c79bc8b59cabe32fe407beef6b71fb2d57925",
+    "runs/massive-nlu-m13-20261117/training/checkpoints/step-01440/adapters.safetensors": "dc585c7c960a1f3257836ca1c481290ba99024ee3141a68113e80809f2853b90",
+    "runs/massive-nlu-m13-20261117/training/checkpoints/step-01440/adapter_config.json": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+    "runs/massive-nlu-final-20261119/manifest.json": "7b11c19bbaf6a369f34740dd3a34243d25903db510bebfc38d2b59e8a0bae029",
+    "runs/m17-prompt-comparison/comparison/plan.json": "50b4eec790377c087a577c35c4faf5f09f56e44d4b3e4af876b25de838135e07",
+    "src/project01/lab/m14.json": "4fb1cd44f20f4689ef400e314932fcad863e7a9bdd005c050c3788d6471e9570",
+    "src/project01/lab/m17.json": "c95868f34c66b2bf6401e147cf8f9404fe43bd3b139147e5b387e6e5ed52911a",
+    "src/project01/lab/m18.json": "47933ecfaa86a1f3ea9f2b57386b63406ba46736c2a9503c7459e29d11178058",
+    "evidence/m15-preservation.json": "9b9423ad38fda3d1bed8343ef11ab354951db2bd6a45909f083e6c31c9f955d7"
+  },
+  "external_inference_assets": [
+    {
+      "path": "models/gemma-3-text-4b-it-4bit",
+      "bytes": 2600191231,
+      "required_for": "base/M13 inference",
+      "git_included": false,
+      "recovery": "Pinned upstream files, owner access required"
+    },
+    {
+      "path": "data/processed/massive-nlu-v1/labels.json",
+      "bytes": 2411,
+      "required_for": "base/M13 inference",
+      "git_included": false,
+      "recovery": "Pinned preparer or local restore"
+    },
+    {
+      "path": "runs/massive-nlu-m13-20261117/training/checkpoints/step-01440/adapters.safetensors",
+      "bytes": 14038406,
+      "required_for": "base/M13 inference",
+      "git_included": false,
+      "recovery": "Owner local artifact only; no published endpoint"
+    },
+    {
+      "path": "runs/massive-nlu-m13-20261117/training/checkpoints/step-01440/adapter_config.json",
+      "bytes": 321,
+      "required_for": "base/M13 inference",
+      "git_included": false,
+      "recovery": "Owner local artifact only; no published endpoint"
+    },
+    {
+      "path": "runs/massive-nlu-pilot-20261111/pilot/checkpoints/step-00960/adapters.safetensors",
+      "bytes": 14038406,
+      "required_for": "optional M12 comparison",
+      "git_included": false,
+      "recovery": "Owner local artifact only; no published endpoint"
+    },
+    {
+      "path": "runs/massive-nlu-pilot-20261111/pilot/checkpoints/step-00960/adapter_config.json",
+      "bytes": 321,
+      "required_for": "optional M12 comparison",
+      "git_included": false,
+      "recovery": "Owner local artifact only; no published endpoint"
+    }
+  ],
+  "benchmark_lineage": {
+    "M14": "2974 official en-US test cases; same selected M13; closed historical benchmark",
+    "M17": "400 separate internal development cases; four conditions; stronger selected prompting comparison",
+    "M18": "600 consumed/400 durable; no eligible new checkpoint;478-case M13 identity control; no independent new-adapter quality"
+  },
+  "portability": "Unmodified runtime checks original absolute base path. Isolated source may link existing base there and copy adapters under its own runs. Arbitrary-machine relocation unverified.",
+  "distribution": "No public release, tag creation, push, adapter distribution or source-license grant authorized"
+}

@@ -1,0 +1,913 @@
+{
+  "case_count": 210,
+  "cases": [
+    {
+      "db_id": "activity_1",
+      "source_id": "train_spider.json:6783"
+    },
+    {
+      "db_id": "activity_1",
+      "source_id": "train_spider.json:6781"
+    },
+    {
+      "db_id": "activity_1",
+      "source_id": "train_spider.json:6752"
+    },
+    {
+      "db_id": "activity_1",
+      "source_id": "train_spider.json:6802"
+    },
+    {
+      "db_id": "activity_1",
+      "source_id": "train_spider.json:6798"
+    },
+    {
+      "db_id": "activity_1",
+      "source_id": "train_spider.json:6735"
+    },
+    {
+      "db_id": "activity_1",
+      "source_id": "train_spider.json:6791"
+    },
+    {
+      "db_id": "activity_1",
+      "source_id": "train_spider.json:6785"
+    },
+    {
+      "db_id": "activity_1",
+      "source_id": "train_spider.json:6740"
+    },
+    {
+      "db_id": "activity_1",
+      "source_id": "train_spider.json:6738"
+    },
+    {
+      "db_id": "aircraft",
+      "source_id": "train_spider.json:4827"
+    },
+    {
+      "db_id": "aircraft",
+      "source_id": "train_spider.json:4831"
+    },
+    {
+      "db_id": "aircraft",
+      "source_id": "train_spider.json:4838"
+    },
+    {
+      "db_id": "aircraft",
+      "source_id": "train_spider.json:4803"
+    },
+    {
+      "db_id": "aircraft",
+      "source_id": "train_spider.json:4801"
+    },
+    {
+      "db_id": "aircraft",
+      "source_id": "train_spider.json:4818"
+    },
+    {
+      "db_id": "aircraft",
+      "source_id": "train_spider.json:4840"
+    },
+    {
+      "db_id": "aircraft",
+      "source_id": "train_spider.json:4797"
+    },
+    {
+      "db_id": "aircraft",
+      "source_id": "train_spider.json:4805"
+    },
+    {
+      "db_id": "aircraft",
+      "source_id": "train_spider.json:4807"
+    },
+    {
+      "db_id": "apartment_rentals",
+      "source_id": "train_spider.json:1212"
+    },
+    {
+      "db_id": "apartment_rentals",
+      "source_id": "train_spider.json:1223"
+    },
+    {
+      "db_id": "apartment_rentals",
+      "source_id": "train_spider.json:1234"
+    },
+    {
+      "db_id": "apartment_rentals",
+      "source_id": "train_spider.json:1219"
+    },
+    {
+      "db_id": "apartment_rentals",
+      "source_id": "train_spider.json:1258"
+    },
+    {
+      "db_id": "apartment_rentals",
+      "source_id": "train_spider.json:1263"
+    },
+    {
+      "db_id": "apartment_rentals",
+      "source_id": "train_spider.json:1251"
+    },
+    {
+      "db_id": "apartment_rentals",
+      "source_id": "train_spider.json:1214"
+    },
+    {
+      "db_id": "apartment_rentals",
+      "source_id": "train_spider.json:1204"
+    },
+    {
+      "db_id": "apartment_rentals",
+      "source_id": "train_spider.json:1240"
+    },
+    {
+      "db_id": "architecture",
+      "source_id": "train_spider.json:6955"
+    },
+    {
+      "db_id": "architecture",
+      "source_id": "train_spider.json:6960"
+    },
+    {
+      "db_id": "architecture",
+      "source_id": "train_spider.json:6959"
+    },
+    {
+      "db_id": "architecture",
+      "source_id": "train_spider.json:6951"
+    },
+    {
+      "db_id": "architecture",
+      "source_id": "train_spider.json:6950"
+    },
+    {
+      "db_id": "architecture",
+      "source_id": "train_spider.json:6954"
+    },
+    {
+      "db_id": "architecture",
+      "source_id": "train_spider.json:6956"
+    },
+    {
+      "db_id": "architecture",
+      "source_id": "train_spider.json:6952"
+    },
+    {
+      "db_id": "architecture",
+      "source_id": "train_spider.json:6948"
+    },
+    {
+      "db_id": "architecture",
+      "source_id": "train_spider.json:6946"
+    },
+    {
+      "db_id": "bike_1",
+      "source_id": "train_spider.json:195"
+    },
+    {
+      "db_id": "bike_1",
+      "source_id": "train_spider.json:129"
+    },
+    {
+      "db_id": "bike_1",
+      "source_id": "train_spider.json:137"
+    },
+    {
+      "db_id": "bike_1",
+      "source_id": "train_spider.json:147"
+    },
+    {
+      "db_id": "bike_1",
+      "source_id": "train_spider.json:160"
+    },
+    {
+      "db_id": "bike_1",
+      "source_id": "train_spider.json:176"
+    },
+    {
+      "db_id": "bike_1",
+      "source_id": "train_spider.json:111"
+    },
+    {
+      "db_id": "bike_1",
+      "source_id": "train_spider.json:210"
+    },
+    {
+      "db_id": "bike_1",
+      "source_id": "train_spider.json:209"
+    },
+    {
+      "db_id": "bike_1",
+      "source_id": "train_spider.json:148"
+    },
+    {
+      "db_id": "college_2",
+      "source_id": "train_spider.json:1465"
+    },
+    {
+      "db_id": "college_2",
+      "source_id": "train_spider.json:1428"
+    },
+    {
+      "db_id": "college_2",
+      "source_id": "train_spider.json:1357"
+    },
+    {
+      "db_id": "college_2",
+      "source_id": "train_spider.json:1489"
+    },
+    {
+      "db_id": "college_2",
+      "source_id": "train_spider.json:1333"
+    },
+    {
+      "db_id": "college_2",
+      "source_id": "train_spider.json:1322"
+    },
+    {
+      "db_id": "college_2",
+      "source_id": "train_spider.json:1421"
+    },
+    {
+      "db_id": "college_2",
+      "source_id": "train_spider.json:1408"
+    },
+    {
+      "db_id": "college_2",
+      "source_id": "train_spider.json:1402"
+    },
+    {
+      "db_id": "college_2",
+      "source_id": "train_spider.json:1454"
+    },
+    {
+      "db_id": "cre_Docs_and_Epenses",
+      "source_id": "train_spider.json:6420"
+    },
+    {
+      "db_id": "cre_Docs_and_Epenses",
+      "source_id": "train_spider.json:6417"
+    },
+    {
+      "db_id": "cre_Docs_and_Epenses",
+      "source_id": "train_spider.json:6465"
+    },
+    {
+      "db_id": "cre_Docs_and_Epenses",
+      "source_id": "train_spider.json:6453"
+    },
+    {
+      "db_id": "cre_Docs_and_Epenses",
+      "source_id": "train_spider.json:6426"
+    },
+    {
+      "db_id": "cre_Docs_and_Epenses",
+      "source_id": "train_spider.json:6445"
+    },
+    {
+      "db_id": "cre_Docs_and_Epenses",
+      "source_id": "train_spider.json:6396"
+    },
+    {
+      "db_id": "cre_Docs_and_Epenses",
+      "source_id": "train_spider.json:6454"
+    },
+    {
+      "db_id": "cre_Docs_and_Epenses",
+      "source_id": "train_spider.json:6390"
+    },
+    {
+      "db_id": "cre_Docs_and_Epenses",
+      "source_id": "train_spider.json:6405"
+    },
+    {
+      "db_id": "customers_and_addresses",
+      "source_id": "train_spider.json:6077"
+    },
+    {
+      "db_id": "customers_and_addresses",
+      "source_id": "train_spider.json:6137"
+    },
+    {
+      "db_id": "customers_and_addresses",
+      "source_id": "train_spider.json:6102"
+    },
+    {
+      "db_id": "customers_and_addresses",
+      "source_id": "train_spider.json:6069"
+    },
+    {
+      "db_id": "customers_and_addresses",
+      "source_id": "train_spider.json:6071"
+    },
+    {
+      "db_id": "customers_and_addresses",
+      "source_id": "train_spider.json:6084"
+    },
+    {
+      "db_id": "customers_and_addresses",
+      "source_id": "train_spider.json:6107"
+    },
+    {
+      "db_id": "customers_and_addresses",
+      "source_id": "train_spider.json:6080"
+    },
+    {
+      "db_id": "customers_and_addresses",
+      "source_id": "train_spider.json:6106"
+    },
+    {
+      "db_id": "customers_and_addresses",
+      "source_id": "train_spider.json:6130"
+    },
+    {
+      "db_id": "debate",
+      "source_id": "train_spider.json:1493"
+    },
+    {
+      "db_id": "debate",
+      "source_id": "train_spider.json:1504"
+    },
+    {
+      "db_id": "debate",
+      "source_id": "train_spider.json:1505"
+    },
+    {
+      "db_id": "debate",
+      "source_id": "train_spider.json:1495"
+    },
+    {
+      "db_id": "debate",
+      "source_id": "train_spider.json:1496"
+    },
+    {
+      "db_id": "debate",
+      "source_id": "train_spider.json:1498"
+    },
+    {
+      "db_id": "debate",
+      "source_id": "train_spider.json:1497"
+    },
+    {
+      "db_id": "debate",
+      "source_id": "train_spider.json:1494"
+    },
+    {
+      "db_id": "debate",
+      "source_id": "train_spider.json:1503"
+    },
+    {
+      "db_id": "debate",
+      "source_id": "train_spider.json:1502"
+    },
+    {
+      "db_id": "document_management",
+      "source_id": "train_spider.json:4506"
+    },
+    {
+      "db_id": "document_management",
+      "source_id": "train_spider.json:4515"
+    },
+    {
+      "db_id": "document_management",
+      "source_id": "train_spider.json:4520"
+    },
+    {
+      "db_id": "document_management",
+      "source_id": "train_spider.json:4516"
+    },
+    {
+      "db_id": "document_management",
+      "source_id": "train_spider.json:4536"
+    },
+    {
+      "db_id": "document_management",
+      "source_id": "train_spider.json:4504"
+    },
+    {
+      "db_id": "document_management",
+      "source_id": "train_spider.json:4529"
+    },
+    {
+      "db_id": "document_management",
+      "source_id": "train_spider.json:4523"
+    },
+    {
+      "db_id": "document_management",
+      "source_id": "train_spider.json:4535"
+    },
+    {
+      "db_id": "document_management",
+      "source_id": "train_spider.json:4503"
+    },
+    {
+      "db_id": "game_injury",
+      "source_id": "train_spider.json:1280"
+    },
+    {
+      "db_id": "game_injury",
+      "source_id": "train_spider.json:1285"
+    },
+    {
+      "db_id": "game_injury",
+      "source_id": "train_spider.json:1276"
+    },
+    {
+      "db_id": "game_injury",
+      "source_id": "train_spider.json:1286"
+    },
+    {
+      "db_id": "game_injury",
+      "source_id": "train_spider.json:1287"
+    },
+    {
+      "db_id": "game_injury",
+      "source_id": "train_spider.json:1290"
+    },
+    {
+      "db_id": "game_injury",
+      "source_id": "train_spider.json:1292"
+    },
+    {
+      "db_id": "game_injury",
+      "source_id": "train_spider.json:1282"
+    },
+    {
+      "db_id": "game_injury",
+      "source_id": "train_spider.json:1275"
+    },
+    {
+      "db_id": "game_injury",
+      "source_id": "train_spider.json:1279"
+    },
+    {
+      "db_id": "hospital_1",
+      "source_id": "train_spider.json:3924"
+    },
+    {
+      "db_id": "hospital_1",
+      "source_id": "train_spider.json:3916"
+    },
+    {
+      "db_id": "hospital_1",
+      "source_id": "train_spider.json:3902"
+    },
+    {
+      "db_id": "hospital_1",
+      "source_id": "train_spider.json:3908"
+    },
+    {
+      "db_id": "hospital_1",
+      "source_id": "train_spider.json:3971"
+    },
+    {
+      "db_id": "hospital_1",
+      "source_id": "train_spider.json:3914"
+    },
+    {
+      "db_id": "hospital_1",
+      "source_id": "train_spider.json:3936"
+    },
+    {
+      "db_id": "hospital_1",
+      "source_id": "train_spider.json:3960"
+    },
+    {
+      "db_id": "hospital_1",
+      "source_id": "train_spider.json:3985"
+    },
+    {
+      "db_id": "hospital_1",
+      "source_id": "train_spider.json:3969"
+    },
+    {
+      "db_id": "insurance_policies",
+      "source_id": "train_spider.json:3858"
+    },
+    {
+      "db_id": "insurance_policies",
+      "source_id": "train_spider.json:3894"
+    },
+    {
+      "db_id": "insurance_policies",
+      "source_id": "train_spider.json:3897"
+    },
+    {
+      "db_id": "insurance_policies",
+      "source_id": "train_spider.json:3863"
+    },
+    {
+      "db_id": "insurance_policies",
+      "source_id": "train_spider.json:3855"
+    },
+    {
+      "db_id": "insurance_policies",
+      "source_id": "train_spider.json:3861"
+    },
+    {
+      "db_id": "insurance_policies",
+      "source_id": "train_spider.json:3865"
+    },
+    {
+      "db_id": "insurance_policies",
+      "source_id": "train_spider.json:3867"
+    },
+    {
+      "db_id": "insurance_policies",
+      "source_id": "train_spider.json:3869"
+    },
+    {
+      "db_id": "insurance_policies",
+      "source_id": "train_spider.json:3891"
+    },
+    {
+      "db_id": "local_govt_in_alabama",
+      "source_id": "train_spider.json:2143"
+    },
+    {
+      "db_id": "local_govt_in_alabama",
+      "source_id": "train_spider.json:2146"
+    },
+    {
+      "db_id": "local_govt_in_alabama",
+      "source_id": "train_spider.json:2147"
+    },
+    {
+      "db_id": "local_govt_in_alabama",
+      "source_id": "train_spider.json:2142"
+    },
+    {
+      "db_id": "local_govt_in_alabama",
+      "source_id": "train_spider.json:2149"
+    },
+    {
+      "db_id": "local_govt_in_alabama",
+      "source_id": "train_spider.json:2139"
+    },
+    {
+      "db_id": "local_govt_in_alabama",
+      "source_id": "train_spider.json:2140"
+    },
+    {
+      "db_id": "local_govt_in_alabama",
+      "source_id": "train_spider.json:2144"
+    },
+    {
+      "db_id": "local_govt_in_alabama",
+      "source_id": "train_spider.json:2148"
+    },
+    {
+      "db_id": "local_govt_in_alabama",
+      "source_id": "train_spider.json:2151"
+    },
+    {
+      "db_id": "local_govt_mdm",
+      "source_id": "train_spider.json:2651"
+    },
+    {
+      "db_id": "local_govt_mdm",
+      "source_id": "train_spider.json:2649"
+    },
+    {
+      "db_id": "local_govt_mdm",
+      "source_id": "train_spider.json:2655"
+    },
+    {
+      "db_id": "local_govt_mdm",
+      "source_id": "train_spider.json:2656"
+    },
+    {
+      "db_id": "local_govt_mdm",
+      "source_id": "train_spider.json:2654"
+    },
+    {
+      "db_id": "local_govt_mdm",
+      "source_id": "train_spider.json:2647"
+    },
+    {
+      "db_id": "local_govt_mdm",
+      "source_id": "train_spider.json:2646"
+    },
+    {
+      "db_id": "local_govt_mdm",
+      "source_id": "train_spider.json:2658"
+    },
+    {
+      "db_id": "local_govt_mdm",
+      "source_id": "train_spider.json:2648"
+    },
+    {
+      "db_id": "local_govt_mdm",
+      "source_id": "train_spider.json:2653"
+    },
+    {
+      "db_id": "music_2",
+      "source_id": "train_spider.json:5253"
+    },
+    {
+      "db_id": "music_2",
+      "source_id": "train_spider.json:5194"
+    },
+    {
+      "db_id": "music_2",
+      "source_id": "train_spider.json:5185"
+    },
+    {
+      "db_id": "music_2",
+      "source_id": "train_spider.json:5243"
+    },
+    {
+      "db_id": "music_2",
+      "source_id": "train_spider.json:5213"
+    },
+    {
+      "db_id": "music_2",
+      "source_id": "train_spider.json:5252"
+    },
+    {
+      "db_id": "music_2",
+      "source_id": "train_spider.json:5189"
+    },
+    {
+      "db_id": "music_2",
+      "source_id": "train_spider.json:5173"
+    },
+    {
+      "db_id": "music_2",
+      "source_id": "train_spider.json:5239"
+    },
+    {
+      "db_id": "music_2",
+      "source_id": "train_spider.json:5261"
+    },
+    {
+      "db_id": "product_catalog",
+      "source_id": "train_spider.json:318"
+    },
+    {
+      "db_id": "product_catalog",
+      "source_id": "train_spider.json:335"
+    },
+    {
+      "db_id": "product_catalog",
+      "source_id": "train_spider.json:310"
+    },
+    {
+      "db_id": "product_catalog",
+      "source_id": "train_spider.json:305"
+    },
+    {
+      "db_id": "product_catalog",
+      "source_id": "train_spider.json:322"
+    },
+    {
+      "db_id": "product_catalog",
+      "source_id": "train_spider.json:303"
+    },
+    {
+      "db_id": "product_catalog",
+      "source_id": "train_spider.json:333"
+    },
+    {
+      "db_id": "product_catalog",
+      "source_id": "train_spider.json:315"
+    },
+    {
+      "db_id": "product_catalog",
+      "source_id": "train_spider.json:321"
+    },
+    {
+      "db_id": "product_catalog",
+      "source_id": "train_spider.json:316"
+    },
+    {
+      "db_id": "products_gen_characteristics",
+      "source_id": "train_spider.json:5563"
+    },
+    {
+      "db_id": "products_gen_characteristics",
+      "source_id": "train_spider.json:5535"
+    },
+    {
+      "db_id": "products_gen_characteristics",
+      "source_id": "train_spider.json:5591"
+    },
+    {
+      "db_id": "products_gen_characteristics",
+      "source_id": "train_spider.json:5551"
+    },
+    {
+      "db_id": "products_gen_characteristics",
+      "source_id": "train_spider.json:5588"
+    },
+    {
+      "db_id": "products_gen_characteristics",
+      "source_id": "train_spider.json:5524"
+    },
+    {
+      "db_id": "products_gen_characteristics",
+      "source_id": "train_spider.json:5552"
+    },
+    {
+      "db_id": "products_gen_characteristics",
+      "source_id": "train_spider.json:5537"
+    },
+    {
+      "db_id": "products_gen_characteristics",
+      "source_id": "train_spider.json:5516"
+    },
+    {
+      "db_id": "products_gen_characteristics",
+      "source_id": "train_spider.json:5527"
+    },
+    {
+      "db_id": "student_1",
+      "source_id": "train_spider.json:4063"
+    },
+    {
+      "db_id": "student_1",
+      "source_id": "train_spider.json:4037"
+    },
+    {
+      "db_id": "student_1",
+      "source_id": "train_spider.json:4078"
+    },
+    {
+      "db_id": "student_1",
+      "source_id": "train_spider.json:4091"
+    },
+    {
+      "db_id": "student_1",
+      "source_id": "train_spider.json:4031"
+    },
+    {
+      "db_id": "student_1",
+      "source_id": "train_spider.json:4077"
+    },
+    {
+      "db_id": "student_1",
+      "source_id": "train_spider.json:4043"
+    },
+    {
+      "db_id": "student_1",
+      "source_id": "train_spider.json:4064"
+    },
+    {
+      "db_id": "student_1",
+      "source_id": "train_spider.json:4034"
+    },
+    {
+      "db_id": "student_1",
+      "source_id": "train_spider.json:4079"
+    },
+    {
+      "db_id": "tracking_software_problems",
+      "source_id": "train_spider.json:5392"
+    },
+    {
+      "db_id": "tracking_software_problems",
+      "source_id": "train_spider.json:5370"
+    },
+    {
+      "db_id": "tracking_software_problems",
+      "source_id": "train_spider.json:5394"
+    },
+    {
+      "db_id": "tracking_software_problems",
+      "source_id": "train_spider.json:5378"
+    },
+    {
+      "db_id": "tracking_software_problems",
+      "source_id": "train_spider.json:5363"
+    },
+    {
+      "db_id": "tracking_software_problems",
+      "source_id": "train_spider.json:5384"
+    },
+    {
+      "db_id": "tracking_software_problems",
+      "source_id": "train_spider.json:5366"
+    },
+    {
+      "db_id": "tracking_software_problems",
+      "source_id": "train_spider.json:5386"
+    },
+    {
+      "db_id": "tracking_software_problems",
+      "source_id": "train_spider.json:5383"
+    },
+    {
+      "db_id": "tracking_software_problems",
+      "source_id": "train_spider.json:5375"
+    },
+    {
+      "db_id": "wedding",
+      "source_id": "train_spider.json:1636"
+    },
+    {
+      "db_id": "wedding",
+      "source_id": "train_spider.json:1629"
+    },
+    {
+      "db_id": "wedding",
+      "source_id": "train_spider.json:1631"
+    },
+    {
+      "db_id": "wedding",
+      "source_id": "train_spider.json:1648"
+    },
+    {
+      "db_id": "wedding",
+      "source_id": "train_spider.json:1642"
+    },
+    {
+      "db_id": "wedding",
+      "source_id": "train_spider.json:1630"
+    },
+    {
+      "db_id": "wedding",
+      "source_id": "train_spider.json:1646"
+    },
+    {
+      "db_id": "wedding",
+      "source_id": "train_spider.json:1641"
+    },
+    {
+      "db_id": "wedding",
+      "source_id": "train_spider.json:1643"
+    },
+    {
+      "db_id": "wedding",
+      "source_id": "train_spider.json:1639"
+    }
+  ],
+  "database_count": 21,
+  "eligible_population": 1293,
+  "excluded_reference_ids": [
+    "train_spider.json:4513",
+    "train_spider.json:4514"
+  ],
+  "input_sha256": {
+    "audit": "1d75a774055f25d5713f075e03def44521a10ca1752a9518c2e0cca72b914cf2",
+    "manifest": "cc30964112dfecfee60e73e787cda88cdbf99489b5df9e9e8363dd481245b3d1",
+    "validation": "f2ace331118701047021a22f290ee3f5d58db2b1e0cdf06c91dd619059f3f201"
+  },
+  "limitations": [
+    "balanced by database; not an unbiased sample of validation questions",
+    "21 pilot base outputs already observed; no prior predictions for the other 189"
+  ],
+  "original_validation_count": 1295,
+  "per_database_count": {
+    "activity_1": 10,
+    "aircraft": 10,
+    "apartment_rentals": 10,
+    "architecture": 10,
+    "bike_1": 10,
+    "college_2": 10,
+    "cre_Docs_and_Epenses": 10,
+    "customers_and_addresses": 10,
+    "debate": 10,
+    "document_management": 10,
+    "game_injury": 10,
+    "hospital_1": 10,
+    "insurance_policies": 10,
+    "local_govt_in_alabama": 10,
+    "local_govt_mdm": 10,
+    "music_2": 10,
+    "product_catalog": 10,
+    "products_gen_characteristics": 10,
+    "student_1": 10,
+    "tracking_software_problems": 10,
+    "wedding": 10
+  },
+  "policy": "single-fence-v1",
+  "policy_sha256": "270bcc846af94fa1c58f3da26d8710c88541cceedd5153550a194f5032446b2a",
+  "previously_observed_base_count": 21,
+  "previously_observed_base_pilot_ids": [
+    "train_spider.json:6783",
+    "train_spider.json:4827",
+    "train_spider.json:1212",
+    "train_spider.json:6955",
+    "train_spider.json:195",
+    "train_spider.json:1465",
+    "train_spider.json:6420",
+    "train_spider.json:6077",
+    "train_spider.json:1493",
+    "train_spider.json:4506",
+    "train_spider.json:1280",
+    "train_spider.json:3924",
+    "train_spider.json:3858",
+    "train_spider.json:2143",
+    "train_spider.json:2651",
+    "train_spider.json:5253",
+    "train_spider.json:318",
+    "train_spider.json:5563",
+    "train_spider.json:4063",
+    "train_spider.json:5392",
+    "train_spider.json:1636"
+  ],
+  "recorded_at_utc": "2026-11-07T16:15:04.770576+00:00",
+  "remaining_cases_without_previous_base_predictions": 189,
+  "selection": "10 eligible IDs per database by ascending SHA-256 of UTF-8 42:<source_id>"
+}

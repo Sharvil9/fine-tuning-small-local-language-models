@@ -1,0 +1,258 @@
+{
+  "base_run": {
+    "cohort_sha256": "84ba4aabeb42157e7b51bf417f5e0e7bc28a308cc3695d5b02cbeef655bd6ff5",
+    "config_sha256": "d335a59ef6dc8e5125fa520288c5853bb26b74d9e8a7b98ea20aeed6cbac3388",
+    "path": "${PROJECT_ROOT}/runs/base-cohort-210-20261109",
+    "predictions_sha256": "42df528a2c15e8ebc0a6bc224868cf8a5ad4180f01f99ec9819f9beb8e644214",
+    "prompts_sha256": "eb74963d8a567978131292e0b558d5d3a7d526e1ad97ef8f9e155a3f4c63bbd7",
+    "score_sha256": "9904636c7ad9f08d81fdb260f57f9a59c186f9c77dfbfffb22e8098543194fe8",
+    "summary_sha256": "eddfb3c092a6c0b39553232bde7144a1f81c28683ad1480f87384a9479838a03"
+  },
+  "best_checkpoint": {
+    "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+    "adapter_sha256": "0d4a5a050bdc5177d3158a1ea6197a7e6cd9ce7ff5efa417f1681d249b49bb93",
+    "checkpoint_manifest_sha256": "757eeff80f042bf14120f20e164813a1aebe23d2a57657ea15b04f602748505b",
+    "optimizer_sha256": "af43a26ba664cbc5496e699e2c70d00659c490a1449ccec3ac5ec31da8a751ab",
+    "relative_path": "checkpoints/step-01100",
+    "step": 1100,
+    "validation_loss": 0.3165557464652827
+  },
+  "checkpoints": [
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "0020dea6cca47514e62d8efdea4c4b43d779e217e7925fdd888c419a49fb7ed8",
+      "checkpoint_manifest_sha256": "53747039695ca45daf08c51fb0c09d76a3a1f708651a57f712c2b097681df87b",
+      "optimizer_sha256": "090edae741ca7b208526c0e004c0a75ef12768468dbbb123133aa8ce5227420f",
+      "relative_path": "checkpoints/step-00100",
+      "step": 100,
+      "validation_loss": 0.3620093799133649
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "e75022a6f81eb39b9f0859390f240920d346a6b80e3d0836114a641cfdfc0972",
+      "checkpoint_manifest_sha256": "8b77acff7e0b0e8ce1f053b074503e54f6e3864e447139cd00e11e3bd0d9ed7d",
+      "optimizer_sha256": "567abd0279703b1153549c6f3ac0a77b0e8d145cac5b6bcaa9aa778c16070d4c",
+      "relative_path": "checkpoints/step-00200",
+      "step": 200,
+      "validation_loss": 0.357429579070633
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "3235c823377ecc4c6cb5753dc119c215db21dba83f9d32d2caeafb3cc012d1ad",
+      "checkpoint_manifest_sha256": "fc386858441384423e981289fe42b49c5484a94e9e3e2ff7ef835528dc24d19f",
+      "optimizer_sha256": "c84a290efbcdd9889fba0f126a1bf57b1eb5a7f1d13062911298fa598f4bed57",
+      "relative_path": "checkpoints/step-00300",
+      "step": 300,
+      "validation_loss": 0.34184788069095934
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "399a14cedee32809f29df06770af7b98cc790ab799b433b7a8ebdb9c082a5e6d",
+      "checkpoint_manifest_sha256": "29c8a91a63df0a0ba27d884fc9409a2972f4dddbb96f673b59a84f7f21d915b2",
+      "optimizer_sha256": "c3052f19fdf764b76d629d82cbd3fa1e4a7213be076eb913ef7d1b2aef6bb5e2",
+      "relative_path": "checkpoints/step-00400",
+      "step": 400,
+      "validation_loss": 0.3434748296995538
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "1b16fee14b2cdadf7e8874a60e8454c70773f21be35cee02e1c878a11326c3fe",
+      "checkpoint_manifest_sha256": "b7fe96daaecc464b8d903f64a4ca9e08f55dc1f0dceeb21bc885e63642cb10e3",
+      "optimizer_sha256": "04e936295f6b19442a0a31ed3fde6c262e6868f61a10cf87a4c3917267ee0a97",
+      "relative_path": "checkpoints/step-00500",
+      "step": 500,
+      "validation_loss": 0.3342507063339708
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "9524ac958fe3e2d7ec11698763022b64c4d847dc8c7a0f532df78543955a25a9",
+      "checkpoint_manifest_sha256": "869c9e15a2376f11162e5a7ca34e32ec41748ca1c1956a19d59702c6967bf218",
+      "optimizer_sha256": "d27021ad7384ddbffc12c94c3022ae352d0e11c8fb426af7a8b3d6096d60e100",
+      "relative_path": "checkpoints/step-00600",
+      "step": 600,
+      "validation_loss": 0.3316726445832359
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "b1e00ef578a6381ac2dabe1cfff8fdb5a1e6a31b260e1fa0eefc7754518669ac",
+      "checkpoint_manifest_sha256": "3d110306cce2f05c1e1101444bb5db36c00971808c36aee9bf684374d19d3955",
+      "optimizer_sha256": "950f5e114c4f6a42a5b18550d46fc6a84a56e26209ea213bef4840b63629ca3e",
+      "relative_path": "checkpoints/step-00700",
+      "step": 700,
+      "validation_loss": 0.32689236871070704
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "8f4d1df7faa91982fcff1f2d4f595acb7e2d5597d61ffe57624bc698e63ea572",
+      "checkpoint_manifest_sha256": "5cd94956433b45e00c03df640c296b89067b4671eaa792ff4d4da43999cce87f",
+      "optimizer_sha256": "47fa0237401fdf583758882775fe316ef448d27849386578a367e6ea33514ece",
+      "relative_path": "checkpoints/step-00800",
+      "step": 800,
+      "validation_loss": 0.3298580414996364
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "d52cf75994720c3edfc7a22ba10459e4d2afaf0d7352dcb8de1dd7f9080a4805",
+      "checkpoint_manifest_sha256": "8c1e9bfad0c76194e0a6030403132cb3091bb06f041db4c3cf28f58e86cf08c4",
+      "optimizer_sha256": "f7465238d417f2ced13fa95a932e7ab6d28c0fea13d2d502d41460ac2e75e824",
+      "relative_path": "checkpoints/step-00900",
+      "step": 900,
+      "validation_loss": 0.330353462073072
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "e2cd5c5e51e524fd8a4f95d52370bf549a05d246c7e379e0e34b614a7509b0e3",
+      "checkpoint_manifest_sha256": "c10fa2a0c8293867a1e0904c4e277172d367045dad4163c5e35b418736d5f3b0",
+      "optimizer_sha256": "028d4dc1b00d39e6c308694109feb67c84ac18c7b353f584ec700592f5b2c4ac",
+      "relative_path": "checkpoints/step-01000",
+      "step": 1000,
+      "validation_loss": 0.32995375394050647
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "0d4a5a050bdc5177d3158a1ea6197a7e6cd9ce7ff5efa417f1681d249b49bb93",
+      "checkpoint_manifest_sha256": "757eeff80f042bf14120f20e164813a1aebe23d2a57657ea15b04f602748505b",
+      "optimizer_sha256": "af43a26ba664cbc5496e699e2c70d00659c490a1449ccec3ac5ec31da8a751ab",
+      "relative_path": "checkpoints/step-01100",
+      "step": 1100,
+      "validation_loss": 0.3165557464652827
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "fc25b05aa0496dc15bba0681df60ad60a5da514ed31dbed2bfbe92b2acb83e65",
+      "checkpoint_manifest_sha256": "e9b22304575a80aca17ef9fb5de5fb841c0070de11b39e3397a4be6b3666083b",
+      "optimizer_sha256": "d699f4e6163a4d30124104bbf8c2bc667b5b8784f41507257c4021cc142e15ed",
+      "relative_path": "checkpoints/step-01200",
+      "step": 1200,
+      "validation_loss": 0.3247221272030613
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "05a8674180fe7baabce78a50b3a1a2c959bac36722f6dadbcfdc69d5b142f8e0",
+      "checkpoint_manifest_sha256": "0cce299b1983f4eae55ec42942b4da11d5788bb57976fe063992af35b996fe9d",
+      "optimizer_sha256": "6d650d362db632e0d19da35b9cf12d100881aa3b7d0164edb999837bae518496",
+      "relative_path": "checkpoints/step-01300",
+      "step": 1300,
+      "validation_loss": 0.3344134655887176
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "522cf78d2f497f8ba39b9bd4966ee6d9067f8fabd9caec199a8bd4f80ad1dcb2",
+      "checkpoint_manifest_sha256": "d54c2a57f2d6ccd64185d3792e5c99453da3c8fd46b1a6175790525dff93376b",
+      "optimizer_sha256": "56fe644adbbc2e477d4197c3dc99502809f924040acea754318683e730ec9bfc",
+      "relative_path": "checkpoints/step-01400",
+      "step": 1400,
+      "validation_loss": 0.3279624702166029
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "8f1eeb28cba64cb3c0d8cad351973b25c135e2d42412712ed48b9caa55505d9a",
+      "checkpoint_manifest_sha256": "f9bc249425ab52740ca1e0398df778b9db015140ef93e91e7773fd7a0447e716",
+      "optimizer_sha256": "e1663ae284cb9a301166665dceeaae448d91190ca729d8b00520da70c52d2d4d",
+      "relative_path": "checkpoints/step-01500",
+      "step": 1500,
+      "validation_loss": 0.3334947351583478
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "10eac6664f45aa37929f9383cc5be17abffffef1d121f3b02ce504a221fda9b5",
+      "checkpoint_manifest_sha256": "b602267908732735f5e23019c315fa763d160355b9f1e91f698855b3b89ce96e",
+      "optimizer_sha256": "3d10f5aeea7ef86c38c538aec0564251a5aa8677ecf2db0c2dde0d9ce6c323d9",
+      "relative_path": "checkpoints/step-01600",
+      "step": 1600,
+      "validation_loss": 0.3252356581128039
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "3f2a3c75b0586a5a056c75b6cfb4d24153b8c3d0fb5bedf8ec4d9ba4c14f024d",
+      "checkpoint_manifest_sha256": "c34995e0e1d13614f9c076f19f25b4663dc11b6f9baf98bb0dabab2b44156d0e",
+      "optimizer_sha256": "1db06ed104b09baf8c69242c17a09200dea055425e44feafaf81852d69e7d9f0",
+      "relative_path": "checkpoints/step-01700",
+      "step": 1700,
+      "validation_loss": 0.3245468517233298
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "87b0955c15962760b132bcef13eb29841541c5504d90695b83454b0faa47548f",
+      "checkpoint_manifest_sha256": "006e967a0b4ff17665e63f16e8e4b1bd2f3fbef86885d07b4e2bcd2cddc6313b",
+      "optimizer_sha256": "ab09f0475cabd25f559e51b6362c733ff9de2aaf92a6c1db011c1f4f477d6f48",
+      "relative_path": "checkpoints/step-01800",
+      "step": 1800,
+      "validation_loss": 0.33696401323112535
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "5d3ef58870e7ddd7bcfdcc0b94337040b23dd7b662ca5d8765f0827d18c0043e",
+      "checkpoint_manifest_sha256": "9a34379a95688c7c7bf62f28814e59030d17fa616b1650823bc91244bbc6aa8e",
+      "optimizer_sha256": "df7ba3a03594cb506379b5c24b6687ae54fe453a19d139585873f75466459cb8",
+      "relative_path": "checkpoints/step-01900",
+      "step": 1900,
+      "validation_loss": 0.3358816682480832
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "72eb7bc15127bc22b2a568ae50fe5e9d70dac2c7c719824c8cdfab6ae0f61331",
+      "checkpoint_manifest_sha256": "4f90183ca415ae4dd096b26011c4dad11a3eec4e8ac7865bf66c88c268589a41",
+      "optimizer_sha256": "5b1c32c551c2400112fb2559f9daee6ffdd95336a33773fb70dceb428f568d3f",
+      "relative_path": "checkpoints/step-02000",
+      "step": 2000,
+      "validation_loss": 0.33177471262675307
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "0d160d538dfd9121e85338692c6d504045c1f9e94482a12fb834904b6d693fe9",
+      "checkpoint_manifest_sha256": "a9ef5e818f9fb64954e9139a3e9196268fb48a51ae93acce5bbc3342b274de9e",
+      "optimizer_sha256": "e65a5dd0a082794b0a556d0daf9ed973db1b146909adec619a44227dc7b28a86",
+      "relative_path": "checkpoints/step-02100",
+      "step": 2100,
+      "validation_loss": 0.3332577766784985
+    },
+    {
+      "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+      "adapter_sha256": "aff05f36e279c390b1a95f84314f7d7a8b10da8bb4e7d2bbb584b863e6d21526",
+      "checkpoint_manifest_sha256": "ad31ef29eb0d7c5d59a0f5309d299f80c7e566457f8028f5a4cac38d000de54f",
+      "optimizer_sha256": "6359a7452c1b1818736c3eee6fda74241b538d25af9f8f0a6cd421ae7254a562",
+      "relative_path": "checkpoints/step-02200",
+      "step": 2200,
+      "validation_loss": 0.34437538444455956
+    }
+  ],
+  "complete_one_pass": false,
+  "completed_updates": 2283,
+  "configuration_sha256": "fd426a1201e904e3bae052ed9e8919da2041813a951d277bf38bd987264bb988",
+  "consecutive_deterioration": 2,
+  "console_path": "${PROJECT_ROOT}/evidence/main-training-resume-console-20261110.log",
+  "console_sha256": "37af5ffa0c0bea5fe8da4c6a697699e3030a22b61e9e67dc9cd9743b7a35f25c",
+  "evaluation_status_note": "Evaluates selected saved adapter from interrupted training.",
+  "event_log_sha256": "49b34778b3ffc69364c8a098dcb7ec40a789a5f0cc989b7b8930685dd7e342a2",
+  "final_checkpoint": {
+    "adapter_config_sha256": "18724cfd83c78554cae932cdfb09fb7f286c0ff2d1780bb61b3259c97989e133",
+    "adapter_sha256": "aff05f36e279c390b1a95f84314f7d7a8b10da8bb4e7d2bbb584b863e6d21526",
+    "checkpoint_manifest_sha256": "ad31ef29eb0d7c5d59a0f5309d299f80c7e566457f8028f5a4cac38d000de54f",
+    "optimizer_sha256": "6359a7452c1b1818736c3eee6fda74241b538d25af9f8f0a6cd421ae7254a562",
+    "relative_path": "checkpoints/step-02200",
+    "step": 2200,
+    "validation_loss": 0.34437538444455956
+  },
+  "matched_frozen_order_prefix": true,
+  "original_result_sha256": "6f55d2375bf12c4525de8522818cb8a83db8ccc9bb7e2ab7494a9bfa779b1ff9",
+  "resume_state_verified": {
+    "adapter_tensors": 112,
+    "exact_tensor_equality": true,
+    "next_update": 1801,
+    "optimizer_step": 1800,
+    "optimizer_tensors": 226,
+    "saved_validation_loss": 0.33696401323112535,
+    "stage": "resume_state_verified",
+    "time": 1794282524.4035258,
+    "validation_loss": 0.33696401323112535
+  },
+  "status": "interrupted",
+  "stop_reason": "external_sigkill",
+  "termination_cause": "unknown; no configured watchdog stop trigger",
+  "training_run": "${PROJECT_ROOT}/runs/main-training-resume-20261110",
+  "unique_consumed_records": 2283,
+  "updates_after_last_durable_checkpoint": 83,
+  "watchdog_path": "${PROJECT_ROOT}/evidence/main-training-resume-watchdog-20261110.jsonl",
+  "watchdog_sha256": "58594aec91447bbbab195800d4cfcc62736a3852c14d96f690b063120415220b"
+}

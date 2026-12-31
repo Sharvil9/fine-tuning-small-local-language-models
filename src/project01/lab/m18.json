@@ -1,0 +1,644 @@
+{
+  "experiments": [
+    {
+      "case_count": 478,
+      "conditions": {
+        "M13 \u00b7 reference": {
+          "by_slot_count": {
+            "multi_slot": {
+              "case_count": 88,
+              "joint_exact": 0.4431818181818182,
+              "joint_exact_count": 39
+            },
+            "no_slot": {
+              "case_count": 154,
+              "joint_exact": 0.6298701298701299,
+              "joint_exact_count": 97
+            },
+            "single_slot": {
+              "case_count": 236,
+              "joint_exact": 0.4067796610169492,
+              "joint_exact_count": 96
+            }
+          },
+          "metrics": {
+            "case_count": 478,
+            "correct_slots": 276,
+            "exact_slot_multiset_accuracy": 0.5815899581589958,
+            "extra_slots": 190,
+            "finish_reason_counts": {
+              "stop": 478
+            },
+            "hallucinated_slots": 13,
+            "intent_accuracy": 0.805439330543933,
+            "intent_correct_count": 385,
+            "intent_macro_f1": 0.7795580534035391,
+            "invalid_intent_labels": 0,
+            "invalid_slot_labels": 2,
+            "joint_exact": 0.48535564853556484,
+            "joint_exact_count": 232,
+            "json_valid_rate": 1.0,
+            "macro_f1_reference_present_intents": 53,
+            "missing_slots": 165,
+            "nonempty_reference_count": 324,
+            "nonempty_reference_joint_accuracy": 0.4166666666666667,
+            "nonempty_reference_joint_correct": 135,
+            "rows_treated": 0,
+            "schema_valid_rate": 0.997907949790795,
+            "slot_f1": 0.6085997794928335,
+            "slot_precision": 0.592274678111588,
+            "slot_recall": 0.6258503401360545,
+            "valid_rate": 0.9686192468619247
+          }
+        },
+        "M13 \u00b7 selected fallback (0 new updates)": {
+          "by_slot_count": {
+            "multi_slot": {
+              "case_count": 88,
+              "joint_exact": 0.4431818181818182,
+              "joint_exact_count": 39
+            },
+            "no_slot": {
+              "case_count": 154,
+              "joint_exact": 0.6298701298701299,
+              "joint_exact_count": 97
+            },
+            "single_slot": {
+              "case_count": 236,
+              "joint_exact": 0.4067796610169492,
+              "joint_exact_count": 96
+            }
+          },
+          "metrics": {
+            "case_count": 478,
+            "correct_slots": 276,
+            "exact_slot_multiset_accuracy": 0.5815899581589958,
+            "extra_slots": 190,
+            "finish_reason_counts": {
+              "stop": 478
+            },
+            "hallucinated_slots": 13,
+            "intent_accuracy": 0.805439330543933,
+            "intent_correct_count": 385,
+            "intent_macro_f1": 0.7795580534035391,
+            "invalid_intent_labels": 0,
+            "invalid_slot_labels": 2,
+            "joint_exact": 0.48535564853556484,
+            "joint_exact_count": 232,
+            "json_valid_rate": 1.0,
+            "macro_f1_reference_present_intents": 53,
+            "missing_slots": 165,
+            "nonempty_reference_count": 324,
+            "nonempty_reference_joint_accuracy": 0.4166666666666667,
+            "nonempty_reference_joint_correct": 135,
+            "rows_treated": 0,
+            "schema_valid_rate": 0.997907949790795,
+            "slot_f1": 0.6085997794928335,
+            "slot_precision": 0.592274678111588,
+            "slot_recall": 0.6258503401360545,
+            "valid_rate": 0.9686192468619247
+          }
+        }
+      },
+      "cost": {
+        "M13 \u00b7 reference": {
+          "mean_generation_seconds": 0.9762907184456205,
+          "mean_output_tokens": 21.569037656903767,
+          "mean_prompt_tokens": 592.2029288702929,
+          "median_generation_seconds": 0.9607785625012184,
+          "p95_generation_seconds": 1.3663075437008956,
+          "peak_mlx_bytes": 3580468476,
+          "watchdog": {
+            "calendar_elapsed_seconds": 472.93358993530273,
+            "elapsed_seconds": 472.93437512499804,
+            "error": null,
+            "exit_code": 0,
+            "peak_process_tree_rss_bytes": 3104571392,
+            "rss_note": "RSS is approximate and excludes some MLX/GPU allocations",
+            "stop_reason": null
+          }
+        },
+        "M13 \u00b7 selected fallback (0 new updates)": {
+          "mean_generation_seconds": 0.9835836880501877,
+          "mean_output_tokens": 21.569037656903767,
+          "mean_prompt_tokens": 592.2029288702929,
+          "median_generation_seconds": 0.9618741040012537,
+          "p95_generation_seconds": 1.3760556776496742,
+          "peak_mlx_bytes": 3580468476,
+          "watchdog": {
+            "calendar_elapsed_seconds": 475.8623220920563,
+            "elapsed_seconds": 475.8624953340004,
+            "error": null,
+            "exit_code": 0,
+            "peak_process_tree_rss_bytes": 3105816576,
+            "rss_note": "RSS is approximate and excludes some MLX/GPU allocations",
+            "stop_reason": null
+          }
+        }
+      },
+      "decision": "Training interrupted at 600 updates; last durable state 400. No new eligible checkpoint. M13 fallback retained; trained-model improvement is unverified. Do not promote.",
+      "diagnostic_conditions": {
+        "M13 \u00b7 reference": {
+          "by_slot_count": {
+            "multi_slot": {
+              "case_count": 88,
+              "joint_exact": 0.4431818181818182,
+              "joint_exact_count": 39
+            },
+            "no_slot": {
+              "case_count": 154,
+              "joint_exact": 0.6298701298701299,
+              "joint_exact_count": 97
+            },
+            "single_slot": {
+              "case_count": 236,
+              "joint_exact": 0.4067796610169492,
+              "joint_exact_count": 96
+            }
+          },
+          "metrics": {
+            "case_count": 478,
+            "correct_slots": 276,
+            "exact_slot_multiset_accuracy": 0.5815899581589958,
+            "extra_slots": 190,
+            "finish_reason_counts": {
+              "stop": 478
+            },
+            "hallucinated_slots": 13,
+            "intent_accuracy": 0.805439330543933,
+            "intent_correct_count": 385,
+            "intent_macro_f1": 0.7795580534035391,
+            "invalid_intent_labels": 0,
+            "invalid_slot_labels": 2,
+            "joint_exact": 0.48535564853556484,
+            "joint_exact_count": 232,
+            "json_valid_rate": 1.0,
+            "macro_f1_reference_present_intents": 53,
+            "missing_slots": 165,
+            "nonempty_reference_count": 324,
+            "nonempty_reference_joint_accuracy": 0.4166666666666667,
+            "nonempty_reference_joint_correct": 135,
+            "rows_treated": 0,
+            "schema_valid_rate": 0.997907949790795,
+            "slot_f1": 0.6085997794928335,
+            "slot_precision": 0.592274678111588,
+            "slot_recall": 0.6258503401360545,
+            "valid_rate": 0.9686192468619247
+          }
+        },
+        "M13 \u00b7 selected fallback (0 new updates)": {
+          "by_slot_count": {
+            "multi_slot": {
+              "case_count": 88,
+              "joint_exact": 0.4431818181818182,
+              "joint_exact_count": 39
+            },
+            "no_slot": {
+              "case_count": 154,
+              "joint_exact": 0.6298701298701299,
+              "joint_exact_count": 97
+            },
+            "single_slot": {
+              "case_count": 236,
+              "joint_exact": 0.4067796610169492,
+              "joint_exact_count": 96
+            }
+          },
+          "metrics": {
+            "case_count": 478,
+            "correct_slots": 276,
+            "exact_slot_multiset_accuracy": 0.5815899581589958,
+            "extra_slots": 190,
+            "finish_reason_counts": {
+              "stop": 478
+            },
+            "hallucinated_slots": 13,
+            "intent_accuracy": 0.805439330543933,
+            "intent_correct_count": 385,
+            "intent_macro_f1": 0.7795580534035391,
+            "invalid_intent_labels": 0,
+            "invalid_slot_labels": 2,
+            "joint_exact": 0.48535564853556484,
+            "joint_exact_count": 232,
+            "json_valid_rate": 1.0,
+            "macro_f1_reference_present_intents": 53,
+            "missing_slots": 165,
+            "nonempty_reference_count": 324,
+            "nonempty_reference_joint_accuracy": 0.4166666666666667,
+            "nonempty_reference_joint_correct": 135,
+            "rows_treated": 0,
+            "schema_valid_rate": 0.997907949790795,
+            "slot_f1": 0.6085997794928335,
+            "slot_precision": 0.592274678111588,
+            "slot_recall": 0.6258503401360545,
+            "valid_rate": 0.9686192468619247
+          }
+        }
+      },
+      "example_selection": "First case per available paired outcome in frozen order; both conditions are the same M13 adapter.",
+      "examples": [
+        {
+          "adapted_raw": "{\"intent\":\"play_audiobook\",\"slots\":[{\"name\":\"media_type\",\"value\":\"poem\"}]}",
+          "base_raw": "{\"intent\":\"play_audiobook\",\"slots\":[{\"name\":\"media_type\",\"value\":\"poem\"}]}",
+          "kind": "Both differ",
+          "left_label": "Recorded M13 reference",
+          "reference": {
+            "intent": "general_quirky",
+            "slots": []
+          },
+          "right_label": "Recorded unchanged M13 fallback",
+          "source_id": "massive:en-US:13481",
+          "text": "read a poem for me"
+        },
+        {
+          "adapted_raw": "{\"intent\":\"audio_volume_mute\",\"slots\":[]}",
+          "base_raw": "{\"intent\":\"audio_volume_mute\",\"slots\":[]}",
+          "kind": "Both match",
+          "left_label": "Recorded M13 reference",
+          "reference": {
+            "intent": "audio_volume_mute",
+            "slots": []
+          },
+          "right_label": "Recorded unchanged M13 fallback",
+          "source_id": "massive:en-US:2623",
+          "text": "no speaking please"
+        }
+      ],
+      "experimental_adapter": {
+        "adapter_path": "${PROJECT_ROOT}/runs/massive-nlu-m18-20261229/training/checkpoints/step-00400",
+        "adapter_sha256": "0645e72b9a1d5b72bd9f70237764b332091defef7636d0ee2afea5414191f024",
+        "generation_performed": false,
+        "selected": false,
+        "status": "All 112 saved tensors reload in a fresh process. No new generation or held-out quality measurement was performed for this ineligible adapter. The live default remains M13.",
+        "title": "Changed step-400 artifact \u00b7 rejected / not promoted",
+        "verified_tensors": 112
+      },
+      "extra_metrics": [
+        [
+          "Intent macro-F1",
+          "intent_macro_f1"
+        ],
+        [
+          "Slot precision",
+          "slot_precision"
+        ],
+        [
+          "Slot recall",
+          "slot_recall"
+        ],
+        [
+          "Exact slot multiset",
+          "exact_slot_multiset_accuracy"
+        ],
+        [
+          "Slot-bearing joint",
+          "nonempty_reference_joint_accuracy"
+        ]
+      ],
+      "id": "m18",
+      "limitations": [
+        "The changed trained adapter was not independently evaluated: neither saved new checkpoint passed selection guards.",
+        "600 unique updates consumed (25% of 2400); only 400 durable. The following 200 cannot be replayed. No training resume or replacement ran.",
+        "Resource watchdog stop was reproduced from warning pressure and swap growth. Underlying global-pressure cause and clock gaps remain unknown.",
+        "Both comparison conditions are unchanged M13. Their difference is not a measure of the effect of additional training.",
+        "160 selection cases include only 40 no-slot cases. Selection results are not independent generalization evidence.",
+        "478 comparison cases retain every failure; strict and symmetric single-fence scoring are separate. Ten-thousand paired draws within reference-intent strata, seed42.",
+        "The original prompt, decoder, evaluator, M13 release, M14 and M17 evidence remain preserved. No official-test measurements.",
+        "MASSIVE 1.1: Amazon Science, CC BY 4.0. Source annotations remain unchanged."
+      ],
+      "normalized": false,
+      "paired": {
+        "diagnostic": {
+          "adapted_correct": 232,
+          "base_correct": 232,
+          "bootstrap": {
+            "intent_strata": 53,
+            "method": "paired case resampling within gold-intent strata; inclusive percentile",
+            "samples": 10000,
+            "seed": 42
+          },
+          "both_correct": 232,
+          "both_incorrect": 246,
+          "case_count": 478,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "delta_pp": 0.0,
+          "improved": 0,
+          "label": "Supplemental symmetric single-fence",
+          "multi_slot": {
+            "adapted_correct": 39,
+            "base_correct": 39,
+            "bootstrap": {
+              "intent_strata": 27,
+              "method": "paired case resampling within gold-intent strata; inclusive percentile",
+              "samples": 10000,
+              "seed": 42
+            },
+            "both_correct": 39,
+            "both_incorrect": 49,
+            "case_count": 88,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "delta_pp": 0.0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "no_slot": {
+            "adapted_correct": 97,
+            "base_correct": 97,
+            "bootstrap": {
+              "intent_strata": 39,
+              "method": "paired case resampling within gold-intent strata; inclusive percentile",
+              "samples": 10000,
+              "seed": 42
+            },
+            "both_correct": 97,
+            "both_incorrect": 57,
+            "case_count": 154,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "delta_pp": 0.0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "nonempty": {
+            "adapted_correct": 135,
+            "base_correct": 135,
+            "bootstrap": {
+              "intent_strata": 47,
+              "method": "paired case resampling within gold-intent strata; inclusive percentile",
+              "samples": 10000,
+              "seed": 42
+            },
+            "both_correct": 135,
+            "both_incorrect": 189,
+            "case_count": 324,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "delta_pp": 0.0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "regressed": 0,
+          "repeated": {
+            "adapted_correct": 4,
+            "base_correct": 4,
+            "bootstrap": {
+              "intent_strata": 7,
+              "method": "paired case resampling within gold-intent strata; inclusive percentile",
+              "samples": 10000,
+              "seed": 42
+            },
+            "both_correct": 4,
+            "both_incorrect": 7,
+            "case_count": 11,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "delta_pp": 0.0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "single_slot": {
+            "adapted_correct": 96,
+            "base_correct": 96,
+            "bootstrap": {
+              "intent_strata": 45,
+              "method": "paired case resampling within gold-intent strata; inclusive percentile",
+              "samples": 10000,
+              "seed": 42
+            },
+            "both_correct": 96,
+            "both_incorrect": 140,
+            "case_count": 236,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "delta_pp": 0.0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "temporal": {
+            "adapted_correct": 46,
+            "base_correct": 46,
+            "bootstrap": {
+              "intent_strata": 22,
+              "method": "paired case resampling within gold-intent strata; inclusive percentile",
+              "samples": 10000,
+              "seed": 42
+            },
+            "both_correct": 46,
+            "both_incorrect": 64,
+            "case_count": 110,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "delta_pp": 0.0,
+            "improved": 0,
+            "regressed": 0
+          }
+        },
+        "strict": {
+          "adapted_correct": 232,
+          "base_correct": 232,
+          "bootstrap": {
+            "intent_strata": 53,
+            "method": "paired case resampling within gold-intent strata; inclusive percentile",
+            "samples": 10000,
+            "seed": 42
+          },
+          "both_correct": 232,
+          "both_incorrect": 246,
+          "case_count": 478,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "delta_pp": 0.0,
+          "improved": 0,
+          "label": "PRIMARY selected M13 fallback versus reference \u00b7 strict",
+          "multi_slot": {
+            "adapted_correct": 39,
+            "base_correct": 39,
+            "bootstrap": {
+              "intent_strata": 27,
+              "method": "paired case resampling within gold-intent strata; inclusive percentile",
+              "samples": 10000,
+              "seed": 42
+            },
+            "both_correct": 39,
+            "both_incorrect": 49,
+            "case_count": 88,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "delta_pp": 0.0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "no_slot": {
+            "adapted_correct": 97,
+            "base_correct": 97,
+            "bootstrap": {
+              "intent_strata": 39,
+              "method": "paired case resampling within gold-intent strata; inclusive percentile",
+              "samples": 10000,
+              "seed": 42
+            },
+            "both_correct": 97,
+            "both_incorrect": 57,
+            "case_count": 154,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "delta_pp": 0.0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "nonempty": {
+            "adapted_correct": 135,
+            "base_correct": 135,
+            "bootstrap": {
+              "intent_strata": 47,
+              "method": "paired case resampling within gold-intent strata; inclusive percentile",
+              "samples": 10000,
+              "seed": 42
+            },
+            "both_correct": 135,
+            "both_incorrect": 189,
+            "case_count": 324,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "delta_pp": 0.0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "regressed": 0,
+          "repeated": {
+            "adapted_correct": 4,
+            "base_correct": 4,
+            "bootstrap": {
+              "intent_strata": 7,
+              "method": "paired case resampling within gold-intent strata; inclusive percentile",
+              "samples": 10000,
+              "seed": 42
+            },
+            "both_correct": 4,
+            "both_incorrect": 7,
+            "case_count": 11,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "delta_pp": 0.0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "single_slot": {
+            "adapted_correct": 96,
+            "base_correct": 96,
+            "bootstrap": {
+              "intent_strata": 45,
+              "method": "paired case resampling within gold-intent strata; inclusive percentile",
+              "samples": 10000,
+              "seed": 42
+            },
+            "both_correct": 96,
+            "both_incorrect": 140,
+            "case_count": 236,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "delta_pp": 0.0,
+            "improved": 0,
+            "regressed": 0
+          },
+          "temporal": {
+            "adapted_correct": 46,
+            "base_correct": 46,
+            "bootstrap": {
+              "intent_strata": 22,
+              "method": "paired case resampling within gold-intent strata; inclusive percentile",
+              "samples": 10000,
+              "seed": 42
+            },
+            "both_correct": 46,
+            "both_incorrect": 64,
+            "case_count": 110,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "delta_pp": 0.0,
+            "improved": 0,
+            "regressed": 0
+          }
+        }
+      },
+      "recorded": true,
+      "registered": "2026-12-30",
+      "selection_history": {
+        "case_count": 160,
+        "checkpoints": {
+          "Step 0": {
+            "joint_correct": 74,
+            "no_slot_correct": 25,
+            "nonempty_correct": 49,
+            "status": "Fallback retained",
+            "validation_loss": 0.14544465560519568,
+            "validator_correct": 158
+          },
+          "Step 200": {
+            "joint_correct": 68,
+            "no_slot_correct": 9,
+            "nonempty_correct": 59,
+            "status": "Ineligible: no-slot guardrail / validator",
+            "validation_loss": 0.14401545829507484,
+            "validator_correct": 155
+          },
+          "Step 400": {
+            "joint_correct": 79,
+            "no_slot_correct": 21,
+            "nonempty_correct": 58,
+            "status": "Ineligible: no-slot guardrail",
+            "validation_loss": 0.12290271009046684,
+            "validator_correct": 157
+          }
+        },
+        "no_slot_count": 40,
+        "nonempty_count": 120
+      },
+      "sources_sha256": {
+        "runs/massive-nlu-m18-20261229/candidate/predictions.jsonl": "e6608ad5b76d5fac4b39c4865790b6f214cb0913e30969002fbf4ab066f77a9c",
+        "runs/massive-nlu-m18-20261229/frozen/manifest.json": "af72aa0a3a380c4d67ca0334c76a9c5a9e169d7c026944b55560eef5800d4df2",
+        "runs/massive-nlu-m18-20261229/paired-result.json": "fed9e6c20c6ef18d92aaca58e28ec8818c4cda5aa12d7b9c9327ccd0b192ded2",
+        "runs/massive-nlu-m18-20261229/plan.json": "19bae630aa4bfade241544753ee451c2f349a43e7d01e8ab8aa8e6b41bfcc398",
+        "runs/massive-nlu-m18-20261229/post-interruption-base-integrity.json": "aa7586f092fb14519c9f11910a6ee3a77d0ca330611d10dcdf79e637d31a5a5a",
+        "runs/massive-nlu-m18-20261229/recovery-assessment.json": "fc398f35498040b6d2ee4e946d52c42f12cef8e34758386514d361a1681f56cf",
+        "runs/massive-nlu-m18-20261229/reference/predictions.jsonl": "ae414542409c6ac6d2375c46374f886c82d1d46e736d3f2290f3180986b17b59",
+        "runs/massive-nlu-m18-20261229/selected-checkpoint.json": "2b3d1dcbb135d8644bce78afa410bd91638d180e399f2f1a83af646ac5271b2e",
+        "runs/massive-nlu-m18-20261229/selection-verification.json": "3dcf89213fcd1ed3e0b713b318b34be58e198a3c56dc7e265389cf0e65fd4a3b",
+        "runs/massive-nlu-m18-20261229/step400-load-verification.json": "e624ca9e33be8ee8b54bdc63ec69c18e70bef34c78176c014826df49e3ba7725",
+        "runs/massive-nlu-m18-20261229/training/events.jsonl": "19c3a4dd83d28e0cfcf3dd7da139edc5b71906a57ee9a0240674b71f30b102c8",
+        "runs/massive-nlu-m18-20261229/training/result.json": "c87163fe17d6a779cfb221f3888e02fc826ee0e9167757659a7296af0666c0d3"
+      },
+      "title": "M18 \u00b7 Interrupted training / M13 fallback \u00b7 strict"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "expected_weights_sha256": "4992b5af91dcece8eb3911dd02c4196a7bb88c5379918f19a0b1e1be93f64ac6",
+  "files": {
+    ".gitattributes": {
+      "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+      "size": 1570
+    },
+    "README.md": {
+      "sha256": "4da5f99f92dd6511619d66f799da3f438809ad13b0a8e286e0f1356962872d50",
+      "size": 1230
+    },
+    "added_tokens.json": {
+      "sha256": "50b2f405ba56a26d4913fd772089992252d7f942123cc0a034d96424221ba946",
+      "size": 35
+    },
+    "config.json": {
+      "sha256": "1ec76c3aa6640ad351da97962d9d02672490ad5363aad5b791517d0e605e0058",
+      "size": 928
+    },
+    "model.safetensors": {
+      "sha256": "4992b5af91dcece8eb3911dd02c4196a7bb88c5379918f19a0b1e1be93f64ac6",
+      "size": 2560876251
+    },
+    "model.safetensors.index.json": {
+      "sha256": "d4d8fb0c387778633df070716187884efce2ace932802e88005d11ad5d3f554a",
+      "size": 79914
+    },
+    "special_tokens_map.json": {
+      "sha256": "2f7b0adf4fb469770bb1490e3e35df87b1dc578246c5e7e6fc76ecf33213a397",
+      "size": 662
+    },
+    "tokenizer.json": {
+      "sha256": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795",
+      "size": 33384568
+    },
+    "tokenizer.model": {
+      "sha256": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c",
+      "size": 4689074
+    },
+    "tokenizer_config.json": {
+      "sha256": "bfe25c2735e395407beb78456ea9a6984a1f00d8c16fa04a8b75f2a614cf53e1",
+      "size": 1156999
+    }
+  },
+  "hub_verification": "passed",
+  "model_dir": "models/gemma-3-text-4b-it-4bit",
+  "recorded_at_utc": "2026-11-06T05:03:21.201222+00:00",
+  "repo": "mlx-community/gemma-3-text-4b-it-4bit",
+  "revision": "4f665a4c50ecfe4ecdc34056ab52fe3e3c4abf9e",
+  "verification_command": [
+    "hf",
+    "cache",
+    "verify",
+    "mlx-community/gemma-3-text-4b-it-4bit",
+    "--revision",
+    "4f665a4c50ecfe4ecdc34056ab52fe3e3c4abf9e",
+    "--local-dir",
+    "${PROJECT_ROOT}/models/gemma-3-text-4b-it-4bit",
+    "--fail-on-missing-files",
+    "--format",
+    "json"
+  ],
+  "verification_exit_code": 0,
+  "verification_stderr": "Warning: 25 local file(s) do not exist on the remote repo. Use --fail-on-extra-files for details.\n",
+  "verification_stdout": "{\"repo_id\": \"mlx-community/gemma-3-text-4b-it-4bit\", \"repo_type\": \"model\", \"checked\": 10, \"path\": \"${PROJECT_ROOT}/models/gemma-3-text-4b-it-4bit\"}\n"
+}

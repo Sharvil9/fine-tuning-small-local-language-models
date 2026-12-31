@@ -1,0 +1,287 @@
+{
+  "experiments": [
+    {
+      "id": "m14",
+      "title": "M14 · English MASSIVE 1.1",
+      "recorded": true,
+      "completed": "2026-11-20",
+      "case_count": 2974,
+      "sources_sha256": {
+        "runs/massive-nlu-final-20261119/manifest.json": "7b11c19bbaf6a369f34740dd3a34243d25903db510bebfc38d2b59e8a0bae029",
+        "runs/massive-nlu-final-20261119/result.json": "88e0b4ef161cfe28acef734e600f48ae97687ea89113eb3af6bec9de5162b96a",
+        "runs/massive-nlu-final-20261119/base/predictions.jsonl": "20bf229c46566913018750990b6c46f093f390162b2ebac743ab51526b819cab",
+        "runs/massive-nlu-final-20261119/adapted/predictions.jsonl": "b13c0a1ccb3929205c8b7fd2cc1037d27132f67db21ce3d2b6d08713ce0056fc",
+        "runs/massive-nlu-final-20261119/frozen/cases.jsonl": "80ada7f17002c3d1c405c789b6d8feb2e3b9aebe27565372e40e8615e747e48e"
+      },
+      "scoring": {
+        "bootstrap": "10000 paired case resamples within gold-intent strata, seed 42",
+        "denominator": "all 2974 source IDs, including duplicates and failed predictions",
+        "intent_macro_f1": "macro over reference-present intents",
+        "leaderboard_equivalence": false,
+        "primary": "unchanged M12 strict JSON, valid labels and grounded exact slot multiset",
+        "secondary": "unchanged M12 single complete JSON/untagged fence diagnostic",
+        "slot_f1": "micro exact labeled verbatim occurrences with multiplicity"
+      },
+      "conditions": {
+        "Pretrained · strict": {
+          "metrics": {
+            "case_count": 2974,
+            "correct_slots": 12,
+            "extra_slots": 25,
+            "finish_reason_counts": {
+              "stop": 2974
+            },
+            "hallucinated_slots": 1,
+            "intent_accuracy": 0.004034969737726967,
+            "intent_correct_count": 12,
+            "intent_macro_f1": 0.00544202043060605,
+            "invalid_intent_labels": 0,
+            "invalid_slot_labels": 4,
+            "joint_exact": 0.0006724949562878278,
+            "joint_exact_count": 2,
+            "json_valid_rate": 0.008069939475453935,
+            "macro_f1_reference_present_intents": 59,
+            "missing_slots": 2803,
+            "rows_treated": 0,
+            "schema_valid_rate": 0.008069939475453935,
+            "slot_f1": 0.008415147265077139,
+            "slot_precision": 0.32432432432432434,
+            "slot_recall": 0.004262877442273535,
+            "valid_rate": 0.006388702084734364
+          },
+          "by_slot_count": {
+            "multi_slot": {
+              "case_count": 649,
+              "joint_exact": 0.0030816640986132513,
+              "joint_exact_count": 2
+            },
+            "no_slot": {
+              "case_count": 994,
+              "joint_exact": 0.0,
+              "joint_exact_count": 0
+            },
+            "single_slot": {
+              "case_count": 1331,
+              "joint_exact": 0.0,
+              "joint_exact_count": 0
+            }
+          }
+        },
+        "Pretrained · single-fence": {
+          "metrics": {
+            "case_count": 2974,
+            "correct_slots": 883,
+            "extra_slots": 3197,
+            "finish_reason_counts": {
+              "stop": 2974
+            },
+            "hallucinated_slots": 139,
+            "intent_accuracy": 0.6123066577000672,
+            "intent_correct_count": 1821,
+            "intent_macro_f1": 0.6251132283106879,
+            "invalid_intent_labels": 24,
+            "invalid_slot_labels": 866,
+            "joint_exact": 0.09515803631472763,
+            "joint_exact_count": 283,
+            "json_valid_rate": 0.9936112979152656,
+            "macro_f1_reference_present_intents": 59,
+            "missing_slots": 1932,
+            "rows_treated": 2950,
+            "schema_valid_rate": 0.9932750504371217,
+            "slot_f1": 0.2561276287164612,
+            "slot_precision": 0.216421568627451,
+            "slot_recall": 0.31367673179396094,
+            "valid_rate": 0.6943510423671823
+          },
+          "by_slot_count": {
+            "multi_slot": {
+              "case_count": 649,
+              "joint_exact": 0.0724191063174114,
+              "joint_exact_count": 47
+            },
+            "no_slot": {
+              "case_count": 994,
+              "joint_exact": 0.007042253521126761,
+              "joint_exact_count": 7
+            },
+            "single_slot": {
+              "case_count": 1331,
+              "joint_exact": 0.1720510894064613,
+              "joint_exact_count": 229
+            }
+          }
+        },
+        "M13 · strict": {
+          "metrics": {
+            "case_count": 2974,
+            "correct_slots": 1730,
+            "extra_slots": 1098,
+            "finish_reason_counts": {
+              "stop": 2974
+            },
+            "hallucinated_slots": 49,
+            "intent_accuracy": 0.7905178211163416,
+            "intent_correct_count": 2351,
+            "intent_macro_f1": 0.7577353249442746,
+            "invalid_intent_labels": 4,
+            "invalid_slot_labels": 15,
+            "joint_exact": 0.47982515131136516,
+            "joint_exact_count": 1427,
+            "json_valid_rate": 1.0,
+            "macro_f1_reference_present_intents": 59,
+            "missing_slots": 1085,
+            "rows_treated": 0,
+            "schema_valid_rate": 1.0,
+            "slot_f1": 0.6131490342016658,
+            "slot_precision": 0.6117397454031117,
+            "slot_recall": 0.6145648312611013,
+            "valid_rate": 0.9784801613987895
+          },
+          "by_slot_count": {
+            "multi_slot": {
+              "case_count": 649,
+              "joint_exact": 0.34514637904468415,
+              "joint_exact_count": 224
+            },
+            "no_slot": {
+              "case_count": 994,
+              "joint_exact": 0.6297786720321932,
+              "joint_exact_count": 626
+            },
+            "single_slot": {
+              "case_count": 1331,
+              "joint_exact": 0.43350864012021034,
+              "joint_exact_count": 577
+            }
+          }
+        }
+      },
+      "paired": {
+        "strict": {
+          "adapted_correct": 1427,
+          "base_correct": 2,
+          "bootstrap": {
+            "intent_strata": 59,
+            "method": "paired case resampling within gold-intent strata; inclusive percentile",
+            "samples": 10000,
+            "seed": 42
+          },
+          "both_correct": 1,
+          "both_incorrect": 1546,
+          "case_count": 2974,
+          "ci95_pp": [
+            46.20040349697378,
+            49.5965030262273
+          ],
+          "delta_pp": 47.91526563550774,
+          "improved": 1426,
+          "regressed": 1
+        },
+        "single_fence": {
+          "adapted_correct": 1427,
+          "base_correct": 283,
+          "bootstrap": {
+            "intent_strata": 59,
+            "method": "paired case resampling within gold-intent strata; inclusive percentile",
+            "samples": 10000,
+            "seed": 42
+          },
+          "both_correct": 212,
+          "both_incorrect": 1476,
+          "case_count": 2974,
+          "ci95_pp": [
+            36.61735036987223,
+            40.215198386012105
+          ],
+          "delta_pp": 38.46671149966375,
+          "improved": 1215,
+          "regressed": 71
+        }
+      },
+      "examples": [
+        {
+          "source_id": "massive:en-US:0",
+          "kind": "Correction",
+          "text": "wake me up at five am this week",
+          "reference": {
+            "intent": "alarm_set",
+            "slots": [
+              {
+                "name": "time",
+                "value": "five am"
+              },
+              {
+                "name": "date",
+                "value": "this week"
+              }
+            ]
+          },
+          "base_raw": "```json\n{\"intent\":\"alarm_set\",\"slots\":[{\"name\":\"time\",\"value\":\"five am this week\"}]}\n```",
+          "adapted_raw": "{\"intent\":\"alarm_set\",\"slots\":[{\"name\":\"time\",\"value\":\"five am\"},{\"name\":\"date\",\"value\":\"this week\"}]}",
+          "base_matches": false,
+          "adapted_matches": true
+        },
+        {
+          "source_id": "massive:en-US:8",
+          "kind": "Both differ",
+          "text": "pink is all we need",
+          "reference": {
+            "intent": "iot_hue_lightchange",
+            "slots": [
+              {
+                "name": "color_type",
+                "value": "pink"
+              }
+            ]
+          },
+          "base_raw": "```json\n{\"intent\":\"general_quirky\",\"slots\":[{\"name\":\"text\",\"value\":\"pink is all we need\"}]}\n```",
+          "adapted_raw": "{\"intent\":\"general_quirky\",\"slots\":[]}",
+          "base_matches": false,
+          "adapted_matches": false
+        },
+        {
+          "source_id": "massive:en-US:46",
+          "kind": "Regression",
+          "text": "what's up olly",
+          "reference": {
+            "intent": "general_greet",
+            "slots": []
+          },
+          "base_raw": "```json\n{\"intent\":\"general_greet\",\"slots\":[]}\n```",
+          "adapted_raw": "{\"intent\":\"general_quirky\",\"slots\":[]}",
+          "base_matches": true,
+          "adapted_matches": false
+        },
+        {
+          "source_id": "massive:en-US:86",
+          "kind": "Both match",
+          "text": "what date is it today",
+          "reference": {
+            "intent": "datetime_query",
+            "slots": [
+              {
+                "name": "date",
+                "value": "today"
+              }
+            ]
+          },
+          "base_raw": "```json\n{\"intent\":\"datetime_query\",\"slots\":[{\"name\":\"date\",\"value\":\"today\"}]}\n```",
+          "adapted_raw": "{\"intent\":\"datetime_query\",\"slots\":[{\"name\":\"date\",\"value\":\"today\"}]}",
+          "base_matches": true,
+          "adapted_matches": true
+        }
+      ],
+      "example_selection": "First case in original order per diagnostic paired outcome; illustrative.",
+      "limitations": [
+        "Recorded official-test results, not live inference. Final evaluation is closed.",
+        "3 test texts exactly overlap selected training history; 4 after punctuation normalization. All rows retained.",
+        "Invalid predictions remain in the 2,974-case denominator. No official leaderboard equivalence.",
+        "M13 stopped at 1,621 updates; selected saved adapter contains 1,440 additional updates after M12's 960.",
+        "MASSIVE lacks a dedicated timer intent and unsupported-input class. Valid JSON does not establish semantics.",
+        "Unparseable output predicts no slots; missing slots count, extra slots inside unparsed text remain unobservable.",
+        "Bootstrap: 10,000 paired case resamples within 59 reference-intent strata, seed 42; this corpus design only.",
+        "MASSIVE 1.1: Amazon Science, CC BY 4.0. Illustrative records retain source IDs and annotations."
+      ]
+    }
+  ]
+}

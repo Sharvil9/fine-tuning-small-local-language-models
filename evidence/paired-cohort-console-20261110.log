@@ -1,0 +1,67 @@
+{
+  "status": "passed",
+  "training_outcome": "interrupted",
+  "case_count": 210,
+  "base": {
+    "case_count": 210,
+    "normalized_parse_and_validator_pass": 209,
+    "completed_sql_executions": 185,
+    "correct": 120,
+    "execution_accuracy": 0.5714285714285714,
+    "empty_result_matches": 12,
+    "nonempty_result_matches": 108,
+    "raw_format_accepted": 1,
+    "failure_counts": {
+      "generation_truncated_or_unfinished": 0,
+      "invalid_sql": 1,
+      "execution_error": 23,
+      "result_truncated": 1,
+      "executed_result_mismatch": 65
+    }
+  },
+  "adapted": {
+    "case_count": 210,
+    "normalized_parse_and_validator_pass": 209,
+    "completed_sql_executions": 180,
+    "correct": 119,
+    "execution_accuracy": 0.5666666666666667,
+    "empty_result_matches": 12,
+    "nonempty_result_matches": 107,
+    "raw_format_accepted": 209,
+    "failure_counts": {
+      "generation_truncated_or_unfinished": 0,
+      "invalid_sql": 1,
+      "execution_error": 29,
+      "result_truncated": 0,
+      "executed_result_mismatch": 61
+    }
+  },
+  "delta_percentage_points": -0.47619047619047616,
+  "raw_output_changed_cases": 210,
+  "config_sha256": "bebe444ae5bf8ae7711b6e3fef35f182131da5595e352b466e6a748bcd5acac5",
+  "paired_score_sha256": "1a289e3c57d9afbd3021d0c1a7544bb5298c4eb25abc616765ce2e9ed58b72d7",
+  "predictions_sha256": "cd8af7d3f6c61ab40ff351ce5ecaa5baddd59641d340dbe76cbc8afbb030c863",
+  "generation_seconds": 654.6755410000001,
+  "peak_mlx_bytes": 3580967170,
+  "reload_probe": {
+    "status": "passed",
+    "pid": 2245,
+    "training_pid": 26778,
+    "fresh_process_relative_to_training": true,
+    "source_id": "train_spider.json:6783",
+    "adapter_sha256": "0d4a5a050bdc5177d3158a1ea6197a7e6cd9ce7ff5efa417f1681d249b49bb93",
+    "prompt_token_ids_sha256": "c64886fb97b98e0a7f72035016095630856889ea94aa6d5cfffc10c0c0a80ec6",
+    "adapter_parameter_tensors": 112,
+    "all_adapter_tensors_match": true,
+    "max_abs_logit_shift": 47.8125,
+    "mean_abs_logit_shift": 6.610044002532959,
+    "base_top_token": 2717,
+    "adapted_top_token": 12874,
+    "base_logits_sha256": "9b43eb5d9ef549b9063f0e7f4fe4385fce2e98c455103f3b737fbbc78999f2c7",
+    "adapted_logits_sha256": "4f079b43240bb34d061d420a59e6d38f10e9ee3ad59ce4686b2ff96ad7c5efaf",
+    "peak_mlx_bytes": 3372202746
+  },
+  "total_elapsed_seconds": 754.4602688330001,
+  "finished_utc": "2026-11-10T10:41:48.525113+00:00"
+}
+{"exit_code": 0, "stop_reason": null, "peak_process_tree_rss_bytes": 3782983680, "elapsed_seconds": 757.887124708, "rss_note": "RSS is approximate and is not total MLX or GPU allocation"}

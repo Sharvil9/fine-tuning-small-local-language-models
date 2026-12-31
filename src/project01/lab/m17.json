@@ -1,0 +1,753 @@
+{
+  "experiments": [
+    {
+      "id": "m17",
+      "title": "M17 · Adaptation versus prompting",
+      "registered": "2026-12-29",
+      "recorded": true,
+      "case_count": 400,
+      "normalized": true,
+      "decision": "Primary C versus B: +26.75 pp normalized joint gain; 5/5 preregistered criteria passed. Quality superiority established under this design.",
+      "conditions": {
+        "A · Base/original": {
+          "metrics": {
+            "case_count": 400,
+            "correct_slots": 128,
+            "exact_slot_multiset_accuracy": 0.17,
+            "extra_slots": 411,
+            "finish_reason_counts": {
+              "stop": 400
+            },
+            "hallucinated_slots": 20,
+            "intent_accuracy": 0.6425,
+            "intent_correct_count": 257,
+            "intent_macro_f1": 0.6475077199612601,
+            "invalid_intent_labels": 2,
+            "invalid_slot_labels": 111,
+            "joint_exact": 0.1425,
+            "joint_exact_count": 57,
+            "json_valid_rate": 0.995,
+            "macro_f1_reference_present_intents": 49,
+            "missing_slots": 280,
+            "nonempty_reference_count": 278,
+            "nonempty_reference_joint_accuracy": 0.2014388489208633,
+            "nonempty_reference_joint_correct": 56,
+            "rows_treated": 396,
+            "schema_valid_rate": 0.9925,
+            "slot_f1": 0.2703273495248152,
+            "slot_precision": 0.23747680890538034,
+            "slot_recall": 0.3137254901960784,
+            "valid_rate": 0.715
+          },
+          "by_slot_count": {
+            "multi_slot": {
+              "case_count": 93,
+              "joint_exact": 0.07526881720430108,
+              "joint_exact_count": 7
+            },
+            "no_slot": {
+              "case_count": 122,
+              "joint_exact": 0.00819672131147541,
+              "joint_exact_count": 1
+            },
+            "single_slot": {
+              "case_count": 185,
+              "joint_exact": 0.2648648648648649,
+              "joint_exact_count": 49
+            }
+          }
+        },
+        "B · Base/enhanced": {
+          "metrics": {
+            "case_count": 400,
+            "correct_slots": 133,
+            "exact_slot_multiset_accuracy": 0.2775,
+            "extra_slots": 270,
+            "finish_reason_counts": {
+              "stop": 400
+            },
+            "hallucinated_slots": 5,
+            "intent_accuracy": 0.705,
+            "intent_correct_count": 282,
+            "intent_macro_f1": 0.678779286048056,
+            "invalid_intent_labels": 12,
+            "invalid_slot_labels": 6,
+            "joint_exact": 0.225,
+            "joint_exact_count": 90,
+            "json_valid_rate": 1.0,
+            "macro_f1_reference_present_intents": 49,
+            "missing_slots": 275,
+            "nonempty_reference_count": 278,
+            "nonempty_reference_joint_accuracy": 0.18705035971223022,
+            "nonempty_reference_joint_correct": 52,
+            "rows_treated": 1,
+            "schema_valid_rate": 1.0,
+            "slot_f1": 0.3279901356350185,
+            "slot_precision": 0.33002481389578164,
+            "slot_recall": 0.32598039215686275,
+            "valid_rate": 0.9475
+          },
+          "by_slot_count": {
+            "multi_slot": {
+              "case_count": 93,
+              "joint_exact": 0.16129032258064516,
+              "joint_exact_count": 15
+            },
+            "no_slot": {
+              "case_count": 122,
+              "joint_exact": 0.3114754098360656,
+              "joint_exact_count": 38
+            },
+            "single_slot": {
+              "case_count": 185,
+              "joint_exact": 0.2,
+              "joint_exact_count": 37
+            }
+          }
+        },
+        "C · M13/original": {
+          "metrics": {
+            "case_count": 400,
+            "correct_slots": 262,
+            "exact_slot_multiset_accuracy": 0.565,
+            "extra_slots": 160,
+            "finish_reason_counts": {
+              "stop": 400
+            },
+            "hallucinated_slots": 6,
+            "intent_accuracy": 0.8225,
+            "intent_correct_count": 329,
+            "intent_macro_f1": 0.8227606864158594,
+            "invalid_intent_labels": 1,
+            "invalid_slot_labels": 0,
+            "joint_exact": 0.4925,
+            "joint_exact_count": 197,
+            "json_valid_rate": 1.0,
+            "macro_f1_reference_present_intents": 49,
+            "missing_slots": 146,
+            "nonempty_reference_count": 278,
+            "nonempty_reference_joint_accuracy": 0.44244604316546765,
+            "nonempty_reference_joint_correct": 123,
+            "rows_treated": 0,
+            "schema_valid_rate": 1.0,
+            "slot_f1": 0.6313253012048192,
+            "slot_precision": 0.6208530805687204,
+            "slot_recall": 0.6421568627450981,
+            "valid_rate": 0.9825
+          },
+          "by_slot_count": {
+            "multi_slot": {
+              "case_count": 93,
+              "joint_exact": 0.3548387096774194,
+              "joint_exact_count": 33
+            },
+            "no_slot": {
+              "case_count": 122,
+              "joint_exact": 0.6065573770491803,
+              "joint_exact_count": 74
+            },
+            "single_slot": {
+              "case_count": 185,
+              "joint_exact": 0.4864864864864865,
+              "joint_exact_count": 90
+            }
+          }
+        },
+        "D · M13/enhanced": {
+          "metrics": {
+            "case_count": 400,
+            "correct_slots": 138,
+            "exact_slot_multiset_accuracy": 0.455,
+            "extra_slots": 85,
+            "finish_reason_counts": {
+              "stop": 400
+            },
+            "hallucinated_slots": 0,
+            "intent_accuracy": 0.77,
+            "intent_correct_count": 308,
+            "intent_macro_f1": 0.7349871021293409,
+            "invalid_intent_labels": 6,
+            "invalid_slot_labels": 0,
+            "joint_exact": 0.3625,
+            "joint_exact_count": 145,
+            "json_valid_rate": 1.0,
+            "macro_f1_reference_present_intents": 49,
+            "missing_slots": 270,
+            "nonempty_reference_count": 278,
+            "nonempty_reference_joint_accuracy": 0.23381294964028776,
+            "nonempty_reference_joint_correct": 65,
+            "rows_treated": 0,
+            "schema_valid_rate": 1.0,
+            "slot_f1": 0.43740095087163233,
+            "slot_precision": 0.6188340807174888,
+            "slot_recall": 0.3382352941176471,
+            "valid_rate": 0.985
+          },
+          "by_slot_count": {
+            "multi_slot": {
+              "case_count": 93,
+              "joint_exact": 0.1935483870967742,
+              "joint_exact_count": 18
+            },
+            "no_slot": {
+              "case_count": 122,
+              "joint_exact": 0.6557377049180327,
+              "joint_exact_count": 80
+            },
+            "single_slot": {
+              "case_count": 185,
+              "joint_exact": 0.25405405405405407,
+              "joint_exact_count": 47
+            }
+          }
+        }
+      },
+      "strict_conditions": {
+        "A · Base/original": {
+          "metrics": {
+            "case_count": 400,
+            "correct_slots": 0,
+            "exact_slot_multiset_accuracy": 0.0,
+            "extra_slots": 6,
+            "finish_reason_counts": {
+              "stop": 400
+            },
+            "hallucinated_slots": 0,
+            "intent_accuracy": 0.0075,
+            "intent_correct_count": 3,
+            "intent_macro_f1": 0.009254641706306582,
+            "invalid_intent_labels": 0,
+            "invalid_slot_labels": 2,
+            "joint_exact": 0.0,
+            "joint_exact_count": 0,
+            "json_valid_rate": 0.01,
+            "macro_f1_reference_present_intents": 49,
+            "missing_slots": 408,
+            "nonempty_reference_count": 278,
+            "nonempty_reference_joint_accuracy": 0.0,
+            "nonempty_reference_joint_correct": 0,
+            "rows_treated": 0,
+            "schema_valid_rate": 0.01,
+            "slot_f1": 0.0,
+            "slot_precision": 0.0,
+            "slot_recall": 0.0,
+            "valid_rate": 0.005
+          },
+          "by_slot_count": {
+            "multi_slot": {
+              "case_count": 93,
+              "joint_exact": 0.0,
+              "joint_exact_count": 0
+            },
+            "no_slot": {
+              "case_count": 122,
+              "joint_exact": 0.0,
+              "joint_exact_count": 0
+            },
+            "single_slot": {
+              "case_count": 185,
+              "joint_exact": 0.0,
+              "joint_exact_count": 0
+            }
+          }
+        },
+        "B · Base/enhanced": {
+          "metrics": {
+            "case_count": 400,
+            "correct_slots": 132,
+            "exact_slot_multiset_accuracy": 0.2775,
+            "extra_slots": 270,
+            "finish_reason_counts": {
+              "stop": 400
+            },
+            "hallucinated_slots": 5,
+            "intent_accuracy": 0.7025,
+            "intent_correct_count": 281,
+            "intent_macro_f1": 0.6772277882559568,
+            "invalid_intent_labels": 12,
+            "invalid_slot_labels": 6,
+            "joint_exact": 0.225,
+            "joint_exact_count": 90,
+            "json_valid_rate": 0.9975,
+            "macro_f1_reference_present_intents": 49,
+            "missing_slots": 276,
+            "nonempty_reference_count": 278,
+            "nonempty_reference_joint_accuracy": 0.18705035971223022,
+            "nonempty_reference_joint_correct": 52,
+            "rows_treated": 0,
+            "schema_valid_rate": 0.9975,
+            "slot_f1": 0.32592592592592595,
+            "slot_precision": 0.3283582089552239,
+            "slot_recall": 0.3235294117647059,
+            "valid_rate": 0.945
+          },
+          "by_slot_count": {
+            "multi_slot": {
+              "case_count": 93,
+              "joint_exact": 0.16129032258064516,
+              "joint_exact_count": 15
+            },
+            "no_slot": {
+              "case_count": 122,
+              "joint_exact": 0.3114754098360656,
+              "joint_exact_count": 38
+            },
+            "single_slot": {
+              "case_count": 185,
+              "joint_exact": 0.2,
+              "joint_exact_count": 37
+            }
+          }
+        },
+        "C · M13/original": {
+          "metrics": {
+            "case_count": 400,
+            "correct_slots": 262,
+            "exact_slot_multiset_accuracy": 0.565,
+            "extra_slots": 160,
+            "finish_reason_counts": {
+              "stop": 400
+            },
+            "hallucinated_slots": 6,
+            "intent_accuracy": 0.8225,
+            "intent_correct_count": 329,
+            "intent_macro_f1": 0.8227606864158594,
+            "invalid_intent_labels": 1,
+            "invalid_slot_labels": 0,
+            "joint_exact": 0.4925,
+            "joint_exact_count": 197,
+            "json_valid_rate": 1.0,
+            "macro_f1_reference_present_intents": 49,
+            "missing_slots": 146,
+            "nonempty_reference_count": 278,
+            "nonempty_reference_joint_accuracy": 0.44244604316546765,
+            "nonempty_reference_joint_correct": 123,
+            "rows_treated": 0,
+            "schema_valid_rate": 1.0,
+            "slot_f1": 0.6313253012048192,
+            "slot_precision": 0.6208530805687204,
+            "slot_recall": 0.6421568627450981,
+            "valid_rate": 0.9825
+          },
+          "by_slot_count": {
+            "multi_slot": {
+              "case_count": 93,
+              "joint_exact": 0.3548387096774194,
+              "joint_exact_count": 33
+            },
+            "no_slot": {
+              "case_count": 122,
+              "joint_exact": 0.6065573770491803,
+              "joint_exact_count": 74
+            },
+            "single_slot": {
+              "case_count": 185,
+              "joint_exact": 0.4864864864864865,
+              "joint_exact_count": 90
+            }
+          }
+        },
+        "D · M13/enhanced": {
+          "metrics": {
+            "case_count": 400,
+            "correct_slots": 138,
+            "exact_slot_multiset_accuracy": 0.455,
+            "extra_slots": 85,
+            "finish_reason_counts": {
+              "stop": 400
+            },
+            "hallucinated_slots": 0,
+            "intent_accuracy": 0.77,
+            "intent_correct_count": 308,
+            "intent_macro_f1": 0.7349871021293409,
+            "invalid_intent_labels": 6,
+            "invalid_slot_labels": 0,
+            "joint_exact": 0.3625,
+            "joint_exact_count": 145,
+            "json_valid_rate": 1.0,
+            "macro_f1_reference_present_intents": 49,
+            "missing_slots": 270,
+            "nonempty_reference_count": 278,
+            "nonempty_reference_joint_accuracy": 0.23381294964028776,
+            "nonempty_reference_joint_correct": 65,
+            "rows_treated": 0,
+            "schema_valid_rate": 1.0,
+            "slot_f1": 0.43740095087163233,
+            "slot_precision": 0.6188340807174888,
+            "slot_recall": 0.3382352941176471,
+            "valid_rate": 0.985
+          },
+          "by_slot_count": {
+            "multi_slot": {
+              "case_count": 93,
+              "joint_exact": 0.1935483870967742,
+              "joint_exact_count": 18
+            },
+            "no_slot": {
+              "case_count": 122,
+              "joint_exact": 0.6557377049180327,
+              "joint_exact_count": 80
+            },
+            "single_slot": {
+              "case_count": 185,
+              "joint_exact": 0.25405405405405407,
+              "joint_exact_count": 47
+            }
+          }
+        }
+      },
+      "extra_metrics": [
+        [
+          "Intent macro-F1",
+          "intent_macro_f1"
+        ],
+        [
+          "Slot precision",
+          "slot_precision"
+        ],
+        [
+          "Slot recall",
+          "slot_recall"
+        ],
+        [
+          "Exact slot multiset",
+          "exact_slot_multiset_accuracy"
+        ],
+        [
+          "Joint on slot-bearing commands",
+          "nonempty_reference_joint_accuracy"
+        ]
+      ],
+      "paired": {
+        "primary_C_vs_B": {
+          "adapted_correct": 197,
+          "base_correct": 90,
+          "bootstrap": {
+            "intent_strata": 49,
+            "method": "paired case resampling within gold-intent strata; inclusive percentile",
+            "samples": 10000,
+            "seed": 42
+          },
+          "both_correct": 65,
+          "both_incorrect": 178,
+          "case_count": 400,
+          "ci95_pp": [
+            21.75,
+            31.75
+          ],
+          "delta_pp": 26.75,
+          "improved": 132,
+          "nonempty_reference": {
+            "adapted_correct": 123,
+            "base_correct": 52,
+            "bootstrap": {
+              "intent_strata": 43,
+              "method": "paired case resampling within gold-intent strata; inclusive percentile",
+              "samples": 10000,
+              "seed": 42
+            },
+            "both_correct": 33,
+            "both_incorrect": 136,
+            "case_count": 278,
+            "ci95_pp": [
+              19.424460431654676,
+              31.654676258992804
+            ],
+            "delta_pp": 25.53956834532374,
+            "improved": 90,
+            "regressed": 19
+          },
+          "regressed": 25,
+          "label": "PRIMARY C versus B · normalized"
+        },
+        "secondary_B_vs_A": {
+          "adapted_correct": 90,
+          "base_correct": 57,
+          "bootstrap": {
+            "intent_strata": 49,
+            "method": "paired case resampling within gold-intent strata; inclusive percentile",
+            "samples": 10000,
+            "seed": 42
+          },
+          "both_correct": 31,
+          "both_incorrect": 284,
+          "case_count": 400,
+          "ci95_pp": [
+            4.25,
+            12.25
+          ],
+          "delta_pp": 8.25,
+          "improved": 59,
+          "nonempty_reference": {
+            "adapted_correct": 52,
+            "base_correct": 56,
+            "bootstrap": {
+              "intent_strata": 43,
+              "method": "paired case resampling within gold-intent strata; inclusive percentile",
+              "samples": 10000,
+              "seed": 42
+            },
+            "both_correct": 30,
+            "both_incorrect": 200,
+            "case_count": 278,
+            "ci95_pp": [
+              -5.755395683453237,
+              2.8776978417266186
+            ],
+            "delta_pp": -1.4388489208633093,
+            "improved": 22,
+            "regressed": 26
+          },
+          "regressed": 26,
+          "label": "Secondary B versus A · normalized"
+        },
+        "secondary_C_vs_A": {
+          "adapted_correct": 197,
+          "base_correct": 57,
+          "bootstrap": {
+            "intent_strata": 49,
+            "method": "paired case resampling within gold-intent strata; inclusive percentile",
+            "samples": 10000,
+            "seed": 42
+          },
+          "both_correct": 42,
+          "both_incorrect": 188,
+          "case_count": 400,
+          "ci95_pp": [
+            30.0,
+            40.0
+          ],
+          "delta_pp": 35.0,
+          "improved": 155,
+          "nonempty_reference": {
+            "adapted_correct": 123,
+            "base_correct": 56,
+            "bootstrap": {
+              "intent_strata": 43,
+              "method": "paired case resampling within gold-intent strata; inclusive percentile",
+              "samples": 10000,
+              "seed": 42
+            },
+            "both_correct": 41,
+            "both_incorrect": 140,
+            "case_count": 278,
+            "ci95_pp": [
+              17.985611510791365,
+              30.215827338129497
+            ],
+            "delta_pp": 24.100719424460433,
+            "improved": 82,
+            "regressed": 15
+          },
+          "regressed": 15,
+          "label": "Secondary C versus A · normalized"
+        },
+        "secondary_D_vs_B": {
+          "adapted_correct": 145,
+          "base_correct": 90,
+          "bootstrap": {
+            "intent_strata": 49,
+            "method": "paired case resampling within gold-intent strata; inclusive percentile",
+            "samples": 10000,
+            "seed": 42
+          },
+          "both_correct": 68,
+          "both_incorrect": 233,
+          "case_count": 400,
+          "ci95_pp": [
+            9.75,
+            17.75
+          ],
+          "delta_pp": 13.75,
+          "improved": 77,
+          "nonempty_reference": {
+            "adapted_correct": 65,
+            "base_correct": 52,
+            "bootstrap": {
+              "intent_strata": 43,
+              "method": "paired case resampling within gold-intent strata; inclusive percentile",
+              "samples": 10000,
+              "seed": 42
+            },
+            "both_correct": 33,
+            "both_incorrect": 194,
+            "case_count": 278,
+            "ci95_pp": [
+              0.3597122302158273,
+              8.992805755395683
+            ],
+            "delta_pp": 4.676258992805756,
+            "improved": 32,
+            "regressed": 19
+          },
+          "regressed": 22,
+          "label": "Secondary D versus B · normalized"
+        },
+        "secondary_D_vs_C": {
+          "adapted_correct": 145,
+          "base_correct": 197,
+          "bootstrap": {
+            "intent_strata": 49,
+            "method": "paired case resampling within gold-intent strata; inclusive percentile",
+            "samples": 10000,
+            "seed": 42
+          },
+          "both_correct": 108,
+          "both_incorrect": 166,
+          "case_count": 400,
+          "ci95_pp": [
+            -17.75,
+            -8.25
+          ],
+          "delta_pp": -13.0,
+          "improved": 37,
+          "nonempty_reference": {
+            "adapted_correct": 65,
+            "base_correct": 123,
+            "bootstrap": {
+              "intent_strata": 43,
+              "method": "paired case resampling within gold-intent strata; inclusive percentile",
+              "samples": 10000,
+              "seed": 42
+            },
+            "both_correct": 48,
+            "both_incorrect": 138,
+            "case_count": 278,
+            "ci95_pp": [
+              -26.618705035971225,
+              -15.107913669064748
+            ],
+            "delta_pp": -20.863309352517987,
+            "improved": 17,
+            "regressed": 75
+          },
+          "regressed": 89,
+          "label": "Secondary D versus C · normalized"
+        }
+      },
+      "cost": {
+        "A · Base/original": {
+          "mean_prompt_tokens": 592.2475,
+          "mean_output_tokens": 33.5875,
+          "median_generation_seconds": 2.473035228500521,
+          "peak_mlx_bytes": 3230373600
+        },
+        "B · Base/enhanced": {
+          "mean_prompt_tokens": 2119.2475,
+          "mean_output_tokens": 22.23,
+          "median_generation_seconds": 5.423322666499189,
+          "peak_mlx_bytes": 3447948772
+        },
+        "C · M13/original": {
+          "mean_prompt_tokens": 592.2475,
+          "mean_output_tokens": 22.19,
+          "median_generation_seconds": 2.2375462079999124,
+          "peak_mlx_bytes": 3580468476
+        },
+        "D · M13/enhanced": {
+          "mean_prompt_tokens": 2119.2475,
+          "mean_output_tokens": 17.205,
+          "median_generation_seconds": 4.875546583500181,
+          "peak_mlx_bytes": 3846508636
+        }
+      },
+      "examples": [
+        {
+          "source_id": "massive:en-US:14227",
+          "text": "how much is the euro versus the canadian dollar",
+          "kind": "Both match",
+          "reference": {
+            "intent": "qa_currency",
+            "slots": [
+              {
+                "name": "currency_name",
+                "value": "euro"
+              },
+              {
+                "name": "currency_name",
+                "value": "canadian dollar"
+              }
+            ]
+          },
+          "left_label": "Recorded B · pretrained/enhanced",
+          "right_label": "Recorded C · M13/original",
+          "base_raw": "{\"intent\":\"qa_currency\",\"slots\":[{\"name\":\"currency_name\",\"value\":\"euro\"},{\"name\":\"currency_name\",\"value\":\"canadian dollar\"}]}",
+          "adapted_raw": "{\"intent\":\"qa_currency\",\"slots\":[{\"name\":\"currency_name\",\"value\":\"euro\"},{\"name\":\"currency_name\",\"value\":\"canadian dollar\"}]}"
+        },
+        {
+          "source_id": "massive:en-US:14361",
+          "text": "at what age michael phelps got married",
+          "kind": "Both differ",
+          "reference": {
+            "intent": "qa_factoid",
+            "slots": [
+              {
+                "name": "person",
+                "value": "michael phelps"
+              }
+            ]
+          },
+          "left_label": "Recorded B · pretrained/enhanced",
+          "right_label": "Recorded C · M13/original",
+          "base_raw": "{\"intent\":\"qa_definition\",\"slots\":[{\"name\":\"definition_word\",\"value\":\"at what age michael phelps got married\"}]}",
+          "adapted_raw": "{\"intent\":\"qa_factoid\",\"slots\":[{\"name\":\"person\",\"value\":\"michael phelps\"},{\"name\":\"event_name\",\"value\":\"married\"}]}"
+        },
+        {
+          "source_id": "massive:en-US:12791",
+          "text": "how is the traffic near me",
+          "kind": "C correction over B",
+          "reference": {
+            "intent": "transport_traffic",
+            "slots": []
+          },
+          "left_label": "Recorded B · pretrained/enhanced",
+          "right_label": "Recorded C · M13/original",
+          "base_raw": "{\"intent\":\"transport_query\",\"slots\":[]}",
+          "adapted_raw": "{\"intent\":\"transport_traffic\",\"slots\":[]}"
+        },
+        {
+          "source_id": "massive:en-US:7617",
+          "text": "when does the hockey game start on friday",
+          "kind": "C regression from B",
+          "reference": {
+            "intent": "calendar_query",
+            "slots": [
+              {
+                "name": "event_name",
+                "value": "hockey game"
+              },
+              {
+                "name": "date",
+                "value": "friday"
+              }
+            ]
+          },
+          "left_label": "Recorded B · pretrained/enhanced",
+          "right_label": "Recorded C · M13/original",
+          "base_raw": "{\"intent\":\"calendar_query\",\"slots\":[{\"name\":\"event_name\",\"value\":\"hockey game\"},{\"name\":\"date\",\"value\":\"friday\"}]}",
+          "adapted_raw": "{\"intent\":\"transport_query\",\"slots\":[{\"name\":\"date\",\"value\":\"friday\"},{\"name\":\"event_name\",\"value\":\"hockey game\"}]}"
+        }
+      ],
+      "example_selection": "First case per paired B/C normalized outcome in frozen order; illustrative.",
+      "sources_sha256": {
+        "runs/m17-prompt-comparison/comparison/plan.json": "50b4eec790377c087a577c35c4faf5f09f56e44d4b3e4af876b25de838135e07",
+        "runs/m17-prompt-comparison/comparison/result.json": "61bc9e8076a3368ecd13bdf65cb38ac524e006dfe100e39033477878910b5734",
+        "runs/m17-prompt-comparison/comparison/preregistration.json": "4416ad3d296c572cebaa4bc28781626878aceac4d888cb7557dfd3a62cd796c6",
+        "runs/m17-prompt-comparison/comparison/A/predictions.jsonl": "439de66ff63d06fec1ef5e81d7168571a1760ab2cddb62e3ff6f89fd7277aac0",
+        "runs/m17-prompt-comparison/comparison/B/predictions.jsonl": "8a638070aa56b5c1881d4265e046a7e4d2170cb24d390e61610a02ba27a4a24e",
+        "runs/m17-prompt-comparison/comparison/C/predictions.jsonl": "2380eb14a05c890244bcec73f6808bc6f2abbd7035488b718f9719b4d32ec497",
+        "runs/m17-prompt-comparison/comparison/D/predictions.jsonl": "050b5f9252c7a5a6a2e21820a855a31ccbc2ad775732e32294cf8f0bf256b7e6"
+      },
+      "limitations": [
+        "400 internal development commands, 49 reference-present intents; not official test or a real-world benchmark.",
+        "Two enhanced formulations were considered on the same 12 prompt-development commands. This does not cover all prompting strategies.",
+        "Enhanced v2 adds exactly 1,527 prompt tokens. All conditions use the same decoding, 192 completion tokens and a 4,096-token guard, without truncation.",
+        "Strict and symmetric single-fence scoring are separate; failures stay in every denominator.",
+        "Paired intervals: 10,000 draws within reference-intent strata, seed 42; all equivalence groups singleton.",
+        "Future cohorts remain unconsumed: 160 checkpoint-selection and 478 comparison commands.",
+        "No training, release-model change or official-test regeneration occurred. M14 is preserved separately.",
+        "MASSIVE 1.1: Amazon Science, CC BY 4.0; original source annotations retained."
+      ]
+    }
+  ]
+}

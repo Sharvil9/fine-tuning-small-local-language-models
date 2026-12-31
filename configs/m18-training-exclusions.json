@@ -1,0 +1,14 @@
+{
+  "version": "m18-training-quality-v2",
+  "excluded_source_ids": {
+    "massive:en-US:3787": "Ambiguous source typo: asks for the timer in Japan but annotated as datetime_query. Exclude, do not repair text or label.",
+    "massive:en-US:7208": "Duration timer request under calendar_set/time; known unsupported timer/duration ontology ambiguity. Exclude, do not invent a replacement label.",
+    "massive:en-US:2911": "Clear cross-domain slot error: a Led Zeppelin album/title is annotated movie_name in a play_music command. Exclude rather than relabel.",
+    "massive:en-US:11591": "Person Justin Bieber annotated movie_type; source slot semantics unreliable. Exclude rather than relabel.",
+    "massive:en-US:14303": "Currency-pair comparison is annotated qa_stock; inconsistent with currency-comparison conventions. Exclude rather than relabel.",
+    "massive:en-US:7527": "Conservative ambiguity exclusion: explicit meet activity has no event_name annotation, directly conflicting with complete-activity intervention. No gold repair.",
+    "massive:en-US:7419": "Conservative boundary ambiguity: this monday is shortened to monday in the source date span. Exclude from the clean intervention, not from evaluation.",
+    "massive:en-US:7812": "Conservative temporal ambiguity: relative the night before is reduced to time=night. Preserve source; exclude from targeted temporal supervision."
+  },
+  "scope": "Additional conservative exclusions from unused training only; source annotations remain unchanged. Not a claim that all other semantic labels are correct."
+}

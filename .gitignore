@@ -1,0 +1,28 @@
+.venv/
+.m15-validation/
+.preservation/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+data/raw/
+data/processed/
+# Small source/split manifests and evidence reports belong in Git.
+models/
+adapters/
+artifacts/
+# Six explicitly tracked historical launchers remain versioned inside runs/.
+runs/
+logs/
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.pth
+*.ckpt
+.DS_Store
