@@ -1,5 +1,87 @@
 # Project 01 handoff
 
+## M22 COMPLETE — stop for independent engineering review
+
+Read evidence/m22-results.md/json. Corrected recovery passed exactly one additional
+fixture update and fresh reload. ONE fresh BF16 FunctionGemma LoRA pass completed
+all 1,500 unique ordered records, no duplicates/omissions; six durable saves.
+Selected/final step 1500 adapterSHA:
+533e1cf86d9c6e4345ece16dcd390e17630abd9d97b4a1c0f5d1ba8b60433f5c.
+84 F32 LoRA tensors/632,832 params changed, all 236 BF16 base frozen/unchanged.
+Training 616.035 s including selection; peak MLX 1.396 GiB, sampled RSS 1.007 GiB;
+normal pressure and no sampled swap growth. Fresh selected adapter generated300.
+
+Paired 300: base 5/300(1.67%), adapted 189/300(63%), gain 61.33 pp,
+95% paired 142-family interval[53.19,67.94]; 185 corrections/1 regression.
+Independent CPU scorer reproduced counts/CI. 80% target NOT met. Constructed
+negative diagnostics accepted supported calls 2→8/12; rejection/clarification
+not reliable. Four genuine live pairs completed; no external effects.
+
+Native-one-call-v1.1 fixes discovered two-call backtracking; original aggregate
+preserved, semantic counts/CI/selected checkpoint unchanged. Frozen executed
+source/manifest/raws untouched. Original driver 69297 stopped on offline helper
+error AFTER training/600 predictions; finish driver 72307 ran only missing demo/
+diagnostic phases and exited. Inspect actual processes before any later work.
+No pilot model generation or training remains to resume.
+
+Exact next: independent adviser review before separately authorizing any data
+revision or new experiment. NEVER rerun smoke, extra recovery, pilot or saved
+comparison. No second pilot, model replacement, official holdouts or integration.
+Historical M13 unchanged; all TOPv2 records/adapter/Adam/RNG/logs stay private.
+
+Run root runs/functiongemma-m22; continuation/ contains final integrity, scoring,
+plans/source/PIDs/terms/review limits. Exact source license unresolved; bounded
+search verified official Meta research release and no local research prohibition;
+no dataset/adapter redistribution right claimed. Legacy failed smoke preserved.
+
+Live CLI (real arbitrary-input comparison, no effect):
+rtk proxy .m15-validation/venv/bin/python scripts/compare_functiongemma_m22.py
+Source publication: reviewed canonical commits → existing independent exporter/
+public checkout; preserve massive-snapshot-v0.1.0. No original private Git refs or
+experimental data/weights. Final commits/public verification/exact next recorded
+in runs/functiongemma-m22/continuation/completion.json after finalization.
+
+## M22 pilot progress — durable checkpoint step-1000
+
+Existing driver PID69297 remains responsible for the serial run. Snapshot:
+1125/1500 unique ordered training records consumed; last update1125.
+Inspect current events before action; this count is a snapshot, not live state.
+Checkpointstep-1000 is durable with adapter/Adam/RNG/cursor/order hash. Never
+replay consumed tail, duplicate driver, restart pilot or run a second experiment.
+Base100/300 complete; comparison scores remain unread until selection freezes.
+Source6e2d3f1 plus a presentation-only CLI change that hides prompt token vectors;
+frozen inference/training runner and manifest remain unchanged. Exact next:
+monitor existing pass through selection, adapted300, offline score and live demo;
+then independently reproduce scores and run separate constructed diagnostics.
+
+## M22 sequence launched — do not duplicate
+
+Detached driver PID69297: runs/functiongemma-m22/sequence.py. Its source/launch,
+plans and sequence-events are in continuation/. Serial: base selection100 →
+base comparison300 → fresh pilot1500 → adapted300 → offline score → live CLI.
+Frozen manifest data-v2/manifest.json: exact1500/100/300, template-family-disjoint,
+seed42, full sequence maximum332 (train332/selection318/comparison326); no target
+truncation. Pilot rank8/scale8/last6/Adam5e-5/batch1/clip1, max7200seconds,
+checkpoints250; runtime guard exact84LoRA tensors, base frozen. Never initialize
+from smoke. Read actual live processes/events/counts before recovery. Do not
+restart driver or replay consumed training tail. Source snapshots preserved.
+Base comparison scores remain unread for training decisions. Corrected recovery
+already passed one extra update and fresh-process reload; never repeat it.
+
+## M22 continuation ACTIVE — owner-authorized recovery passed
+
+Exactly one extra fixture update executed after valid step02: 84 LoRA tensors /
+632,832 parameters changed; all236 frozen base tensors unchanged. Adam2→3.
+Fresh-process reload passed. Evidence runs/functiongemma-m22/continuation;
+never rerun recovery, prior smoke or zero-update checks. Original failed path
+and invalid checkpoints preserved. Next: finish flat parse-aligned TOPv2
+converter, review/freeze1500/100/300 group-disjoint partitions, baseline then
+ONE fresh-base BF16 LoRA pilot, semantic selection, adapted comparison/demo.
+No smoke initialization, second pilot, external effects or historical holdouts.
+Terms: official Meta research release verified; exact license text unresolved,
+no substantive private research prohibition found; keep all data/adapters private.
+Read latest actual plans/PIDs/ledgers before continuation; do not infer new run.
+
 ## M22 blocked — smoke budget exhausted; independent step-two load verified
 
 Read evidence/m22-functiongemma.md/json first. Five engineering-fixture updates

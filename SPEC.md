@@ -1,11 +1,13 @@
 # Project 01 specification
 
-M22 separately authorizes native FunctionGemma reminder tools and one bounded
-BF16-LoRA pilot after a maximum-five-update compatibility smoke. Current result:
-smoke failed after reload unfroze base for updates3–5; validstep2 independently
-verified without another update. No pilot/paired comparison/demo is complete.
-[Execution evidence](evidence/m22-functiongemma.md) and HANDOFF govern continuation;
-M13 historical runtime/specifications below are preserved.
+M22 completed one private native FunctionGemma reminder pilot: draft_reminder,
+find_reminders and preview_removal(task required except search; when optional),
+all values verbatim, no effects. 1,500 fresh-base BF16 LoRA updates, max 332 tokens,
+selected step 1,500; frozen 300-case strict complete match 63.00% vs 1.67% base.
+Native-one-call-v1.1 rejects multiple calls; corrections and original artifacts
+are preserved. CLI is review-only; validation does not imply correctness.
+Unsupported handling is not reliable. Read [M22 results](evidence/m22-results.md).
+Stop after pilot/evaluation/demo; no second experiment or historical release change.
 
 M21 establishes independent public source publication and a FunctionGemma270M-first
 future direction integrating Group A. The proposed service-request workflow and

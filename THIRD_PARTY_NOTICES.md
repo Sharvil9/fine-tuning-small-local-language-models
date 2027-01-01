@@ -29,3 +29,12 @@ corpora or third-party libraries are included in this source snapshot.
 Original historical artifact hashes identify canonical local originals.
 Sanitized publication derivatives are separately mapped in PUBLICATION.json.
 No source publication constitutes redistribution permission for excluded assets.
+
+TOPv2 private M22 research experiment: Xilun Chen et al.(2020), Low-Resource
+Domain Adaptation for Compositional Task-Oriented Semantic Parsing; official
+Meta research release and the pinned WillHeld/top_v2 mirror. Exact source license
+text was not recovered by a bounded search. No dataset records or experimental
+adapters/weights are distributed; no commercial/distribution permission is
+asserted. MIT covers only original code, not dataset/model material.
+https://ai.meta.com/blog/democratizing-conversational-ai-systems-through-new-data-sets-and-research/
+https://arxiv.org/abs/2010.03546

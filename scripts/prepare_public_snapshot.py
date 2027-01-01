@@ -66,7 +66,7 @@ def main():
     lab = dest / "src/project01/adaptation_lab.py"
     lab.write_text(lab.read_text().replace("fde5a1ba8b93ada045e81d494b3aee8e9740c3e9f646a96bed21aac01a60e2f1", runtime_sha))
     readme = dest / "README.md"
-    readme.write_text("# Public publication snapshot\n\nThis independent public history begins with a reviewed snapshot of an existing\nlocally developed project. Original private Git history is not included.\nOriginal code is MIT; third-party material keeps its own terms. See\n[publication notes](PUBLICATION-NOTES.md) and [notices](THIRD_PARTY_NOTICES.md).\nFunctionGemma reminder specialization is an incomplete experiment: the M22\ncompatibility smoke failed after two valid LoRA updates. No pilot or paired\nquality result is available. See evidence/m22-functiongemma.md.\n\n" + readme.read_text())
+    readme.write_text("# Public publication snapshot\n\nThis independent public history begins with a reviewed snapshot of an existing\nlocally developed project. Original private Git history is not included.\nOriginal code is MIT; third-party material keeps its own terms. See\n[publication notes](PUBLICATION-NOTES.md) and [notices](THIRD_PARTY_NOTICES.md).\nCurrent experiment status and measured limitations are recorded in the README\nand evidence reports. Source publication does not include datasets or trained\nexperimental adapters.\n\n" + readme.read_text())
     (dest / "PUBLICATION-NOTES.md").write_text("""# Publication and future updates
 
 Canonical original history and assets remain local. This repository has an

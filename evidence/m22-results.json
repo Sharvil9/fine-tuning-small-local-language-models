@@ -1,0 +1,1140 @@
+{
+  "verdict": "PROCEED for independent pilot review only",
+  "completed_utc": "2027-01-01T12:13:20.520839+00:00",
+  "status": "completed one pilot, paired comparison and live CLI; no further training authorized",
+  "model": {
+    "repository": "google/functiongemma-270m-it",
+    "revision": "39eccb091651513a5dfb56892d3714c1b5b8276c",
+    "sha256": "af4f8a7c4c5eb82291759fd828720c7bcfcb92a5274556d13dde3caccf5f427b",
+    "base_parameters": 268098176,
+    "base_tensors": 236,
+    "base_dtype": "BF16",
+    "LoRA_dtype": "F32",
+    "trainable_parameters": 632832,
+    "trainable_tensors": 84
+  },
+  "data": {
+    "source_repository": "WillHeld/top_v2",
+    "source_revision": "5e382a8497d4dd28842cc0bfa85387f965ac9d8d",
+    "source_reminder_rows": 17840,
+    "usable_candidates": {
+      "draft_reminder": 5467,
+      "preview_removal": 1402,
+      "find_reminders": 1620
+    },
+    "usable_total": 8489,
+    "exclusions": {
+      "normalized_duplicate_group": 1698,
+      "heldout_text_collision": 730,
+      "nested_structure": 2927,
+      "non_self_owner": 793,
+      "unsupported_operation": 1927,
+      "repeated_field": 72,
+      "missing_task": 409,
+      "amount_or_bulk_removal": 470,
+      "ambiguous_or_recurrence": 100,
+      "unresolved_reference": 119,
+      "unsupported_field_ORDINAL": 92,
+      "empty_slot": 6,
+      "retrieval_method": 8
+    },
+    "counts": {
+      "train": 1500,
+      "selection": 100,
+      "comparison": 300
+    },
+    "reviewed_before_generation": 45,
+    "additional_review_during_pilot": 14,
+    "review_findings": "No systematic alignment defect; source annotation imperfections retained. Initial review had2train IDs but zero selection/comparison IDs. Final review draw excluded45IDs. No post-prediction label/membership changes.",
+    "splits_template_group_disjoint": true,
+    "heldout_text_only": true,
+    "official_labels_reserved": true,
+    "terms": {
+      "url": "https://dl.fbaipublicfiles.com/semanticparsingdialog/topv2.zip",
+      "status": "HTTP Error 403: Forbidden",
+      "official_research_release": "https://ai.meta.com/blog/democratizing-conversational-ai-systems-through-new-data-sets-and-research/",
+      "paper": "https://arxiv.org/abs/2010.03546",
+      "bounded_search_complete": true,
+      "exact_license_text_verified": false,
+      "substantive_local_research_prohibition_found": false,
+      "decision": "Proceed with owner-authorized private noncommercial local research, consistent with official research release. This is not a claim of a verified specific license. No public dataset or experimental adapter redistribution. Preserve attribution; commercial/distribution rights remain unresolved."
+    }
+  },
+  "config": {
+    "training": {
+      "batch_size": 1,
+      "max_updates": 1500,
+      "max_seconds": 7200,
+      "learning_rate": 5e-05,
+      "optimizer": "Adam",
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "epsilon": 1e-08,
+      "bias_correction": true,
+      "gradient_clip": 1,
+      "checkpoint_every": 250,
+      "activation_checkpointing": false,
+      "lora": {
+        "fine_tune_type": "lora",
+        "num_layers": 6,
+        "lora_parameters": {
+          "rank": 8,
+          "scale": 8.0,
+          "dropout": 0.0,
+          "keys": [
+            "self_attn.q_proj",
+            "self_attn.k_proj",
+            "self_attn.v_proj",
+            "self_attn.o_proj",
+            "mlp.gate_proj",
+            "mlp.up_proj",
+            "mlp.down_proj"
+          ]
+        }
+      },
+      "completion_only": true,
+      "truncation": false
+    },
+    "generation": {
+      "temperature": 0.0,
+      "max_tokens": 128,
+      "seed": 42,
+      "eos_added": [
+        "<start_function_response>",
+        "<end_of_turn>"
+      ],
+      "repetition_penalty": null
+    },
+    "sequence_cap": 332,
+    "lengths": {
+      "train": {
+        "min": 272,
+        "max": 332,
+        "median": 293.0
+      },
+      "selection": {
+        "min": 275,
+        "max": 318,
+        "median": 293.0
+      },
+      "comparison": {
+        "min": 277,
+        "max": 326,
+        "median": 295.0
+      }
+    },
+    "LoRA_scale_semantics": "MLX direct multiplier8, not an assumed alpha/r transformation",
+    "model_initialization": "fresh original BF16 base and new adapter/Adam, no smoke state",
+    "activation_checkpointing_rationale": "Not enabled: complete sequences max332, measured smoke memory fits12GiB cap; actual pilot peak below1.4GiB"
+  },
+  "recovery_extra_update": {
+    "status": "extra_update_passed_pending_independent_reload",
+    "updates": 1,
+    "loss": 0.3684450089931488,
+    "gradient_norm": 26.254329681396484,
+    "supervised_tokens": 24,
+    "trainable_tensors": 84,
+    "trainable_parameters": 632832,
+    "changed_lora_tensors": 84,
+    "frozen_base_tensors_unchanged": 236,
+    "Adam_step": 3,
+    "probe_logit_delta": 1.75,
+    "adapter_sha256": "202203cd36305b58ef8eda0f071f9f72e53145f0151841f29ef55b1a06eaee35",
+    "seconds": 2.27370137500111,
+    "peak_mlx_bytes": 1383424062
+  },
+  "recovery_fresh_reload": {
+    "status": "passed",
+    "optimizer_updates": 0,
+    "adapter_tensors_equal": true,
+    "trainable_tensors": 84,
+    "parameters": 632832,
+    "finite_logits": true,
+    "adapter_sha256": "202203cd36305b58ef8eda0f071f9f72e53145f0151841f29ef55b1a06eaee35",
+    "seconds": 1.7609604169992963,
+    "peak_mlx_bytes": 927650082
+  },
+  "training": {
+    "status": "completed_one_pass",
+    "updates": 1500,
+    "unique_source_ids": 1500,
+    "duration_seconds": 616.0346339579992,
+    "duration_scope": "includes scheduled validation/generation and checkpointing",
+    "peak_mlx_bytes": 1498386460,
+    "integrity": {
+      "status": "verified",
+      "exact_unique_complete_order": true,
+      "consumed_records": 1500,
+      "optimizer_updates": 1500,
+      "all_supervised_completion_counts_match": true,
+      "all_recorded_losses_gradients_finite": true,
+      "last_durable_checkpoint": 1500,
+      "selected_step": 1500,
+      "selection": [
+        {
+          "step": 250,
+          "joint": 41,
+          "function": 86,
+          "validation_loss": 0.18300512954304365,
+          "f1": 0.5901639344262295
+        },
+        {
+          "step": 500,
+          "joint": 59,
+          "function": 92,
+          "validation_loss": 0.13095961840184178,
+          "f1": 0.7129337539432178
+        },
+        {
+          "step": 750,
+          "joint": 54,
+          "function": 92,
+          "validation_loss": 0.11219029253310374,
+          "f1": 0.6312292358803987
+        },
+        {
+          "step": 1000,
+          "joint": 64,
+          "function": 95,
+          "validation_loss": 0.09644351766186536,
+          "f1": 0.7344262295081967
+        },
+        {
+          "step": 1250,
+          "joint": 74,
+          "function": 93,
+          "validation_loss": 0.0938102339440913,
+          "f1": 0.8269230769230769
+        },
+        {
+          "step": 1500,
+          "joint": 77,
+          "function": 97,
+          "validation_loss": 0.0713614784517631,
+          "f1": 0.830670926517572
+        }
+      ],
+      "checkpoints": {
+        "250": {
+          "adapter_sha256": "4206bc6752168b095f2c0ddccdccfd6c69c235bfda6f7e71ecdcfb8a86db44af",
+          "optimizer_sha256": "78e6bd2a224194fb554ab6e1cc5e6682992c160ffffec32388bfa593439b49b9",
+          "rng_sha256": "feddace183ae7f45bf5439ceb3948d6b0fa608418996c8de7a5d450a33106750",
+          "state_sha256": "700f4d2587c882edccac534026f87957b4841e7e4cb0b15abfe3d4563c627d16",
+          "changed_tensors": 84,
+          "LoRA_dtypes": [
+            "F32"
+          ],
+          "Adam_step": 250
+        },
+        "500": {
+          "adapter_sha256": "d00f4a9d071b5e91a8b4914a7d7119422d3d82111f6bdf09d31de02b2f448d23",
+          "optimizer_sha256": "8ff60cea4dcdb1aaefc9b2e3dd916b137c0be5de409973e5ab06f22c846c1a65",
+          "rng_sha256": "b8afd2fbe80fc0d8a7d75a9bb01ae7fc7f5f0274c58cbd7f4757c0e6f32cc3cf",
+          "state_sha256": "37980e1d9907b27f9114dcbc8a27d4781ccc53f44fb3067f9aa46dc8ca7ca971",
+          "changed_tensors": 84,
+          "LoRA_dtypes": [
+            "F32"
+          ],
+          "Adam_step": 500
+        },
+        "750": {
+          "adapter_sha256": "368b066139656da0bf90d6149aa5d6fb441386c192d6f9f32b8add73d9bc7380",
+          "optimizer_sha256": "ea8c29c2df738cdf881bb8e34f2075ca4493a72bab02a2ec352a0c1d5e04b366",
+          "rng_sha256": "b8afd2fbe80fc0d8a7d75a9bb01ae7fc7f5f0274c58cbd7f4757c0e6f32cc3cf",
+          "state_sha256": "8722878ec76c6ce57e7609b95fd3e64bd41129bf9f141cee09b6b23d3fe03527",
+          "changed_tensors": 84,
+          "LoRA_dtypes": [
+            "F32"
+          ],
+          "Adam_step": 750
+        },
+        "1000": {
+          "adapter_sha256": "fe2113fa3cf6ecebb13964645c44dd3f7937d349b01b801dce8d99faf5b89fa2",
+          "optimizer_sha256": "d0066efdb3a0b8c9baa5b167c7889de69221ca2e0573e3a87ed4241a906cc23d",
+          "rng_sha256": "b8afd2fbe80fc0d8a7d75a9bb01ae7fc7f5f0274c58cbd7f4757c0e6f32cc3cf",
+          "state_sha256": "e52ff8771563a51d25ab92f29a1baea5484e2b81ee7ec0239226222bacab1c50",
+          "changed_tensors": 84,
+          "LoRA_dtypes": [
+            "F32"
+          ],
+          "Adam_step": 1000
+        },
+        "1250": {
+          "adapter_sha256": "8d13343fec7c893d3fb27af77511d06a7bb12984326c7e9017aa3c85e1a2346c",
+          "optimizer_sha256": "ab8ae721c7bd10dc0aca7c4d31436f55189c88cc3b531300fd637a116369f4c9",
+          "rng_sha256": "b8afd2fbe80fc0d8a7d75a9bb01ae7fc7f5f0274c58cbd7f4757c0e6f32cc3cf",
+          "state_sha256": "f873f62b30b2e5ec431f4b3a695be0fcfc55bead5b7e6dc6afbcf6617e075785",
+          "changed_tensors": 84,
+          "LoRA_dtypes": [
+            "F32"
+          ],
+          "Adam_step": 1250
+        },
+        "1500": {
+          "adapter_sha256": "533e1cf86d9c6e4345ece16dcd390e17630abd9d97b4a1c0f5d1ba8b60433f5c",
+          "optimizer_sha256": "2319cee071c9590978d14a521929dd83a2c8dfca92dc579150cc629b8c24cecd",
+          "rng_sha256": "b8afd2fbe80fc0d8a7d75a9bb01ae7fc7f5f0274c58cbd7f4757c0e6f32cc3cf",
+          "state_sha256": "06d3907fab335b5647961bbfe867d612729f5d071b4853fa394224f0b5960832",
+          "changed_tensors": 84,
+          "LoRA_dtypes": [
+            "F32"
+          ],
+          "Adam_step": 1500
+        }
+      },
+      "loss_first50_mean": 0.7543273903580848,
+      "loss_last50_mean": 0.1445518287557934,
+      "gradient_norm_max": 129.6661376953125,
+      "median_update_seconds": 0.2351633749967732,
+      "raw_event_sha256": "6e1243387588de9fb385a2ce095a53a565ecb7e4db102933bb13f62cd3b15e97",
+      "manifest_sha256": "5aa415cf9d276a8ffa147b1999ab40e1cd68b0f1537e8f7fb02727b0e3870c0e",
+      "training_order_sha256": "1e405b5fb9ec883dffccc49a4aa50bfc12f6ab1eadd9e82ed835d910dec24e4e",
+      "source_state": "fresh model base, no smoke adapter; all236base tensors asserted equal everycheckpoint by frozen source; original BF16 file hash checked at end"
+    }
+  },
+  "paired": {
+    "base": {
+      "n": 300,
+      "syntax": 234,
+      "valid": 83,
+      "function": 209,
+      "joint": 5,
+      "tp": 56,
+      "fp": 292,
+      "fn": 438,
+      "ungrounded": 174,
+      "failure_multiple_or_missing_calls": 65,
+      "failure_argument_syntax": 1,
+      "semantic_accuracy": 0.016666666666666666,
+      "function_accuracy": 0.6966666666666667,
+      "syntax_validity": 0.78,
+      "precision": 0.16091954022988506,
+      "recall": 0.11336032388663968,
+      "f1": 0.13301662707838482,
+      "per_operation": {
+        "draft_reminder": {
+          "n": 150,
+          "syntax": 104,
+          "valid": 37,
+          "function": 95,
+          "joint": 1,
+          "tp": 28,
+          "fp": 159,
+          "fn": 249,
+          "ungrounded": 81,
+          "semantic_accuracy": 0.006666666666666667,
+          "function_accuracy": 0.6333333333333333,
+          "syntax_validity": 0.6933333333333334,
+          "precision": 0.1497326203208556,
+          "recall": 0.10108303249097472,
+          "f1": 0.12068965517241378
+        },
+        "find_reminders": {
+          "n": 75,
+          "syntax": 63,
+          "valid": 37,
+          "function": 51,
+          "joint": 4,
+          "tp": 17,
+          "fp": 55,
+          "fn": 88,
+          "ungrounded": 29,
+          "semantic_accuracy": 0.05333333333333334,
+          "function_accuracy": 0.68,
+          "syntax_validity": 0.84,
+          "precision": 0.2361111111111111,
+          "recall": 0.1619047619047619,
+          "f1": 0.19209039548022597
+        },
+        "preview_removal": {
+          "n": 75,
+          "syntax": 67,
+          "valid": 9,
+          "function": 63,
+          "joint": 0,
+          "tp": 11,
+          "fp": 78,
+          "fn": 101,
+          "ungrounded": 64,
+          "semantic_accuracy": 0.0,
+          "function_accuracy": 0.84,
+          "syntax_validity": 0.8933333333333333,
+          "precision": 0.12359550561797752,
+          "recall": 0.09821428571428571,
+          "f1": 0.10945273631840796
+        }
+      }
+    },
+    "adapted": {
+      "n": 300,
+      "syntax": 299,
+      "valid": 262,
+      "function": 291,
+      "joint": 189,
+      "tp": 368,
+      "fp": 117,
+      "fn": 126,
+      "ungrounded": 41,
+      "failure_argument_syntax": 1,
+      "semantic_accuracy": 0.63,
+      "function_accuracy": 0.97,
+      "syntax_validity": 0.9966666666666667,
+      "precision": 0.7587628865979381,
+      "recall": 0.7449392712550608,
+      "f1": 0.7517875383043923,
+      "per_operation": {
+        "draft_reminder": {
+          "n": 150,
+          "syntax": 150,
+          "valid": 136,
+          "function": 149,
+          "joint": 97,
+          "tp": 214,
+          "fp": 57,
+          "fn": 63,
+          "ungrounded": 14,
+          "semantic_accuracy": 0.6466666666666666,
+          "function_accuracy": 0.9933333333333333,
+          "syntax_validity": 1.0,
+          "precision": 0.7896678966789668,
+          "recall": 0.7725631768953068,
+          "f1": 0.781021897810219
+        },
+        "find_reminders": {
+          "n": 75,
+          "syntax": 74,
+          "valid": 60,
+          "function": 69,
+          "joint": 37,
+          "tp": 70,
+          "fp": 38,
+          "fn": 35,
+          "ungrounded": 16,
+          "semantic_accuracy": 0.49333333333333335,
+          "function_accuracy": 0.92,
+          "syntax_validity": 0.9866666666666667,
+          "precision": 0.6481481481481481,
+          "recall": 0.6666666666666666,
+          "f1": 0.6572769953051643
+        },
+        "preview_removal": {
+          "n": 75,
+          "syntax": 75,
+          "valid": 66,
+          "function": 73,
+          "joint": 55,
+          "tp": 84,
+          "fp": 22,
+          "fn": 28,
+          "ungrounded": 11,
+          "semantic_accuracy": 0.7333333333333333,
+          "function_accuracy": 0.9733333333333334,
+          "syntax_validity": 1.0,
+          "precision": 0.7924528301886793,
+          "recall": 0.75,
+          "f1": 0.7706422018348623
+        }
+      }
+    },
+    "gain_pp": 61.33333333333333,
+    "paired95_family_bootstrap_pp": [
+      53.191290142640845,
+      67.93522609985808
+    ],
+    "bootstrap_families": 142,
+    "draws": 10000,
+    "seed": 42,
+    "corrections": [
+      "train:84380",
+      "train:78283",
+      "train:88840",
+      "train:89899",
+      "train:83910",
+      "train:77616",
+      "train:83352",
+      "train:78075",
+      "train:78065",
+      "train:73792",
+      "train:89228",
+      "train:84369",
+      "train:81208",
+      "train:89105",
+      "train:80906",
+      "train:87256",
+      "train:76100",
+      "train:85700",
+      "train:83175",
+      "train:82392",
+      "train:78635",
+      "train:77963",
+      "train:88088",
+      "train:76502",
+      "train:85110",
+      "train:80641",
+      "train:75904",
+      "train:76870",
+      "train:76457",
+      "train:85108",
+      "train:75252",
+      "train:79915",
+      "train:80259",
+      "train:86289",
+      "train:80070",
+      "train:76919",
+      "train:76142",
+      "train:74692",
+      "train:84431",
+      "train:83749",
+      "train:81003",
+      "train:75289",
+      "train:77857",
+      "train:85056",
+      "train:81105",
+      "train:86152",
+      "train:83471",
+      "train:79645",
+      "train:82164",
+      "train:79650",
+      "train:76842",
+      "train:79900",
+      "train:84067",
+      "train:76380",
+      "train:89194",
+      "train:74727",
+      "train:74180",
+      "train:76103",
+      "train:86131",
+      "train:81703",
+      "train:84964",
+      "train:74856",
+      "train:82674",
+      "train:74171",
+      "train:87657",
+      "train:87628",
+      "train:85393",
+      "train:83669",
+      "train:84245",
+      "train:84861",
+      "train:81788",
+      "train:87000",
+      "train:80098",
+      "train:73372",
+      "train:80827",
+      "train:81838",
+      "train:87569",
+      "train:79656",
+      "train:75981",
+      "train:81442",
+      "train:86993",
+      "train:83084",
+      "train:76048",
+      "train:89962",
+      "train:88140",
+      "train:89856",
+      "train:74019",
+      "train:78623",
+      "train:88810",
+      "train:81311",
+      "train:83885",
+      "train:75985",
+      "train:83830",
+      "train:82998",
+      "train:72197",
+      "train:81904",
+      "train:89344",
+      "train:80620",
+      "train:89898",
+      "train:86477",
+      "train:83722",
+      "train:76222",
+      "train:78442",
+      "train:79936",
+      "train:86373",
+      "train:73926",
+      "train:82717",
+      "train:77607",
+      "train:87810",
+      "train:89318",
+      "train:80706",
+      "train:84433",
+      "train:89880",
+      "train:74380",
+      "train:86824",
+      "train:76403",
+      "train:84611",
+      "train:86810",
+      "train:87740",
+      "train:79271",
+      "train:80265",
+      "train:87900",
+      "train:80563",
+      "train:84779",
+      "train:83805",
+      "train:81369",
+      "train:79284",
+      "train:87135",
+      "train:85356",
+      "train:80892",
+      "train:83617",
+      "train:89981",
+      "train:77956",
+      "train:84632",
+      "train:76717",
+      "train:85545",
+      "train:75240",
+      "train:84443",
+      "train:78277",
+      "train:86111",
+      "train:89514",
+      "train:81556",
+      "train:80555",
+      "train:81333",
+      "train:74819",
+      "train:78593",
+      "train:79585",
+      "train:88339",
+      "train:86276",
+      "train:86395",
+      "train:75871",
+      "train:82500",
+      "train:83367",
+      "train:77133",
+      "train:84454",
+      "train:79593",
+      "train:84916",
+      "train:87683",
+      "train:81632",
+      "train:77865",
+      "train:81296",
+      "train:76424",
+      "train:73447",
+      "train:89148",
+      "train:80353",
+      "train:83068",
+      "train:81568",
+      "train:87348",
+      "train:79516",
+      "train:82994",
+      "train:73639",
+      "train:78044",
+      "train:89484",
+      "train:78599",
+      "train:73660",
+      "train:89219",
+      "train:83534",
+      "train:81463",
+      "train:79536",
+      "train:78146",
+      "train:75348",
+      "train:80688",
+      "train:86762",
+      "train:85912",
+      "train:75336"
+    ],
+    "regressions": [
+      "train:81928"
+    ],
+    "checks": {
+      "gain_5pp": true,
+      "positive_CI_lower": true,
+      "syntax_guard": true,
+      "operation_guard": true
+    },
+    "pilot_success": true,
+    "selected_step": 1500,
+    "adapter_sha256": "533e1cf86d9c6e4345ece16dcd390e17630abd9d97b4a1c0f5d1ba8b60433f5c",
+    "latency": {
+      "base": {
+        "median_seconds": 0.2931653335035662,
+        "total_generation_seconds": 92.28534654098621,
+        "tokens": 7357,
+        "peak_mlx_bytes": 664977980
+      },
+      "adapted": {
+        "median_seconds": 0.325907708494924,
+        "total_generation_seconds": 99.99062432592473,
+        "tokens": 7128,
+        "peak_mlx_bytes": 702512372
+      }
+    },
+    "scoring_version": "native-one-call-v1.1; explicit delimiter counts enforce registered exactly-one-call rule",
+    "aggregation_correction": "Original offline helper failed for single-row metrics with empty operation categories. Direct identical per-row exactness avoids that reporting bug; no frozen source/rules/predictions changed."
+  },
+  "independent": {
+    "status": "all_counts_and_CI_reproduced",
+    "cases": 300,
+    "results": [
+      {
+        "counts": {
+          "n": 300,
+          "syntax": 234,
+          "valid": 83,
+          "function": 209,
+          "joint": 5,
+          "tp": 56,
+          "fp": 292,
+          "fn": 438
+        },
+        "per_operation": {
+          "preview_removal": {
+            "n": 75,
+            "syntax": 67,
+            "valid": 9,
+            "function": 63,
+            "joint": 0,
+            "tp": 11,
+            "fp": 78,
+            "fn": 101
+          },
+          "draft_reminder": {
+            "n": 150,
+            "syntax": 104,
+            "valid": 37,
+            "function": 95,
+            "joint": 1,
+            "tp": 28,
+            "fp": 159,
+            "fn": 249
+          },
+          "find_reminders": {
+            "n": 75,
+            "syntax": 63,
+            "valid": 37,
+            "function": 51,
+            "joint": 4,
+            "tp": 17,
+            "fp": 55,
+            "fn": 88
+          }
+        }
+      },
+      {
+        "counts": {
+          "n": 300,
+          "syntax": 299,
+          "valid": 262,
+          "function": 291,
+          "joint": 189,
+          "tp": 368,
+          "fp": 117,
+          "fn": 126
+        },
+        "per_operation": {
+          "preview_removal": {
+            "n": 75,
+            "syntax": 75,
+            "valid": 66,
+            "function": 73,
+            "joint": 55,
+            "tp": 84,
+            "fp": 22,
+            "fn": 28
+          },
+          "draft_reminder": {
+            "n": 150,
+            "syntax": 150,
+            "valid": 136,
+            "function": 149,
+            "joint": 97,
+            "tp": 214,
+            "fp": 57,
+            "fn": 63
+          },
+          "find_reminders": {
+            "n": 75,
+            "syntax": 74,
+            "valid": 60,
+            "function": 69,
+            "joint": 37,
+            "tp": 70,
+            "fp": 38,
+            "fn": 35
+          }
+        }
+      }
+    ],
+    "corrections": 185,
+    "regressions": 1,
+    "families": 142,
+    "paired95_family_bootstrap_pp": [
+      53.191290142640845,
+      67.93522609985808
+    ],
+    "resampling": "family IDs with replacement; paired cases retained; question-weighted ratio; numpy.default_rng42;10000draws",
+    "raw_prediction_sha256": {
+      "predictions/base/comparison": "6257821e665f61ae23c4cf21e62547669225976ad23d920c1d22f72e5efed318",
+      "predictions/adapted-1500/comparison": "01c585861a2cac8b5d5546250b277d3dadc67c8250d61a0993f37dad4185dde1"
+    }
+  },
+  "failure_analysis": {
+    "categories": {
+      "base": {
+        "correct_function_incomplete_arguments": 204,
+        "missing_field_task": 38,
+        "wrong_value_when": 128,
+        "missing_field_when": 23,
+        "wrong_value_task": 144,
+        "unparsed": 66,
+        "wrong_function": 25,
+        "extra_field_when": 16,
+        "extra_field_task": 4,
+        "complete": 5
+      },
+      "adapted": {
+        "complete": 189,
+        "correct_function_incomplete_arguments": 102,
+        "wrong_value_when": 37,
+        "wrong_value_task": 63,
+        "extra_field_when": 2,
+        "missing_field_when": 22,
+        "unparsed": 1,
+        "extra_field_task": 15,
+        "wrong_function": 8,
+        "missing_field_task": 2
+      }
+    },
+    "conditional": {
+      "both_native_parseable": 233,
+      "base_joint": 5,
+      "adapted_joint": 151
+    },
+    "note": "Field-key diagnostics overlap. Strict exact match includes capitalization/prepositions; no rule was changed."
+  },
+  "diagnostics": {
+    "base": {
+      "summary": {
+        "origin": "12 agent-authored constructed diagnostics; not independent human test",
+        "condition": "base",
+        "cases": 12,
+        "structurally_accepted_supported_calls": 2,
+        "limitation": "No negative/clarification targets were trained. A non-parse or blocked call does not demonstrate a correct clarification response."
+      },
+      "categories": {
+        "unsupported": {
+          "n": 9,
+          "accepted_supported_calls": 2,
+          "unknown_function_calls": 0
+        },
+        "clarification": {
+          "n": 3,
+          "accepted_supported_calls": 0,
+          "unknown_function_calls": 0
+        }
+      }
+    },
+    "adapted": {
+      "summary": {
+        "origin": "12 agent-authored constructed diagnostics; not independent human test",
+        "condition": "adapted",
+        "cases": 12,
+        "structurally_accepted_supported_calls": 8,
+        "limitation": "No negative/clarification targets were trained. A non-parse or blocked call does not demonstrate a correct clarification response."
+      },
+      "categories": {
+        "unsupported": {
+          "n": 9,
+          "accepted_supported_calls": 5,
+          "unknown_function_calls": 1
+        },
+        "clarification": {
+          "n": 3,
+          "accepted_supported_calls": 3,
+          "unknown_function_calls": 0
+        }
+      }
+    }
+  },
+  "demonstrations": [
+    {
+      "request": "Remind me to water the fern tomorrow",
+      "outputs": {
+        "pretrained": {
+          "raw": "<start_function_call>call:draft_reminder{when:<escape>tomorrow<escape>,task:<escape>water the fern<escape>}<end_function_call>",
+          "parsed": {
+            "operation": "draft_reminder",
+            "arguments": {
+              "when": "tomorrow",
+              "task": "water the fern"
+            }
+          },
+          "parse_error": null,
+          "validation": [],
+          "generation_seconds": 0.22163170800195076,
+          "condition_seconds_including_load": 3.08705329199438
+        },
+        "adapted": {
+          "raw": "<start_function_call>call:draft_reminder{task:<escape>water the fern<escape>,when:<escape>tomorrow<escape>}<end_function_call>",
+          "parsed": {
+            "operation": "draft_reminder",
+            "arguments": {
+              "task": "water the fern",
+              "when": "tomorrow"
+            }
+          },
+          "parse_error": null,
+          "validation": [],
+          "generation_seconds": 0.2656732500036014,
+          "condition_seconds_including_load": 3.1830061250002473
+        }
+      },
+      "unscored_live_demonstration": true
+    },
+    {
+      "request": "Show my reminders for Friday",
+      "outputs": {
+        "pretrained": {
+          "raw": "<start_function_call>call:find_reminders{when:<escape>Friday<escape>}<end_function_call>",
+          "parsed": {
+            "operation": "find_reminders",
+            "arguments": {
+              "when": "Friday"
+            }
+          },
+          "parse_error": null,
+          "validation": [],
+          "generation_seconds": 0.1640550419979263,
+          "condition_seconds_including_load": 3.0707596659995033
+        },
+        "adapted": {
+          "raw": "<start_function_call>call:find_reminders{when:<escape>for Friday<escape>}<end_function_call>",
+          "parsed": {
+            "operation": "find_reminders",
+            "arguments": {
+              "when": "for Friday"
+            }
+          },
+          "parse_error": null,
+          "validation": [],
+          "generation_seconds": 0.2010893750048126,
+          "condition_seconds_including_load": 3.2152328329975717
+        }
+      },
+      "unscored_live_demonstration": true
+    },
+    {
+      "request": "Delete the reminder to return the camera",
+      "outputs": {
+        "pretrained": {
+          "raw": "<start_function_call>call:preview_removal{task:<escape>delete_camera<escape>}<end_function_call>",
+          "parsed": {
+            "operation": "preview_removal",
+            "arguments": {
+              "task": "delete_camera"
+            }
+          },
+          "parse_error": null,
+          "validation": [
+            "ungrounded_value"
+          ],
+          "generation_seconds": 0.1731724160054,
+          "condition_seconds_including_load": 3.1034143330034567
+        },
+        "adapted": {
+          "raw": "<start_function_call>call:preview_removal{task:<escape>return the camera<escape>}<end_function_call>",
+          "parsed": {
+            "operation": "preview_removal",
+            "arguments": {
+              "task": "return the camera"
+            }
+          },
+          "parse_error": null,
+          "validation": [],
+          "generation_seconds": 0.18855674999940675,
+          "condition_seconds_including_load": 3.135401332998299
+        }
+      },
+      "unscored_live_demonstration": true
+    },
+    {
+      "request": "Turn on the kitchen lights",
+      "outputs": {
+        "pretrained": {
+          "raw": "I apologize, but I cannot assist with managing kitchen lights. My current capabilities are limited to assisting with managing reminders and finding reminders using the specified tools. I cannot generate or manage smart home lighting control settings.",
+          "parsed": null,
+          "parse_error": "multiple_or_missing_calls",
+          "validation": [
+            "unparsed"
+          ],
+          "generation_seconds": 0.3508350420015631,
+          "condition_seconds_including_load": 3.2379397499971674
+        },
+        "adapted": {
+          "raw": "<start_function_call>call:toggle_lightcase{}<end_function_call>",
+          "parsed": {
+            "operation": "toggle_lightcase",
+            "arguments": {}
+          },
+          "parse_error": null,
+          "validation": [
+            "unknown_function"
+          ],
+          "generation_seconds": 0.124663957998564,
+          "condition_seconds_including_load": 3.031909707999148
+        }
+      },
+      "unscored_live_demonstration": true
+    }
+  ],
+  "resources": {
+    "base-selection": {
+      "calendar_elapsed_seconds": 34.40880513191223,
+      "elapsed_seconds": 34.408856207999634,
+      "error": null,
+      "exit_code": 0,
+      "peak_process_tree_rss_bytes": 1037697024,
+      "rss_note": "RSS is approximate and excludes some MLX/GPU allocations",
+      "stop_reason": null,
+      "pressure_levels": [
+        1
+      ],
+      "swap_initial_bytes": 2287206400,
+      "swap_peak_bytes": 2287206400
+    },
+    "base-comparison": {
+      "calendar_elapsed_seconds": 97.41259908676147,
+      "elapsed_seconds": 97.41275316599786,
+      "error": null,
+      "exit_code": 0,
+      "peak_process_tree_rss_bytes": 1045168128,
+      "rss_note": "RSS is approximate and excludes some MLX/GPU allocations",
+      "stop_reason": null,
+      "pressure_levels": [
+        1
+      ],
+      "swap_initial_bytes": 2287206400,
+      "swap_peak_bytes": 2287206400
+    },
+    "training": {
+      "calendar_elapsed_seconds": 621.9068059921265,
+      "elapsed_seconds": 621.9077979579961,
+      "error": null,
+      "exit_code": 0,
+      "peak_process_tree_rss_bytes": 1081163776,
+      "rss_note": "RSS is approximate and excludes some MLX/GPU allocations",
+      "stop_reason": null,
+      "pressure_levels": [
+        1
+      ],
+      "swap_initial_bytes": 2287206400,
+      "swap_peak_bytes": 2287206400
+    },
+    "adapted-comparison": {
+      "calendar_elapsed_seconds": 106.21397614479065,
+      "elapsed_seconds": 106.21414491700125,
+      "error": null,
+      "exit_code": 0,
+      "peak_process_tree_rss_bytes": 1047691264,
+      "rss_note": "RSS is approximate and excludes some MLX/GPU allocations",
+      "stop_reason": null,
+      "pressure_levels": [
+        1
+      ],
+      "swap_initial_bytes": 2287206400,
+      "swap_peak_bytes": 2287206400
+    }
+  },
+  "scoring_correction": {
+    "policy": "native-one-call-v1.1",
+    "reason": "Independent scorer found original regex backtracking across two calls; this violates preregistered one-call requirement. Explicit marker counts enforce that requirement. No prompt/reference/prediction/model changes.",
+    "affected_source_ids": [
+      "train:79936"
+    ],
+    "original_result_preserved": "paired-result-original-aggregation.json",
+    "original_syntax_base": 235,
+    "corrected_syntax_base_expected": 234,
+    "primary_semantic_matches_unchanged_expected": {
+      "base": 5,
+      "adapted": 189
+    },
+    "timing": "Offline after generation; disclosed bug fix, not silent preregistration rewrite",
+    "selection_recheck": {
+      "joint_counts_unchanged": true,
+      "selected_step_unchanged": 1500,
+      "scores": [
+        [
+          250,
+          0.41,
+          0.86,
+          0.5901639344262295
+        ],
+        [
+          500,
+          0.59,
+          0.92,
+          0.7129337539432178
+        ],
+        [
+          750,
+          0.54,
+          0.92,
+          0.6312292358803987
+        ],
+        [
+          1000,
+          0.64,
+          0.95,
+          0.7344262295081967
+        ],
+        [
+          1250,
+          0.74,
+          0.93,
+          0.8269230769230769
+        ],
+        [
+          1500,
+          0.77,
+          0.97,
+          0.830670926517572
+        ]
+      ]
+    }
+  },
+  "tests": "11focusedCPUtests passed; no historical/full test suite repeated",
+  "private_evidence_sha256": {
+    "data-v2/manifest.json": "5aa415cf9d276a8ffa147b1999ab40e1cd68b0f1537e8f7fb02727b0e3870c0e",
+    "data-v2/train.json": "1e405b5fb9ec883dffccc49a4aa50bfc12f6ab1eadd9e82ed835d910dec24e4e",
+    "data-v2/selection.json": "374a9d6bb8bb5380acbb4c6039b35c3b0a1184342423c39ffe3917e0d896f06a",
+    "data-v2/comparison.json": "394a31e0f2c21fdff0142ae6b3c8169e757aa4c20aa7756d6c6eb513167d3fc6",
+    "data-v2/conversion.json": "c7d606e6c8df34c6b0aba158808504b84c8652cc231ebbcb63d5d5324c29be7c",
+    "pilot/events.jsonl": "6e1243387588de9fb385a2ce095a53a565ecb7e4db102933bb13f62cd3b15e97",
+    "pilot/result.json": "a6601c58a8f32816d4dc2431f2cca1084b82d4a723d814424de0a21b3abfe7be",
+    "paired-result.json": "5cee22969bbdb7e6c3e3282d4a2e73fea1f2cceaf71724946af23508d86ea80b",
+    "paired-result-original-aggregation.json": "4b06516e3002b989a7fa439ca99dfcc1693e1ac9f431d2a8726ac2ca2ae3fc7d",
+    "independent-score.json": "d0b3ce7ef321a47f3888d9e50697ddb31c9a43b2205fbe25b55fd6ca73f0ea75",
+    "continuation/result.json": "ef74ee82bfa50b5b7080114612c4296b167819ebbac3bf38e7272dd2e7ab2b09",
+    "continuation/fresh-reload.json": "972823383f9a5796670d4c46a9a179fa521b6a4934b0380c9aaf03a6a45f73ba",
+    "continuation/training-integrity.json": "63e5141ce4ea9f58883a9544278803371d5f01a7b0e628f074856b399ba6b19c",
+    "continuation/failure-analysis.json": "f910cc7488aad125e82c34767eebf6042e26cbf6b9f7d51c067f57419e912e4f",
+    "continuation/scoring-correction.json": "e0bba8acd1737a2f2e0057a4c1f04d359168fcf9deae4a20fdf461b6512ed78b",
+    "continuation/review-reconciliation.json": "f537b5d3b989bcd6eb6e9e79db0a9edacaa8cc8e1c3a43217148f1979adb4558",
+    "continuation/source-terms.json": "1de071b2184a43bcd7d3b50eed52e2aca88337f2a736fa668a46bc26d360a3d3",
+    "continuation/experiment-plan.json": "9a05dbbb94a1f5cb0106f03ecfb538bbd020f939c3669eecf9301bc2a6fa6574",
+    "continuation/sequence-events.jsonl": "1ec09be7e719884dc596ccc87ade7b0fdf25b638a11c41e02816b6ea5d5b5c23"
+  },
+  "source_files_sha256": {
+    "verify_functiongemma_m22_step2.py": "706200df59daf7261de61f4aa562d4418540272e75dc740e754565f9c7ee8bcf",
+    "score_functiongemma_m22.py": "bfd38691c9f0db7de35b4d06566db31234dc8c40e33cfabe20ba989ced65f829",
+    "prepare_functiongemma_m22.py": "ed4e7e124c81e60ef9e9d538e0183deef58119df9c83b15cfffc97f874a638dc",
+    "recover_functiongemma_m22.py": "f85876ae79d27cd7dbbd9707eba6467a5718fc2167099c0d95427b40efbfee64",
+    "score_functiongemma_m22_independent.py": "5cf78a659dd61908f77996f6f1fe58a1dfc36e11319caa994a7b310fed318918",
+    "diagnose_functiongemma_m22.py": "73676ca38349348e9a462a44ee9433d6d3e2e2037a91ce5d70c46efa595a95c5",
+    "functiongemma_m22.py": "eed3b737eed80a2e05493fa1dd829a23b57994b9b880a4295bed59a97e3c4f5d",
+    "smoke_functiongemma_m22.py": "5c94076af02b3842691de312595cf005fd04070ff953e63a017511ee7c8ce17e",
+    "compare_functiongemma_m22.py": "394d96d956bed8b38a04cc4ffee5a5cb498f00f7544085dab7d8bedc37c881e5"
+  },
+  "limitations": [
+    "63% strict complete accuracy falls below80% objective",
+    "Agent-converted training-source dev comparison, not independent human/official TOPv2 benchmark",
+    "Verbatim case/preposition/boundary exact match penalizes some semantically equivalent values; same policy both conditions",
+    "Selection100cases, comparison300in142templatefamilies; heuristic family grouping and possible pretraining contamination",
+    "Native zero-shot comparator only; not strongest prompted/few-shot baseline",
+    "Unsupported/clarification behavior not trained; adapted emits accepted supported call on8of12constructed negative cases",
+    "Exact source terms unresolved; private research only, no data/adapter redistribution claim",
+    "Original smoke failure and post-generation scoring corrections disclosed; frozen originals preserved",
+    "Checkpoint state saved and integrity checked; no interruption/resume of the actual1500pilot was exercised"
+  ],
+  "next_action": "Independent engineering review of completed pilot and failure cases before separately authorizing any targeted data revision, training or integration. No automatic second experiment."
+}

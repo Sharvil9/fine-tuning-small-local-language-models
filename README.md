@@ -4,19 +4,28 @@ This independent public history begins with a reviewed snapshot of an existing
 locally developed project. Original private Git history is not included.
 Original code is MIT; third-party material keeps its own terms. See
 [publication notes](PUBLICATION-NOTES.md) and [notices](THIRD_PARTY_NOTICES.md).
-FunctionGemma reminder specialization is an incomplete experiment: the M22
-compatibility smoke failed after two valid LoRA updates. No pilot or paired
-quality result is available. See evidence/m22-functiongemma.md.
+Current experiment status and measured limitations are recorded in the README
+and evidence reports. Source publication does not include datasets or trained
+experimental adapters.
 
 # Fine-Tuning Small Local Language Models
 
-**Experimental M22 status:** FunctionGemma reminder specialization is blocked
-before its pilot. Two genuine BF16 LoRA updates produced an intact, independently
-reloaded adapter with changed logits; three subsequent smoke updates violated
-the intended frozen-base boundary. The five-update limit is exhausted. There
-are no FunctionGemma paired accuracy results or reminder demo yet. See the
-[M22 execution record](evidence/m22-functiongemma.md). The historical M13 release
-and demonstration below remain unchanged.
+**FunctionGemma M22 pilot completed:** a separate native reminder specialist
+trained on 1,500 examples reached **63.00% strict complete match versus 1.67%**
+pretrained on a frozen 300-case comparison (+61.33 pp; paired 95% CI [53.19, 67.94]).
+The goal of 80% remains unmet, and unsupported/clarification diagnostics worsened.
+This is a private experimental adapter, not a replacement for the historical
+M13 release below. See [M22 results](evidence/m22-results.md).
+
+Live native comparison from the canonical checkout with private pilot assets:
+
+```sh
+rtk proxy .m15-validation/venv/bin/python scripts/compare_functiongemma_m22.py "Delete the reminder to return the camera"
+```
+
+It loads base then adapter sequentially and shows real raw/parsed output,
+validation and latency. No reminder or embedded task is executed. Pilot datasets
+and adapters are not distributed in the public source repository.
 
 Project 01 specializes a local **Gemma 3 4B Instruct** model for English intent
 classification and verbatim slot extraction. It demonstrates genuine 4-bit
