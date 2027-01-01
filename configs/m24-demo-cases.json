@@ -1,0 +1,12 @@
+{
+  "provenance": "Agent-authored labeled demonstrations frozen before M24 generation. All are non-executing and separate from benchmark selection.",
+  "examples": [
+    {"text": "Please draft a reminder for me to check the telescope battery on Thursday afternoon.", "reference": {"operation": "draft_reminder", "arguments": {"task": "check the telescope battery", "when": "on Thursday afternoon"}}},
+    {"text": "Please draft a reminder for me on Thursday afternoon.", "reference": {"operation": "request_clarification", "arguments": {"field": "task"}}},
+    {"text": "Please find my existing reminder entries.", "reference": {"operation": "find_reminders", "arguments": {}}},
+    {"text": "Remove the reminder I have in mind; I have not identified it.", "reference": {"operation": "request_clarification", "arguments": {"field": "task"}}},
+    {"text": "Cancel the reminder to inspect the tent poles.", "reference": {"operation": "preview_removal", "arguments": {"task": "inspect the tent poles"}}},
+    {"text": "Do not create a reminder to inspect the tent poles.", "reference": {"operation": "unsupported_request", "arguments": {}}},
+    {"text": "Remind me to read the novel Tomorrow at Dusk.", "reference": {"operation": "draft_reminder", "arguments": {"task": "read the novel Tomorrow at Dusk"}}}
+  ]
+}

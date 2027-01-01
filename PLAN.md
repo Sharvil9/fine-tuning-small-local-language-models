@@ -1,5 +1,25 @@
 # Project 01 plan
 
+**M24 complete — CORRECT; no promotion.** One continued LoRA pass consumed all
+2,200 unique records from M23 step 3,000 with fresh Adam. A zero-update
+initialization failure and its narrow base-key alias correction are preserved;
+the original calendar deadline was never reset. All numerical, masking and
+base-integrity checks passed across the optimizer trajectory.
+
+No checkpoint passed every hard gate. Registered diagnostic fallback selected
+final step 2,200. Fresh supported300: M23 162 → M24 155, −2.33 pp,
+95% paired interval [−7.67, +3.00], 30 corrections/37 regressions. Constructed
+clarification100: 1 → 98; supported over-rejection 14.33% → 23%. Supported80%,
+over-rejection5% and promotion requirements fail. All three frozen comparisons,
+independent CPU reproduction, exact-order/checkpoint audit and seven live triples
+are complete. Twenty-one focused checks passed; historical suites were not rerun.
+
+Keep M23 as reference and M24 as diagnostic. Review false clarification and
+independently adjudicate contrasts before authorizing further model development.
+Do not relaunch either driver, consume unused cap headroom, regenerate saved
+benchmarks, execute actions or begin M25. [Report](evidence/m24-results.md),
+[contract](docs/m24-reminder.md), HANDOFF and private completion record.
+
 **M23 complete — stop for independent review.** Exactly one fresh-base BF16
 FunctionGemma pass completed 3,574 unique records in frozen order without
 training interruption/restart. Eight scheduled archives retained; selection

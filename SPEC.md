@@ -1,6 +1,22 @@
 # Project 01 specification
 
-**Latest experiment: M23 complete, stop for review.** One fresh-base BF16
+**Latest experiment: M24 complete, diagnostic only.** The five-tool reminder
+contract, native prompts, decoding and strict scoring remain unchanged. A single
+2,200-record continuation from M23 step 3,000 used fresh Adam and hard checkpoint
+eligibility. No checkpoint qualified; final step 2,200 was selected only by the
+predeclared diagnostic fallback. It is not a replacement release.
+
+The fresh 500-case paired comparison contains 300 supported, 100 clarification
+and 100 unsupported cases. M23 → M24 supported exact match 54.00% → 51.67%,
+−2.33 pp [−7.67, +3.00]; clarification 1% → 98% on entirely constructed cases,
+over-rejection 14.33% → 23%. The positive extraction-improvement requirement
+failed. No independent human benchmark or action-level reliability is claimed.
+[M24 report](evidence/m24-results.md) defines full metrics, failed gates, temporal
+budget, preserved initialization correction and private artifact identities.
+The new native CLI exposes pretrained/M23/M24 and labeled non-executing contrasts;
+the historical MASSIVE Lab remains unchanged. Stop before any M25 or extra run.
+
+**Historical experiment: M23 complete.** One fresh-base BF16
 FunctionGemma LoRA pass completed 3,574 unique records; selected step 3,000.
 The original reminder functions retain their signatures, with native
 `request_clarification(field=task|operation)` and `unsupported_request()` added.

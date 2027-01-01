@@ -19,6 +19,18 @@ reusable MLOps platform.
 
 ## Current technical boundary
 
+M24 is COMPLETE. Exactly 2,200 unique continued LoRA updates from M23step03000
+with fresh Adam; no eligible checkpoint. Finalstep02200 is a diagnostic fallback,
+SHA0d1a3631ce88db7465991061a304beed0139060ea4ce3c2c70c6d647937667a9.
+Fresh supported exact54.00%→51.67%, paired[-7.67,+3.00]pp; constructed clarification
+1%→98%, over-rejection14.33%→23%. No promotion. Read evidence/m24-results.md/json
+and HANDOFF. Original zero-update initialization failure/corrections and all
+M22/M23 histories are preserved. Calendar deadline was retained; real pass,
+paired/independent scoring and7live triples completed. No model process remains.
+Do not relaunch drivers, regenerate completed cases, use remaining cap headroom,
+run a second pass/smoke, begin M25 or execute real actions. Exact next is owner/
+independent review. Use established separate reviewed source publication only.
+
 M21 is complete: independent public snapshot plus FunctionGemma270M-first
 feasibility investigation. Preserve canonical Git and historical MASSIVE runtime;
 public updates use the isolated exporter/repository, never canonical private refs.
@@ -29,7 +41,7 @@ targets failed: supported below80%, clarification0/100. Unsupported rawactivatio
 0/100 does not establish ambiguity reliability. Read evidence/m23-results.md/json.
 M22 remains frozen historical reference. Never repeat M22 training/evaluation,
 use its comparison/selection families for training or initialize M23 from its
-adapter. No M24/secondM23run/extraepoch, model migration or actual actions.
+adapter. No secondM23run/extraepoch, model migration or actual actions.
 Read HANDOFF and actual processes before continuation. Completed persistent
 sequence/finish drivers, training, saved predictions and live demos must not be
 repeated on generic continue. Stop for independent review before new model work.

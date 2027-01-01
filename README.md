@@ -10,6 +10,36 @@ experimental adapters.
 
 # Fine-Tuning Small Local Language Models
 
+**M24 continued training is complete; the new adapter is not promoted.** On a
+fresh paired comparison, M23 → M24 supported exact match was **162/300 → 155/300
+(54.00% → 51.67%)**, difference **−2.33 pp [−7.67, +3.00]**. Clarification rose
+**1/100 → 98/100** on agent-constructed cases, while supported over-rejection
+rose **14.33% → 23.00%**. Explicit unsupported accuracy also fell **96% → 88%**,
+despite zero unsupported supported-call activations. No checkpoint passed all
+hard selection gates; final step 2,200 is a labeled diagnostic fallback.
+
+The single continued BF16 LoRA pass completed 2,200 unique records from M23 step
+3,000 with fresh Adam. All base/masking/numerical guards passed after a preserved
+zero-update initialization correction. The calendar deadline was retained.
+M23 remains the native reference; the historical MASSIVE Lab still uses M13.
+[M24 results](evidence/m24-results.md), [aggregate evidence](evidence/m24-results.json),
+[registered contract and selection](docs/m24-reminder.md).
+
+Try the live pretrained → M23 → M24 comparison with existing private assets:
+
+```sh
+rtk proxy .m15-validation/venv/bin/python scripts/compare_functiongemma_m24.py --list-examples
+rtk proxy .m15-validation/venv/bin/python scripts/compare_functiongemma_m24.py --example 1
+rtk proxy .m15-validation/venv/bin/python scripts/compare_functiongemma_m24.py "Please show my existing reminder entries."
+```
+
+Omit arguments for interactive input. Raw outputs, parsed arguments, validation,
+latency, differences and the diagnostic status are visible. Only the predeclared
+agent-authored examples are scored; arbitrary input stays unscored. Seven live
+triples ran, including a temporal book-title failure. No reminders or embedded
+tasks execute. All training/evaluation records and adapters remain private.
+Stop for independent review; no further training or M25 is pending.
+
 **FunctionGemma M23 completed — partial development success.** A fresh-base
 BF16 LoRA pass consumed 3,574 unique records; semantic selection chose step
 3,000. On 400 fresh family-separated supported requests, M23 reached **67.25%**

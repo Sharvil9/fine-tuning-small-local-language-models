@@ -132,9 +132,44 @@ def interrupted(signum, _frame):
     raise InterruptedError(f"supervisor received {signal.Signals(signum).name}")
 
 
+class CalendarDeadline:
+    """Stop on either clock's limit; fail closed on a material backward clock step."""
+
+    def __init__(self, seconds, deadline_unix=None, calendar=None, monotonic=None):
+        self.calendar = time.time if calendar is None else calendar
+        self.monotonic = time.monotonic if monotonic is None else monotonic
+        self.calendar_start = self.calendar()
+        self.monotonic_start = self.monotonic()
+        self.seconds = seconds
+        self.deadline_unix = min(
+            self.calendar_start + seconds,
+            deadline_unix if deadline_unix is not None else self.calendar_start + seconds,
+        )
+
+    def sample(self):
+        now = self.calendar()
+        elapsed = self.monotonic() - self.monotonic_start
+        calendar_elapsed = now - self.calendar_start
+        reason = None
+        if now >= self.deadline_unix:
+            reason = "registered calendar deadline reached"
+        elif elapsed >= self.seconds:
+            reason = "monotonic time limit reached"
+        elif calendar_elapsed - elapsed < -5:
+            reason = "calendar clock regressed relative to monotonic time"
+        return {"calendar_unix": now, "calendar_elapsed_seconds": calendar_elapsed,
+                "elapsed_seconds": elapsed, "deadline_reason": reason}
+
+    def assert_open(self):
+        sample = self.sample()
+        if sample["deadline_reason"]:
+            raise TimeoutError(sample["deadline_reason"])
+        return sample
+
+
 def supervise(args):
-    start = time.monotonic()
-    calendar_start = time.time()
+    clock = CalendarDeadline(args.seconds, getattr(args, "deadline_unix", None))
+    calendar_start = clock.calendar_start
     peak = 0
     reason = error = None
     child = None
@@ -145,6 +180,7 @@ def supervise(args):
         raise ValueError("a new watchdog log is required")
     with args.log.open("x", encoding="utf-8") as log:
         try:
+            clock.assert_open()
             child = subprocess.Popen(args.command, start_new_session=True)
             append(
                 log,
@@ -159,15 +195,22 @@ def supervise(args):
                     "pressure_flags": {"normal": 1, "warning": 2, "critical": 4},
                     "system_free_percent_role": "telemetry only",
                     "calendar_start_unix": calendar_start,
+                    "deadline_unix": clock.deadline_unix,
+                    "clock_policy": "calendar deadline OR monotonic limit; backward discrepancy >5s stops",
                 },
             )
             while child.poll() is None:
+                timing = clock.sample()
+                if timing["deadline_reason"]:
+                    reason = timing["deadline_reason"]
+                    break
                 sample = sample_memory(child.pid)
-                elapsed = time.monotonic() - start
+                timing = clock.sample()
+                elapsed = timing["elapsed_seconds"]
                 peak = max(peak, sample["process_rss_bytes"])
-                append(log, {"stage": "sample", "elapsed_seconds": elapsed, **sample})
-                if elapsed > args.seconds:
-                    reason = "wall time limit"
+                append(log, {"stage": "sample", **timing, **sample})
+                if timing["deadline_reason"]:
+                    reason = timing["deadline_reason"]
                 elif sample["process_rss_bytes"] > args.rss_gib * 1024**3:
                     reason = "process tree RSS limit"
                 else:
@@ -183,17 +226,21 @@ def supervise(args):
             reason = (
                 "supervisor interrupted"
                 if isinstance(exc, (InterruptedError, KeyboardInterrupt))
-                else "monitoring failure"
+                else str(exc) if isinstance(exc, TimeoutError) else "monitoring failure"
             )
             if child is not None:
                 code = stop_child(child)
+        timing = clock.sample()
+        if timing["deadline_reason"] and reason is None:
+            reason = timing["deadline_reason"]
         summary = {
             "exit_code": code,
             "stop_reason": reason,
             "error": error,
             "peak_process_tree_rss_bytes": peak,
-            "elapsed_seconds": time.monotonic() - start,
-            "calendar_elapsed_seconds": time.time() - calendar_start,
+            "elapsed_seconds": timing["elapsed_seconds"],
+            "calendar_elapsed_seconds": timing["calendar_elapsed_seconds"],
+            "deadline_unix": clock.deadline_unix,
             "rss_note": "RSS is approximate and excludes some MLX/GPU allocations",
         }
         append(log, {"final": summary})
@@ -213,6 +260,7 @@ def main():
     parser.add_argument("--log", type=Path, required=True)
     parser.add_argument("--seconds", type=int, required=True)
     parser.add_argument("--rss-gib", type=int, default=16)
+    parser.add_argument("--deadline-unix", type=float)
     parser.add_argument("command", nargs=argparse.REMAINDER)
     args = parser.parse_args()
     if not args.command or not 0 < args.seconds <= 10800 or args.rss_gib <= 0:

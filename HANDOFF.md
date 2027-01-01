@@ -1,5 +1,43 @@
 # Project 01 handoff
 
+## M24 COMPLETE — CORRECT; no promotion; stop for review
+
+All authorized phases completed; no model process remains. One optimizer trajectory
+consumed exactly2,200/2,200unique frozen records after a preserved ZERO-update
+initialization failure. The guard correction maps42known LoRA wrapper keys before
+comparing all236base arrays. FreshAdam had168zero moment arrays/counter0;
+84LoRA tensors/632832params changed. All losses, gradient norms and masks passed.
+Original calendar deadline was retained. Successful training1339.882s calendar/
+monotonic; registered training window1532.781s including correction; peakMLX1.785GiB.
+Startup telemetry had1critical/2warning samples,427normal; no resource-stop trigger.
+
+NO checkpoint passed every hard gate. Registered diagnostic fallback selected
+FINALstep02200 SHA0d1a3631ce88db7465991061a304beed0139060ea4ce3c2c70c6d647937667a9.
+M23startingstep03000 remains unchanged SHA
+ad98fdc76c629137a03eb3f274069dc34b3739dab7e90a0de7554814c98d1e86.
+Fresh supported300:M23 162(54%)→M24 155(51.67%),−2.33pp95%[-7.67,+3.00],
+30corrections/37regressions. Clarification1→98/100(all constructed),overrejection
+14.33%→23%; explicitunsupported96→88/100 despite rawFA4→0. No positive supported
+improvement or promotion. Keep M23 reference/M24diagnostic, preserve all archives.
+
+Three500case comparisons, independent CPU reparse/CI, exact ledger/checkpoint
+verification and7labeled live triples completed.21focused checks passed. No
+M24 interrupted optimizer recovery or independent human evaluation was exercised.
+Reports:evidence/m24-results.md/json. Private evidence:runs/functiongemma-m24/,
+including training-integrity.json,paired-result.json,independent-score.json,
+model-phases-completed.json,original/amended manifests and initialization logs.
+Progress snapshots are archived in that run's handoff-progress-history.md.
+
+Source publication uses reviewed canonical commits and the established independent
+public checkout. Exact final commits/hashes/remote-tree verification and no-active-
+process state are in runs/functiongemma-m24/completion.json after finalization.
+If completion is absent, finish ONLY final docs/Git/privacy publication verification.
+Exact next after completion: owner/independent review of false clarification and
+reference quality before any new authorization. Do not relaunch sequence.py or
+continue_after_initialization.py, regenerate any saved prediction, run optimizer
+updates, spend remaining2400cap headroom, resume completed M24, or begin M25.
+No actual reminders/embedded tasks, public deployment or adapter distribution.
+
 ## M23 COMPLETE — CORRECT; stop for independent review
 
 All authorized model phases have exited0; no active FunctionGemma process found.
