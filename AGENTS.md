@@ -22,18 +22,22 @@ reusable MLOps platform.
 M21 is complete: independent public snapshot plus FunctionGemma270M-first
 feasibility investigation. Preserve canonical Git and historical MASSIVE runtime;
 public updates use the isolated exporter/repository, never canonical private refs.
-M22 is COMPLETE: corrected recovery, one fresh-base FunctionGemma BF16 LoRA
-pilot 1,500, frozen paired 300, independent offline reproduction and live CLI.
-Stop for independent review; no second pilot, continued training or historical
-holdout access. Keep raw/converted TOPv2 data and all experimental adapters/
-optimizer states private. Canonical MASSIVE M13 release remains unchanged.
-Use scripts/compare_functiongemma_m22.py for live native comparison and
-scripts/score_functiongemma_m22.py for corrected offline aggregation; original
-frozen helper remains as-executed evidence. Read HANDOFF and m22-results.
-Never repeat prior smoke, extra recovery update, completed training or saved
-comparison predictions. Real-world reminder actions remain unauthorized.
+M23 is COMPLETE: one fresh-base FunctionGemma BF16 LoRA pass,3574unique updates,
+selectedstep03000, fresh family-separated A/B/S/O/C evaluation and liveCLI.
+Primary supported improvement passed:56.50%→67.25%,+10.75pp[6.01,15.49]. Practical
+targets failed: supported below80%, clarification0/100. Unsupported rawactivation
+0/100 does not establish ambiguity reliability. Read evidence/m23-results.md/json.
+M22 remains frozen historical reference. Never repeat M22 training/evaluation,
+use its comparison/selection families for training or initialize M23 from its
+adapter. No M24/secondM23run/extraepoch, model migration or actual actions.
+Read HANDOFF and actual processes before continuation. Completed persistent
+sequence/finish drivers, training, saved predictions and live demos must not be
+repeated on generic continue. Stop for independent review before new model work.
+Use existing84LoRA/632832params frozen-base guards and memory supervisor. Keep
+all datasets, synthetic records, trained weights, optimizer states and logs
+private; only reviewed source/aggregate reports use the separate public exporter.
 
-The active task is English MASSIVE 1.1 intent classification and verbatim slot
+The historical released Lab task is English MASSIVE 1.1 intent classification and verbatim slot
 extraction using Gemma 3 4B IT and its pinned 4-bit MLX text conversion,
 `mlx-community/gemma-3-text-4b-it-4bit`, revision
 `4f665a4c50ecfe4ecdc34056ab52fe3e3c4abf9e`. The selected adapter is M13
@@ -49,9 +53,10 @@ The `project01` Python import namespace is retained.
 - M19 is complete: professional documentation and isolated-source CLI/API/browser
   checks of M13 are recorded. Preserve frozen inference/scoring, identities and
   saved smokes; do not repeat them on a generic continue. Stop for owner review.
-  No training, new official-test evaluation, public distribution, remote push,
-  tag creation or downstream action is authorized. The release tag is proposed
-  only; see `docs/release.md` and the current handoff.
+  Its original publication restriction was superseded by the M21 separate-source
+  publication authorization. No new official-test evaluation, model-artifact
+  distribution, tag change or downstream action is authorized. Preserve the
+  published historical tag; see `docs/release.md` and the current handoff.
 - M18 is closed after a resource stop at 600 consumed updates, with only step
   400 durable. Never resume/replay the 200 spent updates after that checkpoint
   or start a replacement run. No newly trained checkpoint passed selection

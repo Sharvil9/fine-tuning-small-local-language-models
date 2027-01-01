@@ -1,5 +1,23 @@
 # Project 01 specification
 
+**Latest experiment: M23 complete, stop for review.** One fresh-base BF16
+FunctionGemma LoRA pass completed 3,574 unique records; selected step 3,000.
+The original reminder functions retain their signatures, with native
+`request_clarification(field=task|operation)` and `unsupported_request()` added.
+All fields and supported/negative boundaries are fixed in
+[the M23 contract](docs/m23-reminder.md). No scheduling, date resolution,
+reminder modification or other effects are implemented or authorized.
+
+Fresh comparison: 400 supported plus 100 unsupported plus 100 clarification
+requests, disjoint source/normalized-text/unified families from training and
+selection. M22/common versus M23/common supported exact match 56.50%→67.25%,
++10.75 pp, paired family interval [6.01,15.49]; primary checks pass. The 80%
+supported and 85% clarification targets fail (clarification 0/100). Unsupported
+raw activation 0/100 does not establish ambiguity reliability. Natural and
+constructed negatives are reported separately. No independent human evaluation.
+See [M23 results](evidence/m23-results.md) and machine-readable aggregates.
+No second M23 run, extra epoch, M24 or release promotion is authorized.
+
 M22 completed one private native FunctionGemma reminder pilot: draft_reminder,
 find_reminders and preview_removal(task required except search; when optional),
 all values verbatim, no effects. 1,500 fresh-base BF16 LoRA updates, max 332 tokens,
@@ -7,14 +25,15 @@ selected step 1,500; frozen 300-case strict complete match 63.00% vs 1.67% base.
 Native-one-call-v1.1 rejects multiple calls; corrections and original artifacts
 are preserved. CLI is review-only; validation does not imply correctness.
 Unsupported handling is not reliable. Read [M22 results](evidence/m22-results.md).
-Stop after pilot/evaluation/demo; no second experiment or historical release change.
+Its historical artifacts remain frozen; M23 is a separately authorized experiment
+and does not change the historical release.
 
 M21 establishes independent public source publication and a FunctionGemma270M-first
 future direction integrating Group A. The proposed service-request workflow and
 native tool-call contract are investigation outputs, not an approved application.
-BF16 artifact/tokenizer and static backend support were inspected; genuine
-FunctionGemma model adaptation remains unverified and requires separate M22
-authorization. Historical M13/M14 inference below remains frozen and usable.
+At M21, BF16 artifact/tokenizer and static backend support were inspected;
+genuine FunctionGemma model adaptation was subsequently verified in M22/M23.
+Historical M13/M14 inference below remains frozen and usable.
 
 **Current release task (M19).** Project 01 is a local English MASSIVE
 intent classifier and slot extractor using Gemma 3 4B and the fixed M13

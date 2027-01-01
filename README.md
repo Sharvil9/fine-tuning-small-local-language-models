@@ -10,6 +10,37 @@ experimental adapters.
 
 # Fine-Tuning Small Local Language Models
 
+**FunctionGemma M23 completed — partial development success.** A fresh-base
+BF16 LoRA pass consumed 3,574 unique records; semantic selection chose step
+3,000. On 400 fresh family-separated supported requests, M23 reached **67.25%**
+versus M22's **56.50%** under the identical five-tool contract: **+10.75 pp**,
+paired 95% family interval **[6.01,15.49]**, 63 corrections/20 regressions.
+Argument F1 increased from 65.80% to 75.56%. All primary improvement checks pass.
+
+Practical readiness remains unmet: supported accuracy is below 80% and exact
+clarification is **0/100**. Unsupported raw false activation was **0/100**, with
+98 correct explicit unsupported outcomes, but 75 clarification requests still
+produced supported calls (46 accepted by validation). Syntax was 600/600;
+validation does not establish correctness. Negative cases mix natural and
+agent-constructed examples, without independent human annotation. M23 is not
+promoted to an application release. [Results/configuration](evidence/m23-results.md),
+[aggregate evidence](evidence/m23-results.json), [contract](docs/m23-reminder.md).
+
+Compare real pretrained → M22 → M23 outputs sequentially from the canonical
+checkout with the existing pinned base and private M22/M23 assets:
+
+```sh
+rtk proxy .m15-validation/venv/bin/python scripts/compare_functiongemma_m23.py "Remind me to mail the insurance form on Friday"
+```
+
+Omit the request for interactive input. The CLI shows raw native output, parsed
+arguments, structural errors, model differences and generation/whole-condition
+latency. Unlabeled requests remain unscored; no reminder or embedded task runs.
+All five live comparison requests completed. Model artifacts and datasets are
+not distributed with source. Stop for independent review; no further experiment
+or M24 is running or automatically authorized. Historical M13 remains the
+MASSIVE Lab model below, and M22 evidence remains unchanged.
+
 **FunctionGemma M22 pilot completed:** a separate native reminder specialist
 trained on 1,500 examples reached **63.00% strict complete match versus 1.67%**
 pretrained on a frozen 300-case comparison (+61.33 pp; paired 95% CI [53.19, 67.94]).
@@ -254,12 +285,12 @@ Git objects and model artifacts. Model/data conditions remain separate; see
 [third-party notices](THIRD_PARTY_NOTICES.md). Publication verification is recorded
 in M21 evidence. Deployment and trained-artifact distribution are not authorized.
 
-The next approved direction is FunctionGemma270M with the five Group A
-capabilities. Feasibility investigation followed verified source publication; metadata and
-native tokenizer checks passed, but actual FunctionGemma loading/training remains
-unverified. See [M21 publication](evidence/m21-a-publication.md) and
-[FunctionGemma investigation](evidence/m21-b-functiongemma.md). No new
-specialization or practical workflow is implemented.
+M21's FunctionGemma investigation was followed by genuine BF16 LoRA reminder
+specialization in M22 and M23. Their results above supersede its feasibility-only
+status; the broader five-capability proposal remains unimplemented. See
+[M21 publication](evidence/m21-a-publication.md) and the historical
+[FunctionGemma investigation](evidence/m21-b-functiongemma.md). Reminder inference
+is review-only and performs no external actions.
 
 Earlier [Spider Text-to-SQL work](evidence/independent-engineering-review-20261110.md)
 is preserved as an unsuccessful specialization: execution accuracy changed

@@ -1,5 +1,5 @@
 {
-  "canonical_commit": "8b8f303068e4841e44159f1764d1e4346433dde8",
+  "canonical_commit": "629bc0af9327dbf5d03aa3b45941958662efe6ca",
   "publication_history": "independent reviewed snapshot, never canonical refs",
   "files": [
     {
@@ -16,14 +16,14 @@
     },
     {
       "path": "AGENTS.md",
-      "canonical_sha256": "fa06ea0ef7d743c6b3907a3f56f0d670ced439d435c2935b31ec134a5aad44e9",
-      "public_sha256": "7b42e88b9fef6f1928e1fa0c9011502cd6ad3ecd2576af2c7cad67d8f2927e7c",
+      "canonical_sha256": "443de4fbae3b8507111a3aca55c1c6f82ae7f27edea17ca3281fa7bec76f3205",
+      "public_sha256": "59c9e962ec29665f3305f3606761389fde70b7fe461f6110746f15b3ced202fe",
       "changed_for_publication": true
     },
     {
       "path": "HANDOFF.md",
-      "canonical_sha256": "823eda922a7e76b540dc200ae0d4442f5861214e923749f10ff87e1afc1218c2",
-      "public_sha256": "823eda922a7e76b540dc200ae0d4442f5861214e923749f10ff87e1afc1218c2",
+      "canonical_sha256": "078e58389598a1749bda85ca8c3fad5968c4b83def07e709f267eef8d7ac8655",
+      "public_sha256": "078e58389598a1749bda85ca8c3fad5968c4b83def07e709f267eef8d7ac8655",
       "changed_for_publication": false
     },
     {
@@ -34,20 +34,20 @@
     },
     {
       "path": "PLAN.md",
-      "canonical_sha256": "79031a9bdad634177fe3f45da0fc4e302ffacd7f1f89c4b9daba63f21d9a54da",
-      "public_sha256": "79031a9bdad634177fe3f45da0fc4e302ffacd7f1f89c4b9daba63f21d9a54da",
+      "canonical_sha256": "d3c2d54167864815971d02d30a5ddc72ecef8e256f90217016f02e99835d80ee",
+      "public_sha256": "d3c2d54167864815971d02d30a5ddc72ecef8e256f90217016f02e99835d80ee",
       "changed_for_publication": false
     },
     {
       "path": "README.md",
-      "canonical_sha256": "5ba66c1e3605f55a8950460ecb8354d963db90f955df6aa3e5cd16103aacea6e",
-      "public_sha256": "0dba17d7c5f1d72c04b76a866410290df645091a94072fe4e7041d0699ea09a8",
+      "canonical_sha256": "a6dfa9c373571e0019199a60ff83ad8076100bc74442ec4ac343f9986a70fdf6",
+      "public_sha256": "cbff521d3a13108a94289d0e9b24e45b9a9424999b08170740395285f810f206",
       "changed_for_publication": true
     },
     {
       "path": "SPEC.md",
-      "canonical_sha256": "4d799c21d50eeeecd97385220a0fbd1ee7e31661938e1beff40d951fd94c6414",
-      "public_sha256": "4d799c21d50eeeecd97385220a0fbd1ee7e31661938e1beff40d951fd94c6414",
+      "canonical_sha256": "9f29b2ecae6b9c3fd7179ddea38660fa4ef228865b0438f5040fd40fd144778f",
+      "public_sha256": "9f29b2ecae6b9c3fd7179ddea38660fa4ef228865b0438f5040fd40fd144778f",
       "changed_for_publication": false
     },
     {
@@ -126,6 +126,12 @@
       "path": "docs/m18-nlu.md",
       "canonical_sha256": "29ba1dcda364398df190d19d65d50fcb2f25939dcd7d375f87dc81273149bdc7",
       "public_sha256": "29ba1dcda364398df190d19d65d50fcb2f25939dcd7d375f87dc81273149bdc7",
+      "changed_for_publication": false
+    },
+    {
+      "path": "docs/m23-reminder.md",
+      "canonical_sha256": "b22eeecc59c91321ff2ada4a269af2996d6a567bcea9c7e01ab707f0c4246e08",
+      "public_sha256": "b22eeecc59c91321ff2ada4a269af2996d6a567bcea9c7e01ab707f0c4246e08",
       "changed_for_publication": false
     },
     {
@@ -501,6 +507,18 @@
       "changed_for_publication": false
     },
     {
+      "path": "evidence/m23-results.json",
+      "canonical_sha256": "6a897afda0d987d603e11ffe7cbd8af64456cb9168a7acc014782b1766e4413b",
+      "public_sha256": "6a897afda0d987d603e11ffe7cbd8af64456cb9168a7acc014782b1766e4413b",
+      "changed_for_publication": false
+    },
+    {
+      "path": "evidence/m23-results.md",
+      "canonical_sha256": "c9604959736f4479676f0ca90e4bb51f327e6b8b8439600e441513a391bfbcda",
+      "public_sha256": "c9604959736f4479676f0ca90e4bb51f327e6b8b8439600e441513a391bfbcda",
+      "changed_for_publication": false
+    },
+    {
       "path": "evidence/main-experiment-review-20261110.md",
       "canonical_sha256": "e8fbd2037a5f6ceb80b3858c585b62273df4edf70b56fa07974979d9c49ab255",
       "public_sha256": "e8fbd2037a5f6ceb80b3858c585b62273df4edf70b56fa07974979d9c49ab255",
@@ -699,6 +717,12 @@
       "changed_for_publication": false
     },
     {
+      "path": "scripts/analyze_functiongemma_m23.py",
+      "canonical_sha256": "9abef8eb0b1d01e502804f8fa36ea789348d07a415c509244182bd5584d6716f",
+      "public_sha256": "9abef8eb0b1d01e502804f8fa36ea789348d07a415c509244182bd5584d6716f",
+      "changed_for_publication": false
+    },
+    {
       "path": "scripts/audit_dataset_integrity.py",
       "canonical_sha256": "ac08338ad181e7b5d561aa040f2293e8f2836704aa8e95a3c21a657c2ad8d5fb",
       "public_sha256": "ac08338ad181e7b5d561aa040f2293e8f2836704aa8e95a3c21a657c2ad8d5fb",
@@ -738,6 +762,12 @@
       "path": "scripts/compare_functiongemma_m22.py",
       "canonical_sha256": "394d96d956bed8b38a04cc4ffee5a5cb498f00f7544085dab7d8bedc37c881e5",
       "public_sha256": "394d96d956bed8b38a04cc4ffee5a5cb498f00f7544085dab7d8bedc37c881e5",
+      "changed_for_publication": false
+    },
+    {
+      "path": "scripts/compare_functiongemma_m23.py",
+      "canonical_sha256": "cf83a3c1cc5af8d7a98109afc1206e07187f44792c41de5fb27fced6463ebb5d",
+      "public_sha256": "cf83a3c1cc5af8d7a98109afc1206e07187f44792c41de5fb27fced6463ebb5d",
       "changed_for_publication": false
     },
     {
@@ -789,9 +819,21 @@
       "changed_for_publication": false
     },
     {
+      "path": "scripts/functiongemma_m23.py",
+      "canonical_sha256": "a5c2e6269681a9ef017e48ef311b4ec333ebeaf308800fc27d42411a5d53cd4c",
+      "public_sha256": "a5c2e6269681a9ef017e48ef311b4ec333ebeaf308800fc27d42411a5d53cd4c",
+      "changed_for_publication": false
+    },
+    {
       "path": "scripts/prepare_functiongemma_m22.py",
       "canonical_sha256": "ed4e7e124c81e60ef9e9d538e0183deef58119df9c83b15cfffc97f874a638dc",
       "public_sha256": "ed4e7e124c81e60ef9e9d538e0183deef58119df9c83b15cfffc97f874a638dc",
+      "changed_for_publication": false
+    },
+    {
+      "path": "scripts/prepare_functiongemma_m23.py",
+      "canonical_sha256": "73af1b6ed1b07c7a9252ec752476a93898e407ca79a3a4db00783de68e9167b7",
+      "public_sha256": "73af1b6ed1b07c7a9252ec752476a93898e407ca79a3a4db00783de68e9167b7",
       "changed_for_publication": false
     },
     {
@@ -939,6 +981,18 @@
       "changed_for_publication": false
     },
     {
+      "path": "scripts/score_functiongemma_m23.py",
+      "canonical_sha256": "392ee7bcdb2638bb7fa42561eb1d1216cbe7394c086fe627f9b46f94d401b1e4",
+      "public_sha256": "392ee7bcdb2638bb7fa42561eb1d1216cbe7394c086fe627f9b46f94d401b1e4",
+      "changed_for_publication": false
+    },
+    {
+      "path": "scripts/score_functiongemma_m23_independent.py",
+      "canonical_sha256": "040528875b5fec8cc5bebbd06ed215b20be5d47606294665774bc32e408836ac",
+      "public_sha256": "040528875b5fec8cc5bebbd06ed215b20be5d47606294665774bc32e408836ac",
+      "changed_for_publication": false
+    },
+    {
       "path": "scripts/score_massive_m13.py",
       "canonical_sha256": "a0d84a82d722fc2b67c6b4d6004a87bf997f6861f58378a068b0236ff14c7c90",
       "public_sha256": "a0d84a82d722fc2b67c6b4d6004a87bf997f6861f58378a068b0236ff14c7c90",
@@ -990,6 +1044,12 @@
       "path": "scripts/verify_functiongemma_m22_step2.py",
       "canonical_sha256": "706200df59daf7261de61f4aa562d4418540272e75dc740e754565f9c7ee8bcf",
       "public_sha256": "706200df59daf7261de61f4aa562d4418540272e75dc740e754565f9c7ee8bcf",
+      "changed_for_publication": false
+    },
+    {
+      "path": "scripts/verify_functiongemma_m23_state.py",
+      "canonical_sha256": "ec00c823a1a9bca996cde5c7fd928007661d07d67c6676dfcf1f60ff26166d45",
+      "public_sha256": "ec00c823a1a9bca996cde5c7fd928007661d07d67c6676dfcf1f60ff26166d45",
       "changed_for_publication": false
     },
     {
@@ -1140,6 +1200,18 @@
       "path": "tests/test_functiongemma_m22.py",
       "canonical_sha256": "f078f6fc0dbe1dbad99da1689b073d20a7b658833905b75fd4a1a5e4472158db",
       "public_sha256": "f078f6fc0dbe1dbad99da1689b073d20a7b658833905b75fd4a1a5e4472158db",
+      "changed_for_publication": false
+    },
+    {
+      "path": "tests/test_functiongemma_m23.py",
+      "canonical_sha256": "b2159a12800b8be00f33e2874954eaadb39735041f04520f854f340eeca57446",
+      "public_sha256": "b2159a12800b8be00f33e2874954eaadb39735041f04520f854f340eeca57446",
+      "changed_for_publication": false
+    },
+    {
+      "path": "tests/test_functiongemma_m23_independent.py",
+      "canonical_sha256": "77185939c4153959084fa188b0b925450b8abcc5835616fb2ef2381c8af76ff0",
+      "public_sha256": "77185939c4153959084fa188b0b925450b8abcc5835616fb2ef2381c8af76ff0",
       "changed_for_publication": false
     },
     {

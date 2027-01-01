@@ -1,5 +1,142 @@
 # Project 01 handoff
 
+## M23 COMPLETE — CORRECT; stop for independent review
+
+All authorized model phases have exited0; no active FunctionGemma process found.
+The original pass consumed exactly3574/3574 unique records without restart or
+resume. Selectedstep03000 adapterSHA
+ad98fdc76c629137a03eb3f274069dc34b3739dab7e90a0de7554814c98d1e86;
+finalstep03574 is retained separately. Frozen common-contract supported400:
+M22 226/400 versus M23 269/400, +10.75pp, paired218family95%interval
+[6.008249,15.485564],63corrections/20regressions. Independent CPU scoring
+reproduced all5conditions/peroperation counts and principal interval.
+M23 unsupported rawactivation0/100, explicitunsupported98/100; clarification
+0/100, including75supported proposals/46validatoraccepted. Supported67.25%
+and clarification miss practical targets: CORRECT, partial development success.
+
+Finishdriver83041 completed: verification-and-demo-completed.json records
+zero-update selectedadapter/Adam/RNG/cursor reload and5real A/B/C live requests.
+No M23 interrupted optimizer continuation was needed or executed. Every scheduled
+checkpoint reports all236base tensors unchanged and84LoRA tensors changed.
+Never rerun sequence.py, finish.py, training, completed predictions or live demos
+on generic continue. Historical M22/MASSIVE/Spider remain closed and unchanged.
+
+Report: evidence/m23-results.md/json. Final-artifact-verification.json verifies
+frozen prompt/source/data hashes, original M22 files and base file unchanged.
+Training pressure560normal samples; peakMLX1.826GiB. Monotonic1738.496seconds
+versus calendar13057.437seconds: nominal7200second calendar bound was not enforced;
+clock discrepancy cause unknown. Keep this limitation in review.
+
+Source delivery uses reviewed canonical commits and the existing independent
+privacy export/public repository; exact hashes/publication verification and final
+PIDs are recorded in runs/functiongemma-m23/completion.json after finalization.
+If that file is absent, finish only final Git/privacy publication verification,
+never model work. Exact next after completion: independent review of clarification
+and extraction limitations before any separate development authorization.
+No M24, further experiment, automatic promotion or external action.
+
+## M23 pass COMPLETE — selectedstep03000; Ccomparison running
+
+Original run completed3574/3574 unique ordered updates, no restart/resume despite
+chatinterruption. Runtime1738.496seconds, peakMLX1.826GiB. Lastdurable finalstep03574;
+selectedstep03000 under frozen formula, contains3000updates; finalweightsretained.
+SelectedadapterSHA ad98fdc76c629137a03eb3f274069dc34b3739dab7e90a0de7554814c98d1e86.
+All14focusedCPUtests passed; completeorder/finite/masking/checkpointcounter audit
+saved in M23/training-integrity.json. All8 archives intact,84F32LoRA/632832params,
+236base arrays compared unchanged eachscheduled save. No more training authorized.
+
+Existingdriver73951 now runs Ccomparison600 via supervisor82418. Do not duplicate
+or regenerate saved cases. After model_phases_completed, launch guarded
+rtk proxy .m15-validation/venv/bin/python runs/functiongemma-m23/finish.py
+under detached file-backed execution, persistingPID first. It only scores,
+independently reproduces, verifies selectedstate withZEROupdates, and runs5live
+A/B/Crequests. Then finalize evidence/docs/privacy publication; stop beforeM24.
+Comparison quality may now be read: selectedcheckpoint frozen. No dataset,
+prompt, scoring-rule, checkpoint-selection or model changes based on comparison.
+
+## M23 all3574 optimizer updates complete — final selection in progress
+
+Interruption did not terminate originaldriver73951 / supervisor76790. Verified
+3574completedupdate events; final eventstep3574 atelapsed1653.530seconds.
+No training replay/restart/additionalupdates. Final selection evaluation runs
+inside originaltrainer; result.json not yet finalized at this snapshot. All8
+scheduledarchives exist, includingstep03574. Continue existingdriver through
+selected Ccomparison600, then guardedfinish.py for offline/independent scoring,
+zero-update savedstatecheck and five live A/B/C demos. Do not relaunch model
+sequence/trainer. Read actual latest files/PIDs; state may be newer than snapshot.
+
+## M23 running — latest scheduled durable checkpoint step-02000
+
+Snapshot completed updates2382/3574; this is not live state. Read current
+M23/pilot/events.jsonl and activeprocesses before any action. Every-update rolling
+state retained; scheduled checkpoint hashes in M23/checkpoint-index.json.
+Originaldriver73951 and supervisor76790 continue the same pass. No replay/newrun.
+Baseline/control predictions complete, comparison scores unread. Model phases
+will run Ccomparison600 automatically after registered checkpoint selection;
+then invoke guarded M23/finish.py for offline/independent scoring, load-only
+state verification and five genuine A/B/C CLI requests. No optimizer updates
+in the finish driver. Finish/report/publish source only; stop beforeM24.
+
+## M23 first scheduled checkpoint durable — training continues
+
+Step00500 is atomically archived with adapter/Adam/RNG/cursor; its state confirms
+all236base tensors compared unchanged. SHA records in M23/milestones.jsonl.
+No failed finite/scope/masking/resource checks. Read live ledger for current
+cursor; the existingdriver73951/trainingsupervisor76790 remain authoritative.
+Continue original pass through3574; no duplicate process, tail replay or M24.
+Comparison metrics stay unread until selected checkpoint is frozen. Next complete
+Ccomparison/offlinescore/independentreproduction/liveCLI, then report and stop.
+
+## M23 TRAINING ACTIVE — baseline/control phases complete
+
+Existing driver73951 / training supervisor76790; do not duplicate or restart.
+All A/Bselection200, A/B/Scomparison600, Ooriginalschema400 completed with exit0.
+Newcomparison scores remain unread for training decisions. Fresh pass3574 is
+running; actual initial.json confirms freshbase/LoRA/Adam and zeroLoRA-B matrices.
+First100+updates have durable every-update rollingstate; no assertions failed,
+normal pressure. Inspect live events/current recovery cursor before any recovery.
+The prior launch/preparation entry below identifies frozen hashes and schedule.
+Next: monitor existing pass through8selection checkpoints and Ccomparison600;
+then score/reproduce offline, verify selected recovery state without extra updates,
+exercise live A/B/C comparisons, report/publishreviewedsource and stop beforeM24.
+Never replay ambiguous attempted tail or launch another substantive experiment.
+
+## M23 ACTIVE — persistent sequence launched, do not duplicate
+
+Driver PID73951; runs/functiongemma-m23/sequence.py. Read actual PIDs/events/
+outputs before continuing; no M23 training had begun at launch. Serial phases:
+A/B selection200 each; A/B/S comparison600 each; O originalschema M22 supported400;
+then ONE fresh-base pass3574; C comparison600. Model phases then stop for offline
+scoring/live CLI completion, already authorized. Never restart entire driver.
+Frozen manifestSHA e54a88f9616af5822681cd68e0c203629209232d5684d56e7723dd8f4bc4df8a.
+Data:3000natural positives (1100draft/1000search/900removal),574negative(400unsupported,
+174clarify),16.06%;699M22training IDs reused; allM22evalfamilies excluded. Fresh
+selection200/comparison600 (400supported+100unsupported+100clarify), all targeted
+counts met. Source/normalized/masked/generation families separated, including
+cross-origin natural/synthetic matches. No officialeval/test labels inspected.
+
+Real tokenizer checks complete, fullsequence maximum531; no target
+truncation. Newoutcomes request_clarification(field=task|operation) and
+unsupported_request() are explicit; terse search valid without filters; task-only
+draft valid without time. Strict scoring and selectionformula registered; no
+boundary normalization. A/B/C use identical newcontract; S strongerfrozenprompt;
+O preserves originalM22schema, supportedsubsetonly. Do not inspect new comparison
+scores for training decisions. No compatibility smoke or modeloptimizer updates
+outside authorizedpass. Every-update atomic rollingstate (last2 retained),500/final
+scheduledarchives,84LoRA/632832params guard,236base frozen;7200s trainingcap.
+
+Next: monitor existing sequence, keep durable state; finish offline pairedfamily
+bootstrap/independent reproduction and live three-modelCLI, report/publishreviewed
+source only, stop. M22/historicalartifacts unchanged. No secondM23run or M24.
+Plans/source snapshots/taxonomy/private data/terms records all under M23 runroot.
+
+Baseline milestone: A/B selection200 each and A/B/S comparison600 each are
+complete; O originalschema control is the current phase at this snapshot.
+Inspect sequence-events/PID before action; live progress may be newer. All
+completed supervisors exited0 with normal pressure/no swap growth. Newcomparison
+quality scores remain unread, not used for configuration or training decisions.
+Implementation/source commitdfbf866;14focusedCPUtests passed across scoped groups.
+
 ## M22 COMPLETE — stop for independent engineering review
 
 Read evidence/m22-results.md/json. Corrected recovery passed exactly one additional

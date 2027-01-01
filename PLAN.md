@@ -1,5 +1,24 @@
 # Project 01 plan
 
+**M23 complete — stop for independent review.** Exactly one fresh-base BF16
+FunctionGemma pass completed 3,574 unique records in frozen order without
+training interruption/restart. Eight scheduled archives retained; selection
+formula chose step 3,000. Fresh supported400: M22/common 226→M23/common269,
++10.75 pp, 95% paired218family interval [6.01,15.49], 63 corrections/20 regressions.
+Argument F1 65.80%→75.56%; primary checks pass. Unsupported raw activation0/100,
+explicit unsupported98/100; clarification0/100 including75 supported proposals
+and46 validator-accepted calls. Supported80% and clarification85% targets fail:
+CORRECT, partial development success, no application promotion.
+
+All five evaluation conditions, independent CPU reproduction, load-only saved
+state verification and five live A/B/C triples are complete. Fourteen focused
+CPU tests passed; no historical full-suite rerun. Model/data/adapter/raw evidence
+remain private. Reviewed source and aggregate reports use the established
+separate public history. [M23 report](evidence/m23-results.md),
+[contract](docs/m23-reminder.md), HANDOFF. Exact next decision: independent
+review before any further experiment or clarification-focused development.
+Never repeat completed training, predictions, sequence or finish drivers.
+
 **M22 complete — stop for independent review.** One fresh-base BF16 FunctionGemma
 LoRA pass consumed all 1,500 unique records; six durable checkpoints. Step 1,500
 won selection. Frozen 300-case paired strict exact match 5→189, +61.33 pp,
@@ -8,7 +27,7 @@ independently reproduced. Live CLI and 12 constructed negative diagnostics per
 condition ran. Negative handling worsened (accepted calls 2→8/12); 80% unmet.
 No automatic second pilot or effects. [Results](evidence/m22-results.md), HANDOFF.
 
-**Current milestone (M21) — publication verified; feasibility investigation complete.**
+**Historical milestone (M21) — publication verified; feasibility investigation complete.**
 Public independent source history is on Sharvil9/fine-tuning-small-local-language-models,
 main, historical snapshot/tag preserved. MIT original code, explicit third-party
 notices, privacy-safe exporter/hash mapping; original canonical ten commits and
