@@ -1,5 +1,18 @@
 # Project 01 specification
 
+**Current application: M25 FunctionGemma Adaptation Lab.** Localhost-only browser
+comparison, read-only original predictions plus separate edited previews, and
+private versioned human reviews. Live inference keeps the original five tools,
+pinned BF16 FunctionGemma base, M23 reference and M24 diagnostic adapters, native
+prompt and greedy decoding unchanged. Runs are isolated, supervised and serial.
+Blind references precede reveal; later versions and exploratory feedback retain
+post-prediction provenance. Strict primary exact match and explicit human-semantic
+judgments are separate. Unresolved references/imports/agent verification are
+identified rather than credited as prospective human evidence. All raw reviews,
+private queue data and artifacts remain outside public source. No training,
+time normalization or actions. [Guide](docs/functiongemma-lab.md),
+[evidence](evidence/m25-results.md). Owner evaluation is not yet performed.
+
 **Latest experiment: M24 complete, diagnostic only.** The five-tool reminder
 contract, native prompts, decoding and strict scoring remain unchanged. A single
 2,200-record continuation from M23 step 3,000 used fresh Adam and hard checkpoint
@@ -14,7 +27,8 @@ failed. No independent human benchmark or action-level reliability is claimed.
 [M24 report](evidence/m24-results.md) defines full metrics, failed gates, temporal
 budget, preserved initialization correction and private artifact identities.
 The new native CLI exposes pretrained/M23/M24 and labeled non-executing contrasts;
-the historical MASSIVE Lab remains unchanged. Stop before any M25 or extra run.
+the historical MASSIVE Lab remains unchanged. M25 above is separately authorized;
+no extra training run is authorized.
 
 **Historical experiment: M23 complete.** One fresh-base BF16
 FunctionGemma LoRA pass completed 3,574 unique records; selected step 3,000.

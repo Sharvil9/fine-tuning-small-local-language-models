@@ -27,6 +27,7 @@ project01 = "project01.intent_slots:main"
 project01-serve = "project01.nlu_server:main"
 project01-sql = "project01.cli:main"
 project01-lab = "project01.adaptation_lab:main"
+project01-function-lab = "project01.functiongemma_lab:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/project01"]

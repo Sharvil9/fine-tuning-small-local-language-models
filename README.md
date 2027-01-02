@@ -10,6 +10,33 @@ experimental adapters.
 
 # Fine-Tuning Small Local Language Models
 
+**M25 FunctionGemma Adaptation Lab is ready locally.** Compare real pretrained,
+M23 reference and M24 unpromoted outputs; inspect/edit a non-executing reminder
+preview; save blind references or clearly marked exploratory feedback privately.
+
+```sh
+rtk proxy .m15-validation/venv/bin/python scripts/run_functiongemma_lab.py --port 8770
+```
+
+Open **http://127.0.0.1:8770/**. Use the existing running instance if available.
+Choose one, two or all three models. Human review starts with zero owner labels;
+the private 48-input queue has no supplied gold answers. References, revisions,
+raw outputs, judgments and separate edits persist in
+`runs/functiongemma-lab/private/reviews.sqlite3`; exports are in its `exports/`
+directory. Nothing is automatically sent to training or executed as an action.
+[Operator guide and actual screenshots](docs/functiongemma-lab.md),
+[M25 executed evidence](evidence/m25-results.md).
+
+Verification completed 11 real predictions through the browser, restart/import
+persistence, and 32 focused/legacy Lab checks. Agent verification is separate from
+owner evaluation. No new model-quality or operational-safety claim is made.
+M23/M24 identities and the registered native prompt/decoding remain unchanged.
+No training, historical holdout generation or M26 occurred. Public source excludes
+private adapters, queue inputs and reviews; the command needs the existing local
+assets. The historical MASSIVE Lab remains available separately on port 8766.
+
+![Actual FunctionGemma model disagreement](docs/images/m25-live-comparison.jpg)
+
 **M24 continued training is complete; the new adapter is not promoted.** On a
 fresh paired comparison, M23 → M24 supported exact match was **162/300 → 155/300
 (54.00% → 51.67%)**, difference **−2.33 pp [−7.67, +3.00]**. Clarification rose
@@ -38,7 +65,8 @@ latency, differences and the diagnostic status are visible. Only the predeclared
 agent-authored examples are scored; arbitrary input stays unscored. Seven live
 triples ran, including a temporal book-title failure. No reminders or embedded
 tasks execute. All training/evaluation records and adapters remain private.
-Stop for independent review; no further training or M25 is pending.
+The M24 model-development gate remains closed. M25 above adds only the separately
+authorized application and private human-review workflow.
 
 **FunctionGemma M23 completed — partial development success.** A fresh-base
 BF16 LoRA pass consumed 3,574 unique records; semantic selection chose step

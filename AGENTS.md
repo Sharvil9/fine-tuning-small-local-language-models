@@ -19,6 +19,16 @@ reusable MLOps platform.
 
 ## Current technical boundary
 
+M25 is authorized for a local FunctionGemma comparison/preview/human-review app.
+Preserve the historical MASSIVE Lab and all model/prompt/decoding/benchmark artifacts.
+NO training, migration, historical holdout regeneration, M26 or reminder actions.
+Keep blind pre-prediction references separate from exploratory corrections; preserve
+reference revisions, alternatives, ambiguity, raw predictions and provenance privately.
+Agent verification is explicitly labeled and excluded from owner human metrics.
+Run inference sequentially with pinned identities and reuse existing Python/MLX paths.
+Use the established separately reviewed public source publication workflow; no
+private commands, feedback, datasets, weights or raw benchmark predictions in Git.
+
 M24 is COMPLETE. Exactly 2,200 unique continued LoRA updates from M23step03000
 with fresh Adam; no eligible checkpoint. Finalstep02200 is a diagnostic fallback,
 SHA0d1a3631ce88db7465991061a304beed0139060ea4ce3c2c70c6d647937667a9.
@@ -28,7 +38,7 @@ and HANDOFF. Original zero-update initialization failure/corrections and all
 M22/M23 histories are preserved. Calendar deadline was retained; real pass,
 paired/independent scoring and7live triples completed. No model process remains.
 Do not relaunch drivers, regenerate completed cases, use remaining cap headroom,
-run a second pass/smoke, begin M25 or execute real actions. Exact next is owner/
+run a second pass/smoke, start another experiment or execute real actions. Exact next is owner/
 independent review. Use established separate reviewed source publication only.
 
 M21 is complete: independent public snapshot plus FunctionGemma270M-first

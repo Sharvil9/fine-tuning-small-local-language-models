@@ -1,5 +1,28 @@
 # Project 01 handoff
 
+## M25 application COMPLETE — owner evaluation awaiting input
+
+Owner app serves http://127.0.0.1:8770/ (current PID in owner-launch.json; inspect it before
+starting another server). Normal store runs/functiongemma-lab/private has ZERO
+owner reviews. Historical MASSIVE8766/PID54257 remains untouched and healthy.
+Verification store is separate:5agent reviews,11real predictions(base2/M23five/
+M24four),2references,3agent judgments,1separate correction. Browser exercised
+all5operations,1/2/3model choices,blind-before-inference,exploratory disagreement,
+restart persistence and JSONL import(no duplicates).32focused+legacy Lab tests pass.
+Frozen4sources/base/M23/M24 hashes rechecked intact. No training or holdout work.
+
+Private evidence:runs/functiongemma-m25/verification.json and verification-plan.json;
+verification reviews/exports:runs/functiongemma-lab/verification/. Owner data stays
+private, no auto training. Model roles unchanged: M23 reference/M24 unpromoted.
+Delivery report:evidence/m25-results.md/json; operator guide:docs/functiongemma-lab.md.
+Final publication/remote/tree/tag checks are in runs/functiongemma-m25/completion.json.
+If completion is absent, finish ONLY reviewed Git/privacy publication; no model work.
+Exact next after completion: owner opens the Lab and independently authors blind
+references or explicitly exploratory feedback; no new experiment is authorized. Do not repeat the11completed
+inferences, import agent annotations into owner metrics, restart any historical
+experiment, execute reminder actions, train or begin M26. After completion,
+owner independently uses Human review; no further experiment is authorized.
+
 ## M24 COMPLETE — CORRECT; no promotion; stop for review
 
 All authorized phases completed; no model process remains. One optimizer trajectory

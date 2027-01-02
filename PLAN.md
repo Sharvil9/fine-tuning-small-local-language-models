@@ -1,5 +1,17 @@
 # Project 01 plan
 
+**M25 complete — local application delivered; independent owner evaluation pending.**
+Three browser views support actual sequential pretrained/M23/M24 comparisons,
+separate editable previews, and blind/exploratory review with private versioned
+storage and export/import. The 48-input queue has no supplied reference answers.
+All five operations, 1/2/3-model selection, blind reference ordering, a genuine
+model disagreement, separate correction, restart and import were verified through
+the browser with 11 real outputs.32focused/legacy Lab checks pass. Owner records
+remain zero; agent verification is separate. No training or new benchmark result.
+See [M25 results](evidence/m25-results.md) and [guide](docs/functiongemma-lab.md).
+Exact next: owner independently authors references/assessments in the running Lab.
+No automatic M26, model promotion, optimizer work or external integration.
+
 **M24 complete — CORRECT; no promotion.** One continued LoRA pass consumed all
 2,200 unique records from M23 step 3,000 with fresh Adam. A zero-update
 initialization failure and its narrow base-key alias correction are preserved;
@@ -17,7 +29,7 @@ are complete. Twenty-one focused checks passed; historical suites were not rerun
 Keep M23 as reference and M24 as diagnostic. Review false clarification and
 independently adjudicate contrasts before authorizing further model development.
 Do not relaunch either driver, consume unused cap headroom, regenerate saved
-benchmarks, execute actions or begin M25. [Report](evidence/m24-results.md),
+benchmarks, execute actions or start another training experiment. [Report](evidence/m24-results.md),
 [contract](docs/m24-reminder.md), HANDOFF and private completion record.
 
 **M23 complete — stop for independent review.** Exactly one fresh-base BF16
